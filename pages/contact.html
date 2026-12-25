@@ -29,13 +29,12 @@
       <div class="ph-contact-mise-en-page">
 
         <aside class="ph-contact-aside">
-          <h1 class="ph-contact-aside__intro">Une question, une idée, une contribution ?</h1>
-       <p>Votre voix compte pour <b>PSYCHO HUB</b>. </br> Vous souhaitiez obtenir une information, partager une suggestion pour améliorer la plateforme, proposer un contenu ou simplement échanger avec nous, n'hésitez pas à nous écrire.
-        Chaque message est lu avec attention et nous aide à construire, ensemble, un espace plus utile et plus proche de vos besoins.</br>
-        Contactez-nous dès aujourd'hui : nous serons heureux de vous répondre.</p>
+          <h2 class="ph-contact-aside__intro">Une question, une idée, une contribution ?</h2>
+          <p>Votre voix compte pour <b>PSYCHO HUB</b>.<br>Que vous souhaitiez obtenir une information, partager une suggestion pour améliorer la plateforme, proposer un contenu ou simplement échanger, écrivez-nous.</p>
+          <p>Chaque message est lu avec attention et nous aide à construire, ensemble, un espace plus utile et plus proche de vos besoins.</p>
           <div class="ph-contact-aside__carte">
             <span class="ph-contact-aside__carte-icone" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3.5 21 19.5H3z"/><line x1="12" y1="9.5" x2="12" y2="13.5"/><line x1="12" y1="16.5" x2="12" y2="16.51"/></svg></span>
-            <p>Merci de ne transmettre aucune information médicale sensible ni aucun détail personnel urgent via ce formulaire. En cas de danger immédiat, contactez directement les services d'urgence ou un professionnel local compétent.</p>
+            <p>Merci de ne transmettre aucune information médicale sensible ni aucun détail personnel urgent par ces canaux. En cas de danger immédiat, contactez directement les services d'urgence ou un professionnel local compétent.</p>
           </div>
         </aside>
 
@@ -71,38 +70,22 @@
 
             <!-- ===== CANAL E-MAIL ===== -->
             <div id="ph-canal-email" class="ph-canal-panneau">
-              <div id="ph-alerte-email-config" class="ph-alerte ph-alerte--info"></div>
-              <form id="ph-formulaire-contact" novalidate>
-                <div class="ph-contact-grille-champs">
-                  <div class="ph-champ">
-                    <label for="ph-champ-email">Votre adresse e-mail *</label>
-                    <input type="email" id="ph-champ-email" name="email" required autocomplete="email" placeholder="vous@exemple.com">
-                    <p class="ph-champ__erreur">Merci de saisir une adresse e-mail valide.</p>
-                  </div>
-                  <div class="ph-champ">
-                    <label for="ph-champ-objet">Objet *</label>
-                    <input type="text" id="ph-champ-objet" name="objet" required maxlength="120" placeholder="Objet">
-                    <p class="ph-champ__erreur">Merci de préciser un objet.</p>
-                  </div>
+              <div class="ph-mailme">
+                <h2 class="ph-mailme__titre">Écrivez-nous directement</h2>
+
+                <p class="ph-mailme__dest"><span>À</span> <strong id="ph-mail-a"></strong></p>
+
+                <div class="ph-champ">
+                  <label for="ph-mail-objet">Objet</label>
+                  <input type="text" id="ph-mail-objet" maxlength="120" placeholder="Ex. : Demande d'information">
                 </div>
                 <div class="ph-champ">
-                  <label for="ph-champ-message">Message *</label>
-                  <textarea id="ph-champ-message" name="message" required maxlength="2000" placeholder="Ecrire un message"></textarea>
-                  <p class="ph-champ__erreur">Merci de rédiger un message (10 caractères minimum).</p>
+                  <label for="ph-mail-corps">Message</label>
+                  <textarea id="ph-mail-corps" maxlength="1500" placeholder="Ex. : Bonjour PSYCHO HUB, je vous contacte pour..."></textarea>
                 </div>
-                <!-- Piège à robots (honeypot) : champ invisible, doit rester vide -->
-                <div class="ph-honeypot" aria-hidden="true">
-                  <label for="ph-site-web">Ne pas remplir ce champ</label>
-                  <input type="text" id="ph-site-web" name="site_web" tabindex="-1" autocomplete="off">
-                </div>
-                <div class="ph-alerte ph-alerte--succes" id="ph-alerte-succes">
-                  <span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m7.5 12.5 3 3 6-6.5"/></svg></span><span>Votre message a bien été envoyé. Merci, nous reviendrons vers vous rapidement.</span>
-                </div>
-                <div class="ph-alerte ph-alerte--erreur" id="ph-alerte-erreur">
-                  <span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3.5 21 19.5H3z"/><line x1="12" y1="9.5" x2="12" y2="13.5"/><line x1="12" y1="16.5" x2="12" y2="16.51"/></svg></span><span id="ph-alerte-erreur-texte">Une erreur est survenue. Merci de réessayer.</span>
-                </div>
-                <button type="submit" class="ph-bouton ph-bouton--primaire" id="ph-bouton-envoyer">Envoyer le message</button>
-              </form>
+
+                <a class="ph-bouton ph-bouton--primaire ph-mailme__envoyer" id="ph-mail-envoyer" href="mailto:dephaokagoma@gmail.com">Envoyer un message</a>
+              </div>
             </div>
 
             <!-- ===== CANAL WHATSAPP ===== -->
