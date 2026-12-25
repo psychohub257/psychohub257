@@ -1617,3 +1617,6 @@ body {
   .ph-canaux { gap: 4px; }
   .ph-canal-bouton { font-size: 0.65rem; padding-inline: 0; border-width: 1px; }
 }
+
+/* Contact : boutons WhatsApp, Facebook et Appel centrés (même couleur que « Envoyer un message »). */
+#ph-whatsapp-action, #ph-facebook-action, #ph-appel-action { display: flex; flex-direction: column; align-items: center; text-align: center; }
