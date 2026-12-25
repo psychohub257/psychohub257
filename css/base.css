@@ -1,0 +1,149 @@
+/* PSYCHO HUB — Fondations : reset léger, typographie, grille, accessibilité */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--ph-police-texte);
+  font-size: var(--ph-taille-base);
+  line-height: 1.6;
+  color: var(--ph-encre);
+  background: var(--ph-blanc-casse);
+  -webkit-font-smoothing: antialiased;
+  /* Filet de sécurité sitewide : si un mot isolé (ex. "d'accompagnement" en
+     gros titre sur petit écran) est plus large que son conteneur, le
+     navigateur le laisse normalement déborder plutôt que de le couper.
+     overflow-wrap:break-word autorise la coupure UNIQUEMENT quand c'est
+     nécessaire (un mot ne tient pas sur une ligne pleine largeur) — les
+     mots qui tiennent normalement ne sont jamais coupés. */
+  overflow-wrap: break-word;
+}
+
+img { max-width: 100%; display: block; }
+
+h1, h2, h3, h4 {
+  font-family: var(--ph-police-titre);
+  line-height: 1.15;
+  font-weight: 600;
+  margin: 0 0 var(--ph-espace-4);
+  color: var(--ph-encre);
+}
+h1 { font-size: var(--ph-taille-xxxl); font-weight: 500; }
+h2 { font-size: var(--ph-taille-xxl); font-weight: 500; }
+h3 { font-size: var(--ph-taille-xl); }
+h4 { font-size: var(--ph-taille-md); }
+
+/* Titres plus petits sur mobile : la taille "desktop" (52px pour un h1)
+   est trop grande pour un écran de 320-480px dès qu'un titre contient un
+   mot un peu long ("d'accompagnement", "communautaire"...) — le mot ne
+   tient plus sur une ligne pleine largeur et doit alors être coupé en
+   plein milieu (voir overflow-wrap ci-dessus). En réduisant la taille sur
+   petit écran, ce cas de figure devient rare, et le rendu reste élégant. */
+@media (max-width: 600px) {
+  h1 { font-size: 2.25rem; }
+  h2 { font-size: 1.75rem; }
+}
+
+p { margin: 0 0 var(--ph-espace-4); max-width: var(--ph-lecture-max); }
+p.ph-pleine-largeur { max-width: none; }
+
+a {
+  color: var(--ph-vert-fonce);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+a:hover { color: var(--ph-orange-fonce); }
+
+ul, ol { padding-left: 1.3em; }
+
+/* --- Focus clavier toujours visible, jamais supprimé --- */
+:focus-visible {
+  outline: 3px solid var(--ph-orange);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+a.ph-skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  background: var(--ph-vert);
+  color: #fff;
+  padding: var(--ph-espace-3) var(--ph-espace-5);
+  z-index: 1000;
+  border-radius: 0 0 var(--ph-rayon-sm) 0;
+}
+a.ph-skip-link:focus {
+  left: 0;
+  top: 0;
+}
+
+/* --- Conteneur générique --- */
+.ph-conteneur {
+  max-width: var(--ph-contenu-max);
+  margin-inline: auto;
+  padding-inline: var(--ph-espace-5);
+}
+@media (min-width: 820px) {
+  .ph-conteneur { padding-inline: var(--ph-espace-6); }
+}
+
+/* --- Sections, avec fonds légèrement distincts selon la tonalité --- */
+.ph-section {
+  padding-block: var(--ph-espace-8);
+  scroll-margin-top: 90px;
+}
+.ph-section--blanc   { background: var(--ph-blanc-casse); }
+.ph-section--vert     { background: var(--ph-vert-tint-1); }
+.ph-section--orange   { background: var(--ph-orange-tint-1); }
+.ph-section--pleine   { background: var(--ph-vert); color: #fff; }
+.ph-section--pleine h1, .ph-section--pleine h2, .ph-section--pleine h3 { color: #fff; }
+.ph-section--pleine a:not(.ph-bouton) { color: var(--ph-orange-tint-1); }
+
+.ph-section__entete {
+  max-width: 640px;
+  margin-bottom: var(--ph-espace-6);
+}
+.ph-section__kicker {
+  display: inline-block;
+  color: var(--ph-vert-fonce);
+  font-weight: 600;
+  font-size: var(--ph-taille-sm);
+  margin-bottom: var(--ph-espace-2);
+}
+
+/* --- Utilitaires --- */
+.ph-visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+.ph-grille {
+  display: grid;
+  gap: var(--ph-espace-6);
+}
+/* Sans ceci, un enfant de grille garde comme largeur minimale la somme de
+   son propre contenu (texte, badges...) même si elle dépasse la largeur
+   "équitable" (1fr) de sa colonne — ce qui fait déborder toute la grille
+   de son conteneur dès que son contenu est un peu long (ex. carte avec
+   plusieurs badges, ou simplement un titre un peu plus long que les
+   autres). Même bug et même correctif que pour .ph-carte-structure. */
+.ph-grille > * { min-width: 0; }
+@media (min-width: 760px) {
+  .ph-grille--2 { grid-template-columns: repeat(2, 1fr); }
+  .ph-grille--3 { grid-template-columns: repeat(3, 1fr); }
+  .ph-grille--4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1040px) {
+  .ph-grille--4 { grid-template-columns: repeat(4, 1fr); }
+}
+.ph-centre-texte { text-align: center; margin-inline: auto; }

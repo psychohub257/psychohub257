@@ -1,0 +1,85 @@
+# Relations humaines, famille et communauté > Relations et communication
+Relation saine | relation equilibree; relation respectueuse | Relation fondée sur le respect, la confiance, l'écoute et la liberté de chacun.
+Relation toxique | relation destructrice; relation nocive | Relation qui nuit durablement à l'estime de soi et au bien-être.
+Communication | echange; dialogue | Échange d'informations et d'émotions entre personnes.
+Communication non violente | cnv; communication bienveillante | Façon de s'exprimer en décrivant faits, ressentis et besoins sans accuser.
+Communication assertive | s'exprimer clairement; parler avec assurance | Expression claire et respectueuse de ses besoins et limites.
+Communication non verbale | langage du corps; gestes et regards | Messages transmis par le corps, la voix et l'expression du visage.
+Écoute | etre ecoute; ecouter l'autre | Attention portée à ce que l'autre exprime.
+Conflit | desaccord; dispute; querelle | Opposition entre personnes ou groupes ayant des besoins ou intérêts différents.
+Conflit familial | dispute en famille; tensions familiales | Tension durable entre membres d'une même famille.
+Conflit de voisinage | dispute entre voisins; conflit foncier | Désaccord entre voisins, notamment sur les terres, souvent résolu par la médiation locale.
+Conflit foncier | litige de terre; conflit de terres | Litige sur la propriété ou l'usage de terres, source majeure de tensions familiales et communautaires.
+Pardon | pardonner; reconciliation | Processus de lâcher-prise face à une offense, sans nier le tort subi.
+Limites personnelles | poser des limites; dire non | Frontières qui protègent ses besoins, son corps et son énergie.
+Confiance | faire confiance; confiance mutuelle | Sentiment de pouvoir compter sur l'autre.
+Respect | respect mutuel; consideration | Reconnaissance de la valeur et des droits de chacun.
+Consentement relationnel | accord mutuel; consentement dans le couple | Accord libre de chaque partenaire dans la relation.
+Couple | vie de couple; relation de couple; conjoint | Relation entre deux partenaires, fondée sur l'affection et l'engagement.
+Problèmes de couple | difficultes conjugales; crise de couple | Difficultés de communication, de confiance ou de vie commune entre partenaires.
+Infidélité | tromperie; adultere | Rupture de l'engagement de fidélité dans un couple.
+Rupture | separation; fin d'une relation | Fin d'une relation amoureuse, qui peut provoquer un deuil.
+Thérapie de couple | therapie conjugale; conseil conjugal | Accompagnement des partenaires pour améliorer leur relation.
+Amitié | amis; relation amicale | Lien affectif libre et réciproque entre personnes.
+Relations sociales | vie sociale; liens sociaux | Ensemble des liens entretenus avec les autres.
+Timidité | reserve; gene sociale | Gêne dans les situations sociales, fréquente et le plus souvent sans gravité.
+Sentiment d'appartenance | appartenance; sentiment d'inclusion | Sentiment de faire partie d'un groupe.
+Rejet social | rejet; exclusion du groupe | Fait d'être exclu d'un groupe, source de souffrance importante.
+# Relations humaines, famille et communauté > Famille
+Famille | foyer; menage; parente | Premier groupe de soutien et de socialisation d'une personne.
+Dynamique familiale | fonctionnement familial; relations familiales | Façon dont les membres d'une famille interagissent.
+Thérapie familiale | therapie systemique; accompagnement familial | Accompagnement de la famille entière pour résoudre des difficultés relationnelles.
+Parentalité | etre parent; role de parent | Fonction de parent : prendre soin, protéger, éduquer.
+Éducation des enfants | educer; elever ses enfants | Ensemble des pratiques par lesquelles les parents guident le développement de leur enfant.
+Communication parent-enfant | parler a son enfant; dialoguer avec son enfant | Échanges respectueux entre parents et enfants, adaptés à l'âge.
+Parler d'un sujet difficile à un enfant | annoncer a un enfant; expliquer la mort a un enfant | Utiliser des mots simples, vrais et adaptés à l'âge, rassurer et laisser poser des questions.
+Parent isolé | famille monoparentale; mere celibataire | Parent élevant seul ses enfants, souvent confronté à la fatigue et aux difficultés économiques.
+Famille recomposée | beau parent; belle famille | Famille formée de couples avec enfants de précédentes unions.
+Adoption | enfant adopte; adopter | Procédure légale créant un lien de filiation avec un enfant.
+Polygamie | familles polygames | Mariage avec plusieurs conjoints, pouvant générer des tensions et inégalités.
+Héritage et conflits | succession; heritage | Les conflits d'héritage sont une source fréquente de rupture familiale.
+Grands-parents | aieux; grand parent | Figures de soutien et de transmission dans la famille élargie.
+Fratrie | freres et soeurs; rivalite fraternelle | Ensemble des frères et sœurs, dont les relations marquent le développement.
+Famille élargie | parente elargie; clan | Ensemble des proches parents au-delà du noyau parents-enfants.
+Rôles familiaux | roles dans la famille | Fonctions que chaque membre assume au sein de la famille.
+Transmission intergénérationnelle | transmission familiale; heritage familial | Ce qu'une génération transmet à la suivante : valeurs, savoirs, mais aussi blessures.
+Surcharge de l'aidant | fardeau de l'aidant | Fatigue et stress ressentis par une personne qui soutient un proche dépendant.
+Soutenir un proche | aider un proche; accompagner un proche | Écouter sans juger, rester présent, encourager à demander de l'aide.
+Aider quelqu'un qui va mal | aider un proche deprime; que faire pour un proche | Écouter sans juger, proposer de l'aide concrète, encourager un contact professionnel et ne pas rester seul face à un danger.
+Fêtes et traditions | traditions familiales; coutumes | Pratiques culturelles partagées qui renforcent les liens.
+Mariage | union; ceremonie de mariage | Union reconnue entre deux personnes, source de stress ou de soutien.
+Naissance | accouchement; arrivee d'un enfant | Événement heureux qui peut aussi s'accompagner de fatigue et d'anxiété.
+Grossesse | etre enceinte; femme enceinte | Période de profonds changements physiques et émotionnels.
+Fausse couche | perte de grossesse; avortement spontane | Perte d'une grossesse avant terme, qui peut provoquer un deuil intense.
+Infertilité | sterilite; difficulte a avoir un enfant | Difficulté à concevoir, source possible de souffrance et de stigmatisation.
+Mort d'un enfant | deces d'un enfant; perdre un enfant | Perte parmi les plus douloureuses, qui appelle un soutien durable.
+# Relations humaines, famille et communauté > Deuil et perte
+Deuil | perte d'un proche; decès d'un proche; chagrin | Processus d'adaptation à la perte d'un proche, avec des réactions variables selon les personnes. | tristesse; colère; culpabilité; fatigue; difficulté à se concentrer
+Étapes du deuil | phases du deuil; stades du deuil | Modèle décrivant des réactions fréquentes ; chacun vit le deuil à son rythme, sans ordre imposé.
+Deuil anticipé | deuil avant la mort | Deuil vécu avant le décès d'un proche gravement malade.
+Deuil traditionnel | funerailles; veillee; rites funeraires | Rites collectifs de deuil qui soutiennent les proches et la communauté.
+Deuil et enfant | enfant en deuil; enfant endeuille | Enfant confronté à la mort d'un proche, qui a besoin d'explications simples et d'affection.
+Deuil perturbé | deuil bloque | Deuil qui ne se résout pas et paralyse la vie, nécessitant un soutien professionnel.
+Deuil collectif | deuil de masse; deuil communautaire | Deuil partagé après une perte touchant une communauté entière.
+Deuil amoureux | chagrin d'amour; separation amoureuse | Peine intense après une rupture.
+Perte d'emploi | licenciement; fin de contrat | Perte pouvant déclencher stress et perte d'estime de soi.
+Perte de repères | desorientation; sentiment de perdre pied | Sensation d'être déboussolé après un changement important.
+Perte de sens | vide existentiel; absurde | Sentiment que la vie n'a plus de sens.
+Maladie grave | maladie chronique; maladie incurable | Maladie durable qui bouleverse la vie et nécessite un soutien psychologique.
+Soins palliatifs | fin de vie; accompagnement de fin de vie | Soins visant le confort et la dignité des personnes en fin de vie.
+Accompagnement du deuil | soutien au deuil; aide au deuil | Écoute et soutien à une personne endeuillée.
+Cimetière et mémoire | commemoration; rituels de memoire | Gestes de mémoire qui aident à honorer les disparus.
+Culpabilité du deuil | regrets; culpabilite apres un deces | Pensées « j'aurais dû » fréquentes après un décès, souvent injustifiées.
+Rire et pleurer | pleurer; larmes | Pleurer est une réaction naturelle qui soulage ; elle ne témoigne pas de faiblesse.
+Mémoire des disparus | memorial; souvenir des disparus | Pratiques de souvenir des personnes disparues, utiles pour le deuil collectif.
+Justice transitionnelle | verite et reconciliation; commission verite | Processus pour traiter les violations du passé : vérité, justice, réparation, réconciliation.
+Cohabitation après conflit | vivre ensemble; paix durable | Reconstruction de relations entre groupes après un conflit.
+Consolidation de la paix | construction de la paix; peacebuilding | Actions qui préviennent le retour de la violence en renforçant les liens sociaux.
+Cohésion et paix | paix; non violence communautaire | Valeurs et actions favorisant des relations pacifiques.
+Famille d'accueil | famille hote; accueil familial | Famille qui accueille temporairement un enfant ou une personne vulnérable.
+Orphelinat | centre d'accueil pour enfants; institution pour enfants | Structure d'accueil de long ou court séjour pour enfants sans soutien familial.
+Foyer pour jeunes | centre pour jeunes; maison de jeunes | Lieu d'accueil et d'activités pour jeunes.
+Association de jeunes | club de jeunes; mouvement de jeunesse | Groupe de jeunes menant des activités de solidarité ou de développement.
+Pair éducateur | educateur pair; jeunes educateurs | Jeune formé pour sensibiliser d'autres jeunes.
+Église et soutien | communaute religieuse; soutien religieux | Les communautés religieuses sont souvent un lieu de soutien et d'écoute.
+Entraide entre voisins | voisinage solidaire; solidarite de voisinage | Aide spontanée entre voisins dans les moments difficiles.

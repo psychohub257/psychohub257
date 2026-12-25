@@ -1,0 +1,81 @@
+/*
+  PSYCHO HUB — Jetons de design centralisés
+  --------------------------------------------------------------
+  Toute la palette, la typographie et les rythmes d'espacement du
+  site sont définis ICI. Pour changer une couleur ou une police
+  sur l'ensemble du site, il suffit de modifier une variable dans
+  ce fichier : aucune autre feuille de style n'a besoin d'être
+  touchée.
+*/
+
+:root {
+  /* --- Couleurs de marque (imposées par le cahier des charges) --- */
+  --ph-vert:        #009B78;   /* structurant, actions principales */
+  --ph-vert-fonce:  #00765C;   /* survol / états actifs du vert */
+  --ph-orange:      #F5A623;   /* accents, appels à l'action */
+  --ph-orange-fonce:#D98C0E;   /* survol de l'orange */
+  --ph-blanc-casse: #F7F9F8;   /* fond clair de base */
+
+  /* --- Teintes dérivées (sections alternées, fonds de badges...) --- */
+  --ph-vert-tint-1:  #E7F3EF;  /* fond de section tonalité verte, très clair */
+  --ph-vert-tint-2:  #D3ECE3;
+  --ph-orange-tint-1:#FDF1DE;  /* fond de section tonalité orange, très clair */
+  --ph-orange-tint-2:#FBE4BE;
+  --ph-bordure:      #DCE7E2; /* lignes de séparation discrètes */
+
+  /* --- Neutres texte (jamais de noir pur, teinte légèrement verte) --- */
+  --ph-encre:        #152422; /* texte principal */
+  --ph-encre-douce:  #44544F; /* texte secondaire / légendes */
+  --ph-encre-faible: #6E7C78; /* texte tertiaire, placeholders */
+
+  --ph-blanc:        #FFFFFF;
+
+  /* --- États sémantiques --- */
+  --ph-succes:  #1C8A5A;
+  --ph-erreur:  #C44536;
+  --ph-info:    #1C6E8C;
+
+  /* --- Typographie --- */
+  --ph-police-titre: "Fraunces", "Georgia", serif;
+  --ph-police-texte: "Work Sans", "Segoe UI", Arial, sans-serif;
+
+  --ph-taille-xs:   0.8125rem;
+  --ph-taille-sm:   0.9375rem;
+  --ph-taille-base: 1rem;
+  --ph-taille-md:   1.125rem;
+  --ph-taille-lg:   1.375rem;
+  --ph-taille-xl:   1.875rem;
+  --ph-taille-xxl:  2.5rem;
+  --ph-taille-xxxl: 3.25rem;
+
+  /* --- Rythme d'espacement (échelle 4px) --- */
+  --ph-espace-1: 0.25rem;
+  --ph-espace-2: 0.5rem;
+  --ph-espace-3: 0.75rem;
+  --ph-espace-4: 1rem;
+  --ph-espace-5: 1.5rem;
+  --ph-espace-6: 2rem;
+  --ph-espace-7: 3rem;
+  --ph-espace-8: 4.5rem;
+  --ph-espace-9: 6rem;
+
+  /* --- Rayons & ombres (utilisés avec parcimonie, pas uniformément) --- */
+  --ph-rayon-sm: 8px;
+  --ph-rayon-md: 14px;
+  --ph-rayon-lg: 28px;
+  --ph-rayon-blob: 62% 38% 55% 45% / 45% 48% 52% 55%;
+  --ph-ombre-douce: 0 1px 2px rgba(21, 36, 34, 0.06), 0 8px 24px rgba(21, 36, 34, 0.06);
+
+  /* --- Largeurs --- */
+  --ph-contenu-max: 1180px;
+  --ph-lecture-max: 72ch;
+
+  /* --- Transitions --- */
+  --ph-transition: 180ms ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Le site reste en thème clair par défaut (cohérence éditoriale),
+     mais on respecte un minimum les préférences système pour les
+     composants qui le permettent sans casser la charte graphique. */
+}

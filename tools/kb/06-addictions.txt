@@ -1,0 +1,56 @@
+# Addictions et dépendances > Notions
+Addiction | dependance; conduite addictive; assuetude | Perte de contrôle sur la consommation d'une substance ou un comportement, malgré ses conséquences négatives. | envie irrépressible; perte de contrôle; poursuite malgré les dégâts; sevrage
+Dépendance physique | dependance au produit; tolerance | Adaptation du corps à une substance, avec besoin d'augmenter les doses et symptômes de sevrage à l'arrêt.
+Dépendance psychologique | craving; envie irresistible | Besoin psychique intense de consommer ou de répéter un comportement.
+Trouble lié à l'usage de substances | usage problematique; mesusage; abus de substances | Consommation de substances entraînant détresse ou difficultés importantes.
+Usage à risque | consommation a risque; usage nocif | Consommation qui expose à des dommages, même sans dépendance.
+Usage récréatif | consommation occasionnelle; usage festif | Consommation occasionnelle, qui n'est pas sans risques.
+Consommation excessive | abus; exces | Consommation dépassant ce que le corps ou la vie sociale peuvent supporter.
+Tolérance | accoutumance; habituation | Besoin de doses croissantes pour obtenir le même effet.
+Craving | envie compulsive; besoin impérieux | Désir intense de consommer.
+Rechute addictive | reprise de consommation | Reprise de la consommation après une période d'abstinence.
+Abstinence | arret de la consommation; sobriete | Arrêt complet de la consommation d'un produit.
+Sevrage | syndrome de sevrage; arret du produit | Symptômes physiques et psychiques à l'arrêt d'une substance, parfois dangereux.
+Réduction des risques | reduction des risques et des dommages; harm reduction | Approche qui limite les dommages liés aux consommations sans exiger l'arrêt immédiat.
+Facteurs de vulnérabilité aux addictions | pourquoi devient on dependant; causes des addictions | Éléments qui augmentent le risque : traumatisme, stress, entourage, accès au produit.
+Polyconsommation | multi consommation; melange de produits | Consommation de plusieurs substances, qui multiplie les risques.
+Overdose | surdose; intoxication aigue | Intoxication grave par excès de substance ; urgence médicale vitale.
+Intoxication | intoxique; ivresse | État causé par la consommation d'une substance, avec altération du comportement et du jugement.
+Prise en charge des addictions | traitement des addictions; soins en addictologie | Soins associant suivi médical, psychologique et social.
+Addictologie | addictologue | Spécialité qui prend en charge les addictions.
+Désintoxication | cure de desintoxication; detox | Phase de sevrage encadrée médicalement.
+Traitement de substitution | substitution; methadone | Traitement médical remplaçant une substance par une autre sous contrôle, pour réduire les risques.
+Groupe d'entraide pour addiction | alcooliques anonymes; groupe de pairs addiction | Groupe de personnes dépendantes qui s'entraident pour rester abstinentes.
+Entourage d'une personne dépendante | famille et addiction; co dependance | Proches affectés par l'addiction, qui ont aussi besoin de soutien.
+Co-dépendance | codependance; dependance relationnelle | Relation où l'on s'oublie pour aider une personne dépendante.
+# Addictions et dépendances > Substances et comportements
+Alcool | alcoolisme; boisson alcoolisee; alcool dependance | Substance psychoactive légale dont l'excès nuit à la santé et aux relations.
+Alcoolisme | dependance a l'alcool; trouble de l'usage de l'alcool | Dépendance à l'alcool avec perte de contrôle de la consommation.
+Alcool traditionnel | bière de banane; urwarwa; boisson artisanale; kasiksi | Boissons alcoolisées locales dont la consommation excessive entraîne les mêmes risques que les autres alcools.
+Intoxication alcoolique | ivresse; alcoolisation | Effets de l'alcool sur le comportement et le jugement, parfois graves.
+Delirium tremens | syndrome de sevrage alcoolique | Complication grave du sevrage alcoolique, urgence médicale.
+Tabac | cigarette; tabagisme; nicotine | Substance dont la nicotine crée une forte dépendance et nuit gravement à la santé.
+Cannabis | chanvre; marijuana; bangi; herbe | Drogue illicite dont la consommation régulière peut affecter la mémoire, la motivation et la santé mentale.
+Drogue | drogues; stupefiants; substances illicites | Substance psychoactive dont l'usage, la détention ou la vente peuvent être interdits.
+Stupéfiants | substances psychoactives; produits psychoactifs | Substances modifiant l'humeur, la perception ou la conscience.
+Héroïne | opiaces; opium; opioides | Opioïde puissant très addictif qui expose à l'overdose.
+Cocaïne | crack; stimulant; coke | Stimulant puissant, fortement addictif, aux effets graves sur le cœur et la santé mentale.
+Amphétamines | speed; stimulants; methamphetamine | Stimulants qui accélèrent le système nerveux, avec risques de dépendance et de troubles psychiques.
+Solvants et inhalants | colle; inhalation de colle; sniffer de la colle | Produits inhalés (colle, solvants), fréquents chez des enfants de la rue, très dangereux pour le cerveau.
+Médicaments détournés | abus de medicaments; mesusage medicamenteux; tramadol | Usage de médicaments en dehors de leur prescription, avec risque de dépendance.
+Benzodiazépines | somnifères; calmants; tranquillisants | Médicaments sédatifs qui créent une dépendance en cas d'usage prolongé.
+Alcool et médicaments | melange alcool medicaments | Combinaison dangereuse qui augmente les risques de somnolence et de surdose.
+Substance psychoactive | psychotrope; produit psychoactif | Produit qui agit sur le cerveau en modifiant l'humeur, la perception ou le comportement.
+Addiction comportementale | addiction sans substance | Dépendance à un comportement (jeu, écrans, achats) qui prend le contrôle de la vie.
+Addiction aux jeux d'argent | jeu pathologique; jeux de hasard; paris | Besoin incontrôlable de jouer de l'argent malgré les pertes.
+Addiction aux écrans | dependance aux ecrans; cyberdependance | Usage excessif des écrans qui nuit au sommeil, aux études et aux relations.
+Addiction aux jeux vidéo | jeu video; trouble du jeu video | Pratique excessive et incontrôlée de jeux vidéo.
+Addiction aux réseaux sociaux | dependance aux reseaux sociaux | Usage compulsif des réseaux sociaux au détriment des activités essentielles.
+Addiction sexuelle | hypersexualite; sexualite compulsive | Comportement sexuel compulsif causant détresse et difficultés.
+Achats compulsifs | oniomanie; shopping compulsif | Besoin incontrôlable d'acheter, entraînant des dettes.
+Workaholisme | addiction au travail; travailler trop | Besoin compulsif de travailler au détriment de la santé et des proches.
+Mésusage | usage inapproprie | Usage inapproprié d'un produit ou médicament.
+Dépendance affective | dependance emotionnelle; relation toxique; attachement excessif | Besoin excessif de l'autre qui pousse à tolérer ce qui nuit.
+Substance et santé mentale | drogue et sante mentale; psychose induite | Les substances peuvent déclencher ou aggraver des troubles mentaux.
+Consommation chez les jeunes | jeunes et drogues; adolescents et alcool | Usage de substances à l'adolescence, qui expose à des risques accrus pour le cerveau en développement.
+Consommation pendant la grossesse | alcool et grossesse; syndrome d'alcoolisation foetale | Consommation durant la grossesse, risquant d'altérer le développement du bébé.

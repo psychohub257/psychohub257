@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — PSYCHO HUB</title>
+<meta name="description" content="Politique de confidentialité de PSYCHO HUB : données collectées, finalités, conservation et contact du responsable du traitement.">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/variables.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/animations.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="ph-entete-placeholder"></div>
+
+<main id="ph-contenu-principal">
+  <section class="ph-section ph-section--blanc">
+    <div class="ph-conteneur" style="max-width:720px;">
+      <h1>Politique de confidentialité</h1>
+      <p style="color:var(--ph-encre-faible); font-size:var(--ph-taille-sm);">Dernière mise à jour : document à dater lors de la mise en ligne définitive.</p>
+
+      <h2>Quelles données sont collectées ?</h2>
+      <p>PSYCHO HUB ne collecte que les informations strictement nécessaires au traitement de votre demande :</p>
+      <ul>
+        <li>Si vous utilisez le formulaire de contact par e-mail : votre adresse e-mail, l'objet et le contenu de votre message.</li>
+        <li>Si vous nous contactez par WhatsApp, Facebook ou par téléphone : les informations que vous choisissez de transmettre directement sur ces plateformes, selon leurs propres règles de confidentialité.</li>
+      </ul>
+      <p>Aucune information médicale sensible ne doit être transmise via le formulaire de contact ; une notice le rappelle sur la page Contact.</p>
+
+      <h2>Pourquoi ces données sont-elles collectées ?</h2>
+      <p>Uniquement pour répondre à votre demande ou à votre message. Elles ne sont ni revendues, ni utilisées à des fins commerciales ou publicitaires.</p>
+
+      <h2>Combien de temps sont-elles conservées ?</h2>
+      <p id="ph-conservation-texte">Cette durée sera précisée par le responsable du projet avant la mise en ligne définitive du site.</p>
+
+      <h2>Services tiers utilisés</h2>
+      <ul>
+        <li><strong>Google Traduction</strong> : si vous activez la traduction automatique (Anglais, Kirundi, Kiswahili), le contenu de la page consultée est transmis à Google pour être traduit, selon la politique de confidentialité de Google.</li>
+        <li><strong>EmailJS</strong> (si configuré par le responsable du site) : sert uniquement à transmettre le contenu du formulaire de contact par e-mail, sans stockage supplémentaire par PSYCHO HUB.</li>
+      </ul>
+
+      <h2>Qui contacter au sujet de vos données ?</h2>
+      <p id="ph-responsable-texte">Le contact du responsable du traitement sera précisé ici par le responsable du projet.</p>
+
+      <h2>Vos droits</h2>
+      <p>Vous pouvez demander l'accès, la correction ou la suppression des informations vous concernant en contactant le responsable du traitement mentionné ci-dessus.</p>
+    </div>
+  </section>
+</main>
+
+<div id="ph-pied-placeholder"></div>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/utils.js"></script>
+<script src="../assets/js/data/communes.js"></script>
+<script src="../assets/js/data/structures.js"></script>
+<script src="../assets/js/data/actualites.js"></script>
+<script src="../assets/js/data/evenements.js"></script>
+<script src="../assets/js/data/faq-data.js"></script>
+<script src="../assets/js/data/services-data.js"></script>
+<script>const PH_PAGE = "";</script>
+<script src="../assets/js/partials.js"></script>
+<script src="../assets/js/traduction.js"></script>
+<script src="../assets/js/main.js"></script>
+<script>window.PH_TRAD && PH_TRAD.demarrer();</script>
+<script src="../assets/js/search.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    if (PH_CONFIG.RESPONSABLE_TRAITEMENT_NOM || PH_CONFIG.RESPONSABLE_TRAITEMENT_EMAIL) {
+      document.getElementById("ph-responsable-texte").textContent =
+        `${PH_CONFIG.RESPONSABLE_TRAITEMENT_NOM || "Responsable du traitement"} — ${PH_CONFIG.RESPONSABLE_TRAITEMENT_EMAIL || "e-mail à configurer"}`;
+    }
+  });
+</script>
+<script src="../assets/js/animations.js"></script>
+<script src="../assets/js/scroll-motion.js"></script>
+</body>
+</html>

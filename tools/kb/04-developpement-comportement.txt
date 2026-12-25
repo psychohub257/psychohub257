@@ -1,0 +1,67 @@
+# Développement et troubles neuropsychiques > Neurodéveloppement
+Trouble du neurodéveloppement | troubles neurodeveloppementaux; neurodeveloppement | Trouble apparu dans l'enfance qui affecte le développement du cerveau (attention, communication, apprentissage).
+Trouble du spectre de l'autisme | autisme; tsa; trouble autistique | Particularités de communication, d'interactions sociales et de comportements ou intérêts répétitifs, présentes dès l'enfance. | difficultés d'interaction; routines rigides; sensibilités sensorielles; retard de langage possible
+Syndrome d'Asperger | asperger | Ancien terme désignant un autisme sans déficience intellectuelle ni retard de langage.
+Trouble du déficit de l'attention avec ou sans hyperactivité | tdah; hyperactivite; deficit d'attention; adhd | Difficultés persistantes d'attention et/ou d'agitation et d'impulsivité, plus marquées que chez les autres du même âge. | distraction; agitation; impulsivité; oublis fréquents
+Trouble spécifique des apprentissages | troubles des apprentissages; difficultes d'apprentissage | Difficulté durable d'apprentissage de la lecture, de l'écriture ou du calcul malgré une intelligence normale.
+Dyslexie | trouble de la lecture; difficulte a lire | Difficulté durable d'apprentissage de la lecture, sans lien avec l'intelligence.
+Dysorthographie | trouble de l'orthographe | Difficulté persistante à écrire correctement les mots.
+Dyscalculie | trouble du calcul; difficulte en maths | Difficulté durable à comprendre et manipuler les nombres.
+Dyspraxie | trouble de la coordination; maladresse | Difficulté de planification et de coordination des mouvements.
+Dysphasie | trouble du langage; retard de parole | Trouble durable du développement du langage oral.
+Bégaiement | begaiement; begayer | Trouble de la fluidité de la parole avec répétitions ou blocages.
+Retard de développement | retard psychomoteur; retard global | Acquisitions (marche, langage) plus lentes que celles attendues à l'âge de l'enfant.
+Stimulation précoce | eveil de l'enfant; stimulation de l'enfant | Activités favorisant le développement du jeune enfant par le jeu, le dialogue et l'affection.
+Développement de l'enfant | croissance de l'enfant; etapes du developpement | Évolution physique, cognitive, affective et sociale de la naissance à l'adolescence.
+Développement psychomoteur | psychomotricite | Acquisition progressive des capacités de mouvement, de langage et de relation.
+Petite enfance | premiere enfance; nourrisson; tout-petit | Période de la naissance à environ six ans, cruciale pour le développement.
+Adolescence | ado; puberte; periode adolescente | Période de transition entre enfance et âge adulte, marquée par de nombreux changements.
+Puberté | maturation sexuelle | Transformations physiques et hormonales de l'adolescence.
+Jeunesse | jeunes; jeune adulte | Période de la vie entre l'adolescence et l'âge adulte.
+Troubles du langage | trouble de la communication | Difficultés de compréhension ou d'expression du langage.
+Troubles de la communication sociale | pragmatique du langage | Difficulté à utiliser le langage dans un contexte social.
+Retard scolaire | echec scolaire; difficultes scolaires | Difficultés persistantes à suivre le rythme de l'école ; plusieurs causes possibles.
+Décrochage scolaire | abandon scolaire; deperdition scolaire | Arrêt de l'école avant la fin du cycle, souvent lié à des difficultés sociales ou psychologiques.
+Surdoué | haut potentiel; haut potentiel intellectuel; hpi | Enfant ou adulte avec un potentiel intellectuel très supérieur à la moyenne.
+Handicap | situation de handicap; personne handicapee | Limitation de participation sociale résultant de l'interaction entre une déficience et l'environnement.
+Épilepsie de l'enfant | crises chez l'enfant | Crises épileptiques apparaissant dans l'enfance, nécessitant suivi médical et soutien à la scolarité.
+# Développement et troubles neuropsychiques > Troubles du comportement
+Trouble du comportement | troubles du comportement; difficultes de comportement | Comportements répétés et inadaptés qui gênent la vie familiale, scolaire ou sociale.
+Trouble oppositionnel avec provocation | top; opposition; enfant opposant | Colère, désobéissance et défi persistants envers les figures d'autorité.
+Trouble des conduites | trouble de conduite; conduites antisociales; delinquance juvenile | Comportements répétés qui violent les droits des autres ou les règles sociales.
+Agressivité | comportement agressif; violence de l'enfant | Comportement visant à blesser ou intimider, physiquement ou verbalement.
+Colère | acces de colere; rage; irritabilite | Émotion forte face à une frustration ou une injustice, utile quand elle est exprimée sans violence.
+Impulsivité | agir sans reflechir; manque de controle | Tendance à agir sans réfléchir aux conséquences.
+Hyperactivité | agitation; instabilite psychomotrice | Agitation motrice excessive et difficulté à rester en place.
+Opposition | refus; enfant qui dit non | Attitude de refus ; normale à certains âges, problématique si intense et durable.
+Caprices et crises | crises de colere de l'enfant; tantrum | Explosions émotionnelles fréquentes chez le jeune enfant qui apprend à gérer ses émotions.
+Mensonge | mentir; mensonges de l'enfant | Comportement fréquent chez l'enfant, qui peut traduire peur, imagination ou besoin d'attention.
+Vol | voler; vols de l'enfant | Prise d'objets appartenant à autrui ; à comprendre selon l'âge et le contexte.
+Fugue | fuguer; fugues de l'adolescent | Départ du domicile sans prévenir, souvent signe de conflit ou de détresse.
+Comportement à risque | prise de risque; conduites a risque | Comportements qui exposent à des dangers (substances, violence, sexualité non protégée).
+Conduites à risque | conduites dangereuses | Ensemble de comportements dangereux pour sa propre santé ou celle des autres.
+Isolement de l'enfant | enfant renferme; retrait social | Retrait d'un enfant des relations, pouvant signaler une souffrance.
+Régression | comportement regressif; retour en arriere | Retour temporaire à un comportement plus jeune (sucer son pouce, pipi au lit), souvent en réponse au stress.
+Tics | tic; troubles des tics; syndrome de gilles de la tourette | Mouvements ou sons brefs, soudains et répétitifs, involontaires.
+Sucer son pouce | succion du pouce; onychophagie | Habitude fréquente chez l'enfant qui apaise ; ronger ses ongles est un comportement voisin.
+Troubles du comportement chez l'adolescent | crise d'adolescence; adolescent difficile | Changements de comportement liés à l'adolescence, dont certains nécessitent un soutien.
+Gestion de la colère | maitriser sa colere; calmer sa colere | Ensemble de moyens (pause, respiration, expression de ses besoins) pour apaiser la colère.
+Punition | sanction; chatiment | Conséquence imposée à un comportement ; les punitions physiques et humiliantes sont nuisibles.
+Châtiments corporels | violence educative; fessee; coups educatifs | Usage de la force physique pour corriger un enfant ; contraire à ses droits et nocif pour son développement.
+Discipline positive | education positive; education sans violence | Éducation qui guide l'enfant avec fermeté et respect, sans violence.
+Renforcement positif | encouragement; recompense | Fait de valoriser un comportement pour qu'il se répète.
+Limites éducatives | cadre educatif; regles claires | Règles claires et cohérentes qui sécurisent l'enfant.
+Attachement | lien d'attachement; attachement securisant | Lien affectif précoce avec une figure de référence qui procure sécurité à l'enfant.
+Attachement insécure | attachement evitant; attachement desorganise | Lien d'attachement marqué par l'insécurité, pouvant influencer les relations futures.
+Séparation | separation parentale; divorce | Rupture du couple parental, pouvant générer de la détresse chez les enfants.
+Enfant témoin de violence | enfant exposé aux violences conjugales | Enfant exposé aux violences entre adultes du foyer, avec risques de troubles émotionnels.
+Enfant en situation de rue | enfants de la rue; enfant des rues; enfant de la rue | Enfant qui vit ou passe l'essentiel de son temps dans la rue, très exposé aux risques.
+Orphelin | enfant orphelin; orphelins et enfants vulnerables; oev | Enfant ayant perdu un ou ses deux parents, nécessitant protection et soutien.
+Enfant chef de ménage | menage dirige par un enfant | Enfant qui assume seul la responsabilité d'un foyer.
+Enfant soldat | enfants associes aux forces armees; enfants dans les conflits | Enfant recruté ou utilisé par un groupe armé ; relève des pires formes de violence faites aux enfants.
+Travail des enfants | travail enfantin; exploitation par le travail | Travail qui prive les enfants de leur enfance, de l'école et de leur santé.
+Mariage précoce | mariage des enfants; mariage force | Mariage avant 18 ans ; prive les filles de leurs droits et nuit à leur santé.
+Grossesse précoce | grossesse adolescente; grossesses chez les mineures | Grossesse chez une adolescente, souvent source d'exclusion et de détresse nécessitant un soutien.
+Harcèlement scolaire | intimidation scolaire; bullying; brimades | Violence répétée entre élèves (moqueries, coups, exclusion) provoquant une grande souffrance.
+Cyberharcèlement | harcelement en ligne; cyberintimidation | Harcèlement via internet, réseaux sociaux ou téléphone.
+Exposition aux écrans | temps d'ecran; ecrans et enfants | Usage des écrans, dont l'excès peut gêner sommeil, attention et relations.

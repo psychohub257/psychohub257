@@ -1,0 +1,56 @@
+// Fichier généré — voir tools/generate_data.py pour régénérer ou modifier la logique.
+// Pour personnaliser : éditez directement les objets ci-dessous (ou régénérez via le script).
+const PSYCHOHUB_REFERENTIEL = {
+  "Buhumuza": [
+    "Butaganzwa",
+    "Butihinda",
+    "Cankuzo",
+    "Gisagara",
+    "Gisuru",
+    "Muyinga",
+    "Ruyigi"
+  ],
+  "Bujumbura": [
+    "Bubanza",
+    "Bukinanyana",
+    "Cibitoke",
+    "Isare",
+    "Mpanda",
+    "Mugere",
+    "Mugina",
+    "Muhuta",
+    "Mukaza",
+    "Ntahangwa",
+    "Rwibaga"
+  ],
+  "Burunga": [
+    "Bururi",
+    "Makamba",
+    "Matana",
+    "Musongati",
+    "Nyanza",
+    "Rumonge",
+    "Rutana"
+  ],
+  "Butanyerera": [
+    "Busoni",
+    "Kayanza",
+    "Kiremba",
+    "Kirundo",
+    "Matongo",
+    "Muhanga",
+    "Ngozi",
+    "Tangara"
+  ],
+  "Gitega": [
+    "Bugendana",
+    "Gishubi",
+    "Gitega",
+    "Karusi",
+    "Kiganda",
+    "Muramvya",
+    "Mwaro",
+    "Nyabihanga",
+    "Shombo"
+  ]
+};

@@ -1,0 +1,123 @@
+# Santé mentale et bien-être > Notions générales
+Santé mentale | sante psychique; equilibre mental; ubuzima bwo mu mutwe | État de bien-être permettant de faire face aux tensions de la vie, de travailler et de participer à la communauté.
+Bien-être psychologique | bien etre mental; bien etre emotionnel | Sentiment d'équilibre, de sens et de capacité à gérer sa vie.
+Trouble mental | trouble psychique; maladie psychique | Perturbation notable de la pensée, des émotions ou du comportement, qui entraîne une souffrance ou une gêne importantes.
+Maladie mentale | maladies mentales; folie (terme courant) | Terme courant pour les troubles psychiques ; on lui préfère « trouble mental » pour éviter la stigmatisation.
+Problème de santé mentale | difficulte psychologique; souffrance psychique | Difficulté psychologique qui peut être passagère et ne constitue pas forcément un trouble.
+Souffrance psychique | detresse psychologique; mal-etre | Douleur morale intense qui retentit sur la vie quotidienne.
+Détresse psychologique | detresse emotionnelle | État de souffrance marqué par tension, tristesse, anxiété ou découragement.
+Continuum de la santé mentale | continuum | Idée que la santé mentale varie dans le temps, du bien-être aux troubles, sans frontière nette.
+Hygiène mentale | equilibre de vie; hygiene de vie psychique | Habitudes de vie qui protègent la santé mentale (sommeil, relations, activités, repos).
+Résilience | capacite de rebond; rebondir | Capacité de s'adapter et de se reconstruire après une épreuve.
+Estime de soi | valeur personnelle; image de soi | Jugement global que l'on porte sur sa propre valeur.
+Confiance en soi | assurance | Sentiment d'être capable d'agir et de réussir.
+Affirmation de soi | assertivite; savoir dire non | Capacité d'exprimer ses besoins et limites de façon claire et respectueuse.
+Santé mentale positive | bien-etre positif; epanouissement | Dimension de la santé mentale qui concerne l'épanouissement, pas seulement l'absence de trouble.
+Littératie en santé mentale | alphabetisation en sante mentale; connaissances en sante mentale | Connaissances permettant de reconnaître les troubles, chercher de l'aide et soutenir autrui.
+Santé mentale des enfants | sante mentale de l'enfant; psychologie de l'enfant | Bien-être émotionnel, comportemental et social des enfants.
+Santé mentale des adolescents | sante mentale des jeunes; psychologie de l'adolescent | Bien-être émotionnel et social des 10-19 ans, période de grands changements.
+Santé mentale des femmes | sante mentale feminine | Aspects de la santé mentale liés notamment à la grossesse, à la maternité et aux violences de genre.
+Santé mentale des personnes âgées | sante mentale du vieillissement; geriatrie psychiatrique | Santé mentale liée au vieillissement : deuils, isolement, troubles de la mémoire.
+Santé mentale périnatale | sante mentale maternelle; perinatalite | Santé mentale pendant la grossesse et la première année après la naissance.
+Santé mentale au travail | souffrance au travail; sante mentale professionnelle | Bien-être psychologique en milieu professionnel, lié à la charge, aux relations et au sens du travail.
+Santé mentale en milieu scolaire | sante mentale scolaire; bien-etre a l'ecole | Bien-être des élèves et des enseignants dans l'environnement scolaire.
+Santé mentale des réfugiés | sante mentale des deplaces; sante mentale des migrants | Soutien psychologique aux personnes déracinées par la guerre, l'exil ou le déplacement.
+Santé mentale et handicap | handicap psychique; handicap mental | Interactions entre troubles psychiques ou intellectuels et participation à la vie sociale.
+Santé mentale et santé physique | sante physique et mentale; corps et esprit | Lien étroit entre les deux : les troubles mentaux influencent la santé du corps et inversement.
+Troubles mentaux courants | troubles mentaux frequents; troubles mentaux communs | Troubles fréquents comme la dépression et l'anxiété, souvent traitables.
+Troubles mentaux sévères | troubles mentaux graves; troubles psychiques severes | Troubles durables et invalidants (psychoses, trouble bipolaire sévère) nécessitant un suivi.
+Écart thérapeutique | treatment gap; mhGAP | Écart entre le nombre de personnes ayant un trouble et celles qui reçoivent des soins.
+mhGAP | programme d'action mhgap; guide d'intervention mhgap | Programme de l'OMS aidant les soignants non spécialisés à prendre en charge les troubles mentaux.
+Organisation mondiale de la santé | oms; who | Agence des Nations Unies chargée de la santé publique mondiale.
+Santé publique | sante communautaire publique | Ensemble d'actions visant la santé de toute une population.
+# Santé mentale et bien-être > Prévention et promotion
+Promotion de la santé mentale | promotion sante mentale | Actions qui renforcent le bien-être et les ressources psychologiques d'une population.
+Prévention en santé mentale | prevention psychologique; prevenir les troubles | Actions qui réduisent l'apparition ou l'aggravation des troubles mentaux.
+Prévention primaire | prevention en amont | Actions agissant avant l'apparition du problème, auprès de toute la population.
+Prévention secondaire | depistage precoce; detection precoce | Repérage et prise en charge précoces pour limiter l'aggravation.
+Prévention tertiaire | prevention des rechutes; reduction des consequences | Actions limitant les conséquences et les rechutes d'un trouble déjà installé.
+Prévention universelle | prevention generale | Prévention destinée à toute la population.
+Prévention ciblée | prevention selective; prevention indiquee | Prévention destinée à des groupes particulièrement exposés.
+Sensibilisation | campagne de sensibilisation; sensibiliser | Action d'information qui aide le public à mieux comprendre un sujet.
+Éducation à la santé mentale | education a la sante mentale; education emotionnelle | Apprentissages visant à reconnaître et gérer émotions et difficultés.
+Lutte contre la stigmatisation | destigmatisation; reduire la stigmatisation | Actions qui combattent les préjugés envers les personnes ayant un trouble mental.
+Dépistage | depister; reperage | Recherche de signes d'un problème pour orienter rapidement vers une aide.
+Repérage précoce | reperage des signes; detection des signes d'alerte | Identification rapide de signes d'alerte pour agir avant l'aggravation.
+Signes d'alerte | signes avant-coureurs; signaux d'alarme | Changements inhabituels (sommeil, humeur, isolement) pouvant signaler une difficulté.
+Journée mondiale de la santé mentale | 10 octobre; journee sante mentale | Journée internationale de sensibilisation, célébrée le 10 octobre.
+Groupe à risque | population a risque; public a risque | Groupe plus exposé à certaines difficultés en raison de son contexte de vie.
+Compétences de vie | competences psychosociales; life skills | Habiletés (communication, décision, gestion du stress) qui aident à faire face à la vie.
+Compétences psychosociales | cps; habiletes psychosociales | Capacités à gérer ses émotions, communiquer, résoudre des problèmes et vivre avec les autres.
+Hygiène de vie | habitudes de vie saines; mode de vie sain | Habitudes protectrices : sommeil régulier, activité physique, alimentation, relations.
+Gestion du stress | gerer son stress; techniques anti stress | Méthodes pour réduire la tension : respiration, pauses, activité, soutien.
+Techniques de relaxation | relaxation; detente | Méthodes (respiration, relâchement musculaire) qui aident à apaiser corps et esprit.
+Respiration profonde | respiration abdominale; cohérence cardiaque | Respiration lente et régulière qui aide à calmer le stress.
+Activité physique et santé mentale | sport et moral; exercice physique | L'activité physique régulière contribue à réduire stress, anxiété et tristesse.
+Sommeil | dormir; qualite du sommeil | Fonction vitale de repos essentielle à l'équilibre émotionnel et à la mémoire.
+Éducation parentale | parentalite positive; soutien a la parentalite | Soutien aux parents pour répondre aux besoins affectifs et éducatifs de leurs enfants.
+Parentalité positive | education bienveillante; discipline positive | Éducation fondée sur le respect, la sécurité affective et des limites claires.
+Prévention du suicide | prevenir le suicide; prevention suicide | Ensemble d'actions pour repérer le risque, protéger et orienter les personnes en danger.
+Prévention des addictions | prevention drogues; prevention alcool | Actions qui réduisent l'usage problématique de substances.
+Prévention de la violence | prevenir la violence; non violence | Actions qui réduisent les violences familiales, sexuelles et communautaires.
+Lutte contre la stigmatisation à l'école | sensibilisation scolaire; clubs de sante mentale | Activités éducatives dans les écoles pour parler de santé mentale sans tabou.
+Information du public | communication sante; information sante | Diffusion d'informations claires pour aider chacun à prendre soin de sa santé mentale.
+# Santé mentale communautaire > Organisation
+Santé mentale communautaire | sante mentale de proximite; soins communautaires | Approche qui offre soutien et soins près du lieu de vie, avec l'implication de la communauté.
+Communauté | collectivite; population locale | Groupe de personnes partageant un lieu de vie, des liens et des intérêts communs.
+Colline | colline de residence; niveau colline | Subdivision administrative rurale de base au Burundi, regroupant plusieurs familles.
+Commune | collectivite locale; niveau communal | Entité administrative locale, subdivision de la province.
+Province | niveau provincial | Grande subdivision administrative du pays.
+Mobilisation communautaire | mobilisation sociale; implication communautaire | Processus qui engage la communauté à agir ensemble sur un problème.
+Dialogue communautaire | causerie communautaire; discussion communautaire | Échanges organisés pour réfléchir ensemble à un sujet local.
+Leaders communautaires | chefs communautaires; notables | Personnes influentes localement (autorités, religieux, aînés) dont l'appui facilite les actions.
+Acteurs communautaires | organisations a base communautaire; oc | Groupes et personnes qui agissent localement pour le bien-être de tous.
+Organisation communautaire | association locale; organisation de base | Groupe local qui mène des activités d'entraide et de développement.
+Organisation non gouvernementale | ong; association; organisation de la societe civile | Organisation indépendante de l'État qui mène des actions d'intérêt général.
+Société civile | acteurs non etatiques; osc | Ensemble des associations et citoyens qui agissent en dehors de l'État et du marché.
+Centre de santé mentale | centre sante mentale; centre psychiatrique; csm | Structure offrant évaluation, suivi et soins en santé mentale.
+Centre d'écoute | ligne d'ecoute; centre d ecoute | Lieu ou service de soutien offrant une écoute confidentielle.
+Centre psychosocial | centre d'accompagnement psychosocial; centre de soutien | Structure offrant écoute, soutien et orientation aux personnes en difficulté.
+Cabinet de consultation psychologique | cabinet psychologue; consultation privee | Lieu où un psychologue reçoit en consultation individuelle.
+Service de proximité | service de base; service de premiere ligne | Service accessible près du domicile des personnes.
+Dispositif d'écoute | ecoute telephonique; numero vert | Ligne téléphonique gratuite d'écoute et d'orientation.
+Soins primaires | soins de base; centre de sante | Premier niveau de soins, accessible dans la communauté.
+Intégration de la santé mentale aux soins primaires | integration soins primaires | Prise en charge des troubles mentaux courants dans les centres de santé de base.
+Système de santé | systeme sanitaire | Ensemble des services et professionnels qui assurent la santé d'une population.
+Accès aux soins | acces aux services; acces a l'aide | Possibilité réelle d'obtenir des soins (distance, coût, langue, stigmatisation).
+Continuité des soins | continuite de l'accompagnement | Suivi cohérent d'une personne entre différents services dans le temps.
+Pyramide des interventions | pyramide d'interventions mhpss; niveaux d'intervention | Modèle à quatre niveaux, des services de base aux soins spécialisés.
+Services de base et sécurité | niveau 1 pyramide; besoins de base | Premier niveau : eau, nourriture, abri, sécurité, respect des droits.
+Soutiens communautaires et familiaux | niveau 2 pyramide | Deuxième niveau : renforcement des liens familiaux et communautaires.
+Soutiens non spécialisés ciblés | niveau 3 pyramide | Troisième niveau : écoute et soutien individuels ou en groupe par des intervenants formés.
+Services spécialisés | niveau 4 pyramide; soins specialises | Quatrième niveau : soins psychiatriques ou psychologiques spécialisés.
+Médecine traditionnelle | tradipraticien; guerisseur; pratiques traditionnelles | Pratiques de soin ancrées dans la culture locale, parfois consultées pour des problèmes psychiques.
+Rituels communautaires | rites de passage; rites de deuil; ceremonies | Pratiques collectives marquant les étapes de la vie et du deuil, souvent protectrices.
+Bashingantahe | ubushingantahe; sages de la communaute | Institution traditionnelle burundaise de sages, historiquement chargée de médiation et de justice de proximité.
+Entraide communautaire | solidarite communautaire; entraide | Aide mutuelle entre membres d'une communauté.
+Associations d'épargne communautaires | tontine; groupes d'epargne; vsla | Groupes où des membres épargnent ensemble et s'entraident financièrement.
+# Réhabilitation psychosociale > Rétablissement
+Réhabilitation psychosociale | readaptation psychosociale; reinsertion psychosociale | Démarche aidant une personne ayant un trouble à retrouver autonomie et place dans la société.
+Rétablissement | recovery; retablissement personnel | Processus personnel de retour à une vie satisfaisante malgré les difficultés, avec ou sans symptômes.
+Autonomie | independance; vie autonome | Capacité de gérer sa vie quotidienne et ses décisions.
+Réadaptation | readaptation sociale; rehabilitation | Ensemble de mesures qui aident à retrouver des capacités perdues.
+Remédiation cognitive | entrainement cognitif; reeducation cognitive | Exercices visant à améliorer attention, mémoire et organisation.
+Entraînement aux habiletés sociales | habiletes sociales; competences sociales | Apprentissage de compétences de communication et de relation.
+Ergothérapie | ergotherapeute; activites therapeutiques | Pratique utilisant des activités concrètes pour retrouver ou développer l'autonomie.
+Logement accompagné | habitat accompagne; hebergement soutenu | Hébergement avec un soutien adapté pour vivre de façon autonome.
+Insertion sociale | integration sociale; inclusion dans la communaute | Participation d'une personne à la vie sociale et communautaire.
+Réinsertion sociale | reinsertion; retour dans la communaute | Retour à une place dans la société après une rupture (maladie, conflit, détention).
+Réinsertion socioprofessionnelle | reinsertion professionnelle; retour a l'emploi | Aide à retrouver un emploi ou une activité productive.
+Inclusion | inclusion sociale; societe inclusive | Fait de permettre à chacun de participer pleinement à la vie sociale, sans discrimination.
+Inclusion sociale | participation sociale | Accès égal de tous aux droits, services et relations sociales.
+Formation professionnelle | apprentissage; formation de metier | Apprentissage d'un métier favorisant l'autonomie économique.
+Éducation inclusive | ecole inclusive; scolarisation inclusive | Accueil de tous les enfants à l'école, y compris ceux ayant des besoins particuliers.
+Réintégration familiale | reunification familiale; retour en famille | Retour d'un enfant ou d'une personne dans sa famille avec accompagnement.
+Réintégration communautaire | accueil communautaire; reconciliation communautaire | Retour accepté d'une personne dans sa communauté.
+Réconciliation | reconciliation communautaire; paix sociale | Processus de reconstruction de relations après un conflit.
+Réparation | justice reparatrice; reparation morale | Démarche visant à reconnaître et à réparer un tort subi.
+Projet de vie | projet personnel; objectifs de vie | Ensemble d'objectifs et d'aspirations qu'une personne souhaite réaliser.
+Espoir | esperance; perspective d'avenir | Sentiment de pouvoir améliorer sa situation ; facteur important de rétablissement.
+Rechute | reapparition des symptomes | Retour des symptômes après une amélioration, qui peut faire partie du parcours.
+Plan de prévention des rechutes | plan de crise personnel; plan de rechute | Plan écrit repérant les signes d'alerte et les actions à entreprendre.
+Observance | adherence au traitement; suivi du traitement | Fait de suivre régulièrement le traitement et le suivi recommandés.
+Réseau de pairs | club de patients; groupe d'usagers | Réseau de personnes partageant la même expérience et s'entraidant.

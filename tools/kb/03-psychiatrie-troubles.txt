@@ -1,0 +1,166 @@
+# Psychiatrie et psychopathologie > Disciplines et notions
+Psychiatrie | psychiatre; medecine mentale | Spécialité médicale qui diagnostique et traite les troubles mentaux, y compris par médicaments.
+Psychologie | psychologie clinique; science du comportement | Discipline qui étudie les pensées, émotions, comportements et relations humaines.
+Psychologue | psy; psychologue clinicien | Professionnel formé en psychologie, qui évalue et accompagne sans prescrire de médicaments.
+Psychiatre | medecin psychiatre | Médecin spécialiste des troubles mentaux, pouvant prescrire des médicaments.
+Psychothérapeute | therapeute; psychotherapeute | Professionnel formé aux psychothérapies, qui accompagne les difficultés psychiques par la parole.
+Neurologue | neurologie | Médecin spécialiste des maladies du système nerveux (épilepsie, démences, etc.).
+Psychopathologie | etude des troubles mentaux | Étude des troubles mentaux, de leurs causes et de leur évolution.
+Diagnostic | diagnostic medical; poser un diagnostic | Identification d'un trouble par un professionnel qualifié après évaluation ; impossible à établir par simple échange écrit.
+Classification des troubles mentaux | cim; dsm; cim 11; dsm 5 | Systèmes de référence (CIM de l'OMS, DSM) décrivant les troubles mentaux.
+Symptôme | signe clinique; manifestation | Manifestation d'un trouble ressentie ou observée.
+Syndrome | ensemble de symptomes | Ensemble de symptômes qui apparaissent ensemble.
+Comorbidité | troubles associes; double diagnostic | Présence de plusieurs troubles chez une même personne.
+Pronostic | evolution probable | Évolution probable d'un trouble avec ou sans traitement.
+Étiologie | causes d'un trouble; origine | Étude des causes d'une maladie ou d'un trouble.
+Modèle biopsychosocial | modele bio psycho social; approche biopsychosociale | Modèle expliquant la santé par l'interaction de facteurs biologiques, psychologiques et sociaux.
+Vulnérabilité-stress | modele vulnerabilite stress | Idée qu'un trouble apparaît quand une fragilité rencontre des stress importants.
+Facteurs génétiques | heredite; antecedents familiaux | Part des gènes dans la vulnérabilité à certains troubles, jamais seule en cause.
+Examen clinique | evaluation clinique; entretien clinique | Évaluation des symptômes par entretien et observation.
+Évaluation psychologique | bilan psychologique; test psychologique | Évaluation structurée du fonctionnement psychologique par un psychologue.
+Échelle d'évaluation | questionnaire; echelle de depistage; auto-questionnaire | Outil standardisé pour repérer ou mesurer des symptômes ; ne remplace pas un diagnostic.
+PHQ-9 | phq9; questionnaire sur la sante du patient | Questionnaire de neuf questions qui aide à repérer une dépression.
+Urgence psychiatrique | urgence en sante mentale; crise psychiatrique | Situation où l'état mental met en danger la personne ou autrui et nécessite une aide immédiate.
+Hospitalisation psychiatrique | hospitalisation en psychiatrie; internement | Séjour en milieu hospitalier pour des soins psychiatriques intensifs.
+Soins sans consentement | hospitalisation sous contrainte; soins contraints | Soins imposés dans un cadre légal strict lorsqu'une personne ne peut consentir et se met en danger.
+Psychotropes | medicaments psychotropes; medicaments du mental | Médicaments agissant sur le psychisme (humeur, anxiété, sommeil, pensée).
+Antidépresseurs | antidepresseur | Médicaments traitant dépression et certains troubles anxieux ; effet progressif sur plusieurs semaines.
+Anxiolytiques | calmants; tranquillisants | Médicaments qui réduisent l'anxiété, à utiliser brièvement du fait du risque de dépendance.
+Antipsychotiques | neuroleptiques | Médicaments utilisés surtout dans les psychoses et certains troubles de l'humeur.
+Thymorégulateurs | stabilisateurs de l'humeur; regulateurs de l'humeur | Médicaments qui stabilisent l'humeur dans le trouble bipolaire.
+Effets secondaires | effets indesirables | Effets non souhaités d'un médicament, à signaler au médecin sans arrêter seul le traitement.
+Sevrage médicamenteux | arret brutal de traitement; syndrome de sevrage medicamenteux | Réactions pouvant survenir à l'arrêt brutal d'un médicament prescrit (hors dépendance à une substance) ; tout arrêt doit être encadré médicalement.
+# Psychiatrie et psychopathologie > Troubles de l'humeur
+Dépression | depression majeure; episode depressif; trouble depressif | Trouble de l'humeur durable, avec tristesse ou perte d'intérêt et retentissement sur la vie quotidienne. | tristesse persistante; perte d'intérêt; fatigue; troubles du sommeil ou de l'appétit; idées noires
+Trouble dépressif persistant | dysthymie | Dépression de faible intensité mais très durable (au moins deux ans chez l'adulte).
+Dépression saisonnière | trouble affectif saisonnier | Dépression revenant à la même période de l'année, souvent l'hiver.
+Dépression post-partum | depression du post partum; depression postnatale; baby blues persistant | Dépression survenant après un accouchement, nécessitant un soutien et un avis médical. | tristesse; épuisement; difficulté à s'occuper du bébé; culpabilité
+Baby blues | blues du post partum; blues apres accouchement | Baisse d'humeur brève et fréquente dans les jours suivant l'accouchement, qui passe spontanément.
+Dépression de l'adolescent | depression chez les jeunes | Dépression chez le jeune, souvent marquée par irritabilité, isolement et baisse des résultats scolaires.
+Dépression de la personne âgée | depression du sujet age | Dépression souvent confondue avec le vieillissement ; elle se soigne.
+Trouble bipolaire | maniaco depression; bipolarite; psychose maniaco depressive | Trouble alternant des phases d'excitation (manie) et de dépression. | périodes d'euphorie ou d'irritabilité; besoin de sommeil réduit; dépenses excessives; phases dépressives
+Manie | episode maniaque; exaltation | Phase d'humeur anormalement élevée ou irritable, avec énergie excessive et réduction du besoin de sommeil.
+Hypomanie | episode hypomaniaque | Forme atténuée de manie, sans perte de contact avec la réalité.
+Cyclothymie | trouble cyclothymique | Variations chroniques de l'humeur d'intensité modérée.
+Humeur | etat d'humeur; thymie | État émotionnel durable qui colore la perception de la vie.
+Trouble de la régulation de l'humeur | irritabilite chronique | Irritabilité et colères intenses et fréquentes chez l'enfant.
+Anhédonie | perte de plaisir | Incapacité à éprouver du plaisir pour des activités habituellement agréables.
+Idées suicidaires | pensees suicidaires; idees noires; envie de mourir | Pensées de mettre fin à ses jours : un signal grave nécessitant une aide immédiate.
+Risque suicidaire | danger suicidaire; crise suicidaire | Probabilité qu'une personne tente de se suicider, évaluée par un professionnel.
+Tentative de suicide | passage a l'acte suicidaire | Geste visant à mettre fin à ses jours ; nécessite des soins urgents et un suivi.
+Suicide | se suicider; suicider | Acte de se donner la mort ; il peut être évité par l'écoute, la protection et l'accès aux soins.
+Automutilation | auto-mutilation; self harm; se faire du mal | Blessures volontaires sur soi, souvent pour soulager une détresse ; un appel à l'aide à prendre au sérieux.
+Deuil pathologique | deuil complique; deuil prolonge | Deuil intense et prolongé qui empêche de reprendre une vie normale.
+Trouble de l'adaptation | reaction d'adaptation; reaction a un stress | Réaction émotionnelle excessive à un changement de vie, apparaissant dans les trois mois suivant l'événement.
+# Psychiatrie et psychopathologie > Troubles anxieux et apparentés
+Anxiété | angoisse; inquietude; nervosite | Sentiment d'inquiétude ou de peur face à une menace possible. | inquiétudes répétées; tension; palpitations; troubles du sommeil
+Trouble anxieux | troubles anxieux; anxiete pathologique | Anxiété excessive, persistante et gênante dans la vie quotidienne.
+Anxiété généralisée | trouble d'anxiete generalisee; tag; inquietude excessive | Inquiétude excessive et difficile à contrôler, sur de nombreux sujets, durant au moins six mois.
+Attaque de panique | crise de panique; crise d'angoisse; panique | Montée brutale de peur intense avec symptômes physiques (palpitations, souffle court, vertiges) ; elle passe en quelques minutes. | palpitations; souffle court; vertiges; peur de mourir
+Trouble panique | attaques de panique repetees | Attaques de panique répétées avec peur permanente d'en avoir de nouvelles.
+Phobie | peur irrationnelle; phobie specifique | Peur intense et disproportionnée d'un objet ou d'une situation précise, avec évitement.
+Phobie sociale | anxiete sociale; trouble d'anxiete sociale; timidite maladive | Peur intense du jugement des autres dans les situations sociales.
+Agoraphobie | peur des foules; peur des lieux publics | Peur de situations dont il serait difficile de s'échapper (foule, transports).
+Anxiété de séparation | angoisse de separation | Peur excessive d'être séparé des personnes auxquelles on est attaché.
+Mutisme sélectif | mutisme electif | Incapacité de parler dans certaines situations sociales alors qu'on parle ailleurs.
+Trouble obsessionnel compulsif | toc; obsessions; compulsions | Présence d'obsessions (pensées envahissantes) et de compulsions (gestes répétés) qui soulagent temporairement l'angoisse.
+Obsession | pensee obsedante; idee fixe | Pensée ou image récurrente et envahissante qui provoque de l'anxiété.
+Compulsion | rituel; geste repetitif | Comportement répétitif que la personne se sent obligée d'accomplir.
+Hypocondrie | anxiete de maladie; peur d'etre malade | Crainte persistante d'avoir une maladie grave malgré des examens rassurants.
+Trouble de l'accumulation | syllogomanie; accumulation compulsive | Difficulté persistante à se séparer d'objets, entraînant encombrement.
+Trichotillomanie | arrachage de cheveux | Arrachage répété de ses propres cheveux ou poils.
+Dysmorphophobie | trouble de dysmorphie corporelle; obsession d'un defaut physique | Préoccupation excessive pour un défaut d'apparence peu visible ou imaginaire.
+Anxiété de performance | trac; peur de l'echec; stress de performance | Anxiété liée à la peur de ne pas réussir une épreuve ou une tâche.
+Anxiété scolaire | peur de l'ecole; phobie scolaire; refus scolaire anxieux | Anxiété intense à l'idée d'aller à l'école, pouvant conduire à l'absentéisme.
+Stress | tension nerveuse; pression; surcharge | Réaction de l'organisme face à une demande ou menace perçue comme exigeante.
+Stress chronique | stress prolonge; stress durable | Stress qui dure dans le temps et finit par épuiser corps et esprit.
+Stress aigu | reaction aigue au stress | Réaction intense et brève après un événement bouleversant.
+Burn-out | burnout; epuisement professionnel; syndrome d'epuisement | Épuisement physique et émotionnel lié à un stress professionnel prolongé. | fatigue extrême; détachement; baisse d'efficacité; irritabilité
+Épuisement émotionnel | fatigue emotionnelle; usure emotionnelle | Sensation d'être vidé de ses ressources émotionnelles.
+Épuisement parental | burn out parental; fatigue parentale | Épuisement lié à la charge continue de l'éducation d'enfants.
+Surmenage | surcharge de travail; trop travailler | Fatigue due à un excès d'activité ou de responsabilités.
+# Psychiatrie et psychopathologie > Traumatisme et troubles associés
+Traumatisme psychologique | trauma; traumatisme; evenement traumatique; ihungabana | Choc psychique causé par un événement vécu comme menaçant ou bouleversant. | cauchemars; flashbacks; évitement; sursauts; hypervigilance
+Trouble de stress post-traumatique | tspt; psychotraumatisme; stress post traumatique; ptsd; tdp | Trouble pouvant survenir après un événement traumatique, avec reviviscences, évitement et état d'alerte durable.
+Trouble de stress aigu | reaction de stress aigu | Réaction traumatique intense durant de trois jours à un mois après l'événement.
+Reviviscence | flashback; reminiscences; souvenirs intrusifs | Retour involontaire et envahissant des souvenirs d'un événement traumatique.
+Cauchemars traumatiques | cauchemars; reves repetitifs | Rêves angoissants qui rejouent un événement traumatique.
+Évitement | eviter les rappels; fuite | Effort pour éviter pensées, lieux ou personnes rappelant le traumatisme.
+Hypervigilance | etat d'alerte; sursaut | État d'alerte permanent, avec sursauts et difficulté à se détendre.
+Trauma complexe | traumatisme complexe; traumatismes repetes | Conséquences de traumatismes répétés ou prolongés, souvent dans l'enfance.
+Traumatisme collectif | trauma collectif; trauma de guerre; trauma communautaire | Traumatisme touchant un groupe ou une communauté (guerre, massacre, catastrophe).
+Traumatisme transgénérationnel | trauma transgenerationnel; transmission du trauma | Transmission des effets d'un traumatisme d'une génération à la suivante.
+Stress post-traumatique chez l'enfant | trauma de l'enfant; trauma infantile | Réactions d'un enfant à un événement terrifiant : jeux répétitifs, cauchemars, régressions.
+Sidération | etat de choc; choc emotionnel | Blocage temporaire des réactions face à un événement soudain et terrible.
+Dissociation | detachement; deconnexion; depersonnalisation | Sensation de coupure avec soi-même, son corps ou la réalité.
+Dépersonnalisation | sentiment d'irrealite; etrangete de soi | Sentiment d'être étranger à soi-même ou de se voir de l'extérieur.
+Déréalisation | monde irreel; sentiment d'irrealite du monde | Sensation que le monde environnant est irréel ou lointain.
+Amnésie dissociative | perte de memoire traumatique | Incapacité à se souvenir d'informations personnelles importantes liées à un stress ou trauma.
+Trouble dissociatif de l'identité | personnalite multiple; identites multiples | Trouble rare où coexistent plusieurs états d'identité distincts, associé à des traumatismes précoces.
+Culpabilité du survivant | culpabilite d'avoir survecu | Sentiment de faute d'avoir survécu alors que d'autres sont morts ou blessés.
+Honte | sentiment de honte; humiliation | Émotion douloureuse liée à l'impression d'être défectueux ou indigne.
+Culpabilité | sentiment de culpabilite; remords | Sentiment d'avoir fait du tort ; peut devenir excessive après un trauma.
+Perte ambiguë | disparition; deuil sans corps | Perte sans certitude ni preuve du décès (personne disparue), rendant le deuil difficile.
+Désensibilisation et retraitement par les mouvements oculaires | emdr | Thérapie structurée pour traiter les souvenirs traumatiques, pratiquée par des professionnels formés.
+Thérapie centrée sur le trauma | therapie du trauma; therapie focalisee sur le trauma | Psychothérapies spécifiques pour traiter les conséquences d'un traumatisme.
+Exposition progressive | exposition graduelle; desensibilisation | Confrontation progressive et accompagnée à ce qui fait peur pour réduire l'évitement.
+Technique d'ancrage | grounding; exercice d'ancrage; ancrage | Exercice ramenant l'attention au moment présent (sens, respiration) pour calmer l'angoisse.
+# Psychiatrie et psychopathologie > Psychoses et personnalité
+Psychose | trouble psychotique; episode psychotique; delire | Perte de contact avec la réalité, avec hallucinations ou idées délirantes. | hallucinations; idées délirantes; discours désorganisé; repli
+Schizophrénie | trouble schizophrenique | Trouble psychotique chronique avec délires, hallucinations et retrait social, qui se soigne et se stabilise avec un suivi. | délires; hallucinations; repli social; discours désorganisé
+Délire | idee delirante; delires | Conviction fausse, inébranlable, qui ne se réduit pas par le raisonnement.
+Hallucination | halluciner; entendre des voix; voir des choses | Perception sans stimulus réel (voix, images), vécue comme réelle.
+Paranoïa | personnalite paranoiaque; mefiance extreme; delire de persecution | Méfiance excessive et idée d'être menacé ou persécuté.
+Trouble schizoaffectif | schizo affectif | Trouble combinant symptômes psychotiques et troubles de l'humeur.
+Trouble délirant persistant | delire chronique | Idées délirantes durables sans autre symptôme important.
+Psychose brève | bouffee delirante; episode psychotique bref | Épisode psychotique de courte durée, souvent lié à un stress intense.
+Catatonie | etat catatonique; stupeur | État de grande perturbation motrice : immobilité, mutisme ou agitation sans but.
+Symptômes négatifs | repli; apragmatisme; emoussement affectif | Diminution de l'expression émotionnelle, de la motivation et des relations.
+Symptômes positifs | symptomes productifs; delire hallucinations | Symptômes ajoutés à l'expérience normale : hallucinations, délires.
+Première crise psychotique | premier episode psychotique; premier episode | Premier épisode psychotique, où une prise en charge précoce améliore le pronostic.
+Trouble de la personnalité | troubles de la personnalite; personnalite pathologique | Mode durable de pensée, d'émotion et de comportement qui s'écarte des attentes culturelles et gêne la vie.
+Trouble de personnalité borderline | borderline; personnalite limite; etat limite | Instabilité des émotions, de l'image de soi et des relations, avec peur de l'abandon.
+Trouble de la personnalité antisociale | psychopathie; sociopathie; personnalite antisociale | Mépris persistant des droits d'autrui et des règles, avec peu de remords.
+Trouble de la personnalité narcissique | narcissisme pathologique; narcissique | Besoin excessif d'admiration et manque d'empathie.
+Trouble de la personnalité évitante | personnalite evitante | Évitement social lié à une peur intense du rejet et du jugement.
+Trouble de la personnalité dépendante | personnalite dependante | Besoin excessif d'être pris en charge, avec peur de l'abandon.
+Trouble de la personnalité obsessionnelle | personnalite obsessionnelle; perfectionnisme rigide | Perfectionnisme, besoin de contrôle et rigidité qui gênent la vie.
+Trouble de la personnalité histrionique | personnalite histrionique | Recherche excessive d'attention et expression émotionnelle théâtrale.
+Trouble de la personnalité schizoïde | personnalite schizoide | Détachement des relations et expression émotionnelle limitée.
+Trouble de la personnalité schizotypique | personnalite schizotypique | Particularités de pensée, de perception et inconfort dans les relations proches.
+Trouble de la personnalité paranoïaque | personnalite paranoiaque | Méfiance et suspicion généralisées envers les autres.
+Thérapie dialectique comportementale | tcd; dbt | Thérapie structurée utile dans les troubles émotionnels intenses (notamment borderline).
+# Psychiatrie et psychopathologie > Alimentation, sommeil, corps
+Troubles des conduites alimentaires | tca; trouble alimentaire; troubles alimentaires | Perturbations graves du comportement alimentaire et de l'image du corps.
+Anorexie mentale | anorexie; trouble anorexique | Restriction alimentaire sévère avec peur intense de grossir et perception faussée du corps.
+Boulimie | boulimie nerveuse; crises de boulimie | Crises d'hyperphagie suivies de comportements pour éviter la prise de poids (vomissements, jeûne).
+Hyperphagie boulimique | hyperphagie; crises de compulsion alimentaire | Crises de grande consommation alimentaire avec perte de contrôle, sans comportements compensatoires.
+Image corporelle | image du corps; perception du corps | Façon dont on perçoit et juge son propre corps.
+Insomnie | troubles du sommeil; difficulte a dormir; insomnies | Difficulté à s'endormir ou à rester endormi, avec fatigue le jour.
+Hypersomnie | somnolence excessive; dormir trop | Somnolence ou besoin excessif de sommeil durant la journée.
+Cauchemars | terreurs nocturnes; reves angoissants | Rêves effrayants qui réveillent ; les terreurs nocturnes chez l'enfant surviennent sans souvenir au réveil.
+Hygiène du sommeil | rythme de sommeil; habitudes de sommeil | Habitudes favorisant un bon sommeil (horaires réguliers, environnement calme, peu d'écrans).
+Troubles somatoformes | symptomes somatiques; somatisation; troubles somatiques fonctionnels | Symptômes physiques réels sans cause médicale suffisante, souvent liés à la souffrance psychique.
+Somatisation | douleurs psychosomatiques; expression corporelle de la souffrance | Expression corporelle d'une souffrance psychologique (maux de ventre, maux de tête).
+Maladie psychosomatique | psychosomatique | Maladie physique dans laquelle des facteurs psychologiques jouent un rôle important.
+Trouble conversif | trouble neurologique fonctionnel; conversion | Symptômes neurologiques (paralysie, perte de la voix) non expliqués par une lésion et liés au psychisme.
+Douleur chronique | douleurs persistantes; douleur psychologique | Douleur durable influencée par des facteurs physiques, émotionnels et sociaux.
+Fatigue chronique | fatigue persistante; asthenie | Fatigue durable non soulagée par le repos, à explorer médicalement.
+Énurésie | pipi au lit; incontinence nocturne | Émissions involontaires d'urine la nuit chez l'enfant après l'âge de la propreté.
+Encoprésie | incontinence fecale de l'enfant | Selles émises de façon répétée dans des lieux inappropriés après l'âge de la propreté.
+# Psychiatrie et psychopathologie > Troubles neurocognitifs et neurologiques
+Troubles neurocognitifs | demence; troubles cognitifs | Déclin des fonctions mentales (mémoire, attention, langage) plus marqué que l'âge normal.
+Démence | demences; demence senile | Syndrome de déclin progressif des fonctions cognitives qui gêne l'autonomie.
+Maladie d'Alzheimer | alzheimer | Cause fréquente de démence, avec troubles progressifs de la mémoire et de l'orientation.
+Maladie de Parkinson | parkinson | Maladie neurologique avec tremblements et lenteur des mouvements, pouvant s'accompagner de troubles de l'humeur.
+Épilepsie | crise d'epilepsie; crises convulsives; epileptique | Maladie neurologique caractérisée par des crises répétées ; fréquente et souvent stigmatisée.
+Confusion mentale | delirium; etat confusionnel | Trouble brutal de l'attention et de la conscience, souvent d'origine médicale ; nécessite une consultation urgente.
+Trouble de la mémoire | oubli; perte de memoire; amnesie | Difficulté à enregistrer ou retrouver des souvenirs.
+Traumatisme crânien | commotion cerebrale; choc a la tete | Choc à la tête pouvant entraîner des troubles de l'attention, de l'humeur et de la mémoire.
+Accident vasculaire cérébral | avc | Interruption de la circulation sanguine dans le cerveau, pouvant entraîner des séquelles cognitives et émotionnelles.
+Retard mental | deficience intellectuelle; handicap intellectuel; trouble du developpement intellectuel | Limitations importantes du fonctionnement intellectuel et de l'adaptation, apparaissant dans l'enfance.
+Neuropsychologie | neuropsychologue; bilan neuropsychologique | Étude des liens entre cerveau, cognition et comportement.
+Cerveau et émotions | systeme limbique; amygdale | Les émotions impliquent des régions cérébrales comme l'amygdale et le cortex préfrontal.
+Neurotransmetteurs | serotonine; dopamine; messagers chimiques | Substances chimiques qui transmettent les messages entre neurones et influencent l'humeur.
+Paludisme cérébral | neuropaludisme | Forme grave de paludisme pouvant laisser des séquelles neurologiques ; à traiter en urgence.
+Santé mentale et VIH | vih et sante mentale; sida et sante mentale | Le VIH peut s'accompagner de stress, dépression et stigmatisation nécessitant un soutien psychosocial.

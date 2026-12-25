@@ -1,0 +1,86 @@
+# Psychosocial et accompagnement > Compléments
+Détresse morale | souffrance morale; mal moral | Souffrance liée à un conflit de valeurs ou à un sentiment d'injustice.
+Stress traumatique | stress lie a un trauma | Tension intense persistante après un événement traumatique.
+Stress au travail | stress professionnel; pression au travail | Stress lié à la charge, aux relations ou à l'insécurité de l'emploi.
+Stress scolaire | stress des examens; pression scolaire | Stress lié aux études, aux notes et aux examens.
+Stress des examens | trac d'examen; peur des examens | Tension avant un examen, réductible par préparation, repos et respiration.
+Gestion du temps | organisation; planification | Organisation des tâches pour réduire la surcharge et le stress.
+Équilibre vie privée vie professionnelle | equilibre de vie; conciliation travail famille | Équilibre entre obligations professionnelles et vie personnelle.
+Harcèlement moral | harcelement au travail; mobbing | Agissements répétés qui dégradent les conditions de travail et la santé d'une personne.
+Conflit au travail | tensions professionnelles; mauvaise ambiance | Désaccord entre collègues ou avec la hiérarchie.
+Orientation professionnelle | choix de carriere; choix de metier | Aide à choisir une voie professionnelle selon ses intérêts et capacités.
+Développement personnel | croissance personnelle; amelioration de soi | Démarche pour mieux se connaître et progresser.
+Épanouissement | realisation de soi; bien etre durable | Sentiment de réaliser son potentiel et de vivre en accord avec ses valeurs.
+Sens de la vie | raison de vivre; projet existentiel | Sentiment que sa vie a une direction et une valeur.
+Optimisme | pensee positive; vision positive | Tendance à envisager l'avenir de façon positive.
+Pensée positive | positivite; penser positif | Orientation de la pensée vers les aspects constructifs, sans nier les difficultés.
+Psychologie positive | science du bonheur; forces de caractere | Étude scientifique de ce qui favorise l'épanouissement.
+Bonheur | etre heureux; satisfaction de vie | Sentiment durable de satisfaction et de joie.
+Gestion de la peur | surmonter sa peur; vaincre sa peur | Techniques d'exposition progressive et de respiration pour réduire la peur.
+Timidité excessive | trop timide | Difficulté marquée à interagir avec les autres, qui peut limiter la vie sociale.
+Prise de parole en public | parler en public; peur de parler en public | Peur fréquente, atténuée par la préparation et l'entraînement.
+Gestion de la frustration | tolerance a la frustration | Capacité d'accepter qu'un besoin ne soit pas immédiatement satisfait.
+Patience | tolerance; savoir attendre | Capacité de supporter un retard ou une difficulté sans s'énerver.
+Responsabilité | sens des responsabilites | Capacité d'assumer ses actes et leurs conséquences.
+Empathie cognitive | comprendre le point de vue | Capacité de comprendre le point de vue d'autrui.
+Altruisme | generosite; don de soi | Souci désintéressé du bien-être d'autrui.
+Solidarité | entraide sociale; fraternite | Soutien mutuel entre personnes d'un même groupe ou de groupes différents.
+Résilience communautaire | resilience collective; communaute resiliente | Capacité d'une communauté à se relever ensemble après une épreuve.
+Mémoire collective | histoire commune; memoire sociale | Souvenirs partagés par un groupe, importants pour le deuil collectif.
+Transformation des conflits | gestion pacifique des conflits | Approche qui transforme les relations conflictuelles en relations constructives.
+Éducation à la paix | culture de la paix; education civique | Apprentissage de valeurs de respect et de résolution pacifique des conflits.
+Citoyenneté | participation citoyenne; civisme | Participation responsable à la vie de la cité.
+Jeunes et emploi | insertion des jeunes; emploi des jeunes | Accès des jeunes à une activité qui offre autonomie et dignité.
+Entrepreneuriat des jeunes | auto emploi; petits metiers | Création d'activités par les jeunes, soutenant leur autonomie.
+Alphabétisation | savoir lire; lecture et ecriture | Apprentissage de la lecture et de l'écriture, qui renforce l'autonomie.
+Accès à l'eau et à l'hygiène | eau potable; hygiene; wash | Conditions de base qui protègent la santé et la dignité.
+Logement | habitat; abri | Besoin de base dont l'absence nuit gravement à la santé mentale.
+Nutrition | alimentation; malnutrition infantile | Alimentation suffisante et variée, essentielle au développement du cerveau de l'enfant.
+Santé sexuelle et reproductive | sante reproductive; planification familiale | Santé liée à la sexualité et à la reproduction.
+Éducation sexuelle | education a la sexualite; education a la vie | Information adaptée à l'âge sur le corps, les relations et la prévention.
+Sexualité | vie sexuelle; intimite | Dimension de la vie humaine, liée au plaisir, aux relations et à l'identité.
+Troubles sexuels | dysfonctionnement sexuel; difficultes sexuelles | Difficultés de désir ou de fonctionnement sexuel, souvent liées au stress.
+Contraception | planning familial; methodes contraceptives | Moyens d'éviter une grossesse non désirée.
+VIH et sida | vih; sida; infection par le vih | Infection grave mais contrôlable par le traitement ; la stigmatisation pèse sur la santé mentale.
+Dépistage du VIH | test vih; depistage volontaire | Test confidentiel permettant de connaître son statut et de se soigner précocement.
+Tuberculose | tb; toux persistante | Maladie infectieuse curable, dont la stigmatisation peut retarder les soins.
+Paludisme | malaria; fievre | Maladie parasitaire fréquente, dont la forme grave est une urgence.
+Maladies chroniques | diabete; hypertension; maladie de longue duree | Maladies durables qui retentissent sur le moral et nécessitent un soutien.
+Cancer | tumeur; maladie cancereuse | Maladie grave dont l'annonce provoque un choc émotionnel important.
+Handicap moteur | paralysie; mobilite reduite | Limitation du mouvement, nécessitant adaptation de l'environnement et soutien psychologique.
+Surdité | sourd; malentendant | Déficience auditive qui peut isoler si la communication n'est pas adaptée.
+Cécité | aveugle; malvoyant | Perte de la vue, nécessitant accompagnement et accessibilité.
+Albinisme | personnes albinos; peau albinos | Particularité génétique liée à une absence de pigment, qui expose à la stigmatisation.
+Santé des adolescents | sante des jeunes; clubs de jeunes | Besoins spécifiques de santé physique et émotionnelle des jeunes.
+Orientation scolaire | choix d'etudes; orientation des eleves | Aide aux élèves pour choisir leur parcours scolaire.
+Climat scolaire | ambiance de l'ecole; vie scolaire | Qualité des relations et de la sécurité à l'école.
+Absentéisme scolaire | absences a l'ecole; abandon des etudes | Absences répétées à l'école, signe parfois de difficultés personnelles.
+Relations enseignants-élèves | relation pedagogique; enseignants et eleves | Qualité des relations entre enseignants et élèves, facteur de bien-être scolaire.
+Violence à l'école | violences scolaires; insecurite scolaire | Violences commises dans le cadre scolaire.
+Cour de récréation | recreation; jeux entre enfants | Moment d'activités libres qui favorise le lien social.
+Club de santé mentale | club scolaire; club d'ecoute | Groupe d'élèves ou de jeunes pour parler de santé mentale et s'entraider.
+Théâtre communautaire | theatre participatif; theatre forum | Pièce jouée avec la communauté pour aborder des sujets sensibles.
+Radio communautaire | emission de radio; sensibilisation radiophonique | Média local utilisé pour informer et sensibiliser les populations.
+Contes et proverbes | tradition orale; proverbes | Ressources culturelles qui transmettent valeurs et réconfort.
+Chants et danses | danse; chant; expression collective | Expressions culturelles qui rassemblent et soulagent.
+Sport et jeux | activites sportives; football | Activités collectives qui favorisent la santé et le lien social.
+Jardinage thérapeutique | activite agricole; travail de la terre | Activité de culture qui aide à retrouver calme et utilité.
+Rituel de passage | initiation; transition de vie | Cérémonie marquant une étape de la vie.
+Confession et pardon | reconciliation religieuse; aveu | Pratique religieuse de reconnaissance d'une faute et de pardon.
+Prière | priere; recueillement religieux | Pratique spirituelle qui peut apporter apaisement et soutien.
+Entretien d'orientation | entretien de referencement | Rencontre visant à orienter vers le bon service.
+Rapport d'activités | rapport; bilan d'activités | Document présentant les actions réalisées par une structure.
+Suivi-évaluation | suivi evaluation; monitoring | Mesure régulière des résultats d'un programme pour l'améliorer.
+Cartographie des services | repertoire des services; carte des services | Liste organisée des services disponibles dans une zone.
+Plaidoyer | sensibilisation des decideurs; advocacy | Actions visant à convaincre les décideurs de défendre une cause.
+Renforcement des capacités | formation; capacitation | Formation et appui pour que des personnes ou organisations deviennent plus compétentes.
+Appui psychosocial en milieu scolaire | soutien psychosocial a l'ecole | Activités de soutien émotionnel et social pour les élèves.
+Soutien aux enseignants | bien-etre des enseignants | Accompagnement des enseignants confrontés à des élèves en détresse.
+Soutien aux jeunes et étudiants | aide aux etudiants; appui aux etudiants | Accompagnement des jeunes face au stress, aux études et à l'avenir.
+Accueil et information de premier niveau | premier niveau d'accueil; information de base | Premier accueil qui informe et oriente vers le service adapté.
+Activités de reconstruction post-crise | reconstruction apres crise; relevement apres crise | Activités qui aident personnes et communautés à se reconstruire après une crise.
+Appui aux familles | accompagnement des familles | Soutien aux familles pour renforcer leur capacité à protéger et soutenir leurs membres.
+Sensibilisation communautaire | information communautaire; causeries educatives | Information du public dans les communautés sur la santé mentale et la protection.
+Médiation et gestion de conflits | gestion de conflits locale | Aide pour résoudre les conflits entre personnes ou groupes.
+Orientation vers des professionnels | referencement vers un professionnel | Aide à contacter le professionnel adapté.
+Écoute et soutien psychologique | ecoute psychologique | Espace d'écoute confidentielle pour exprimer ses difficultés.

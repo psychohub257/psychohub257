@@ -1,0 +1,101 @@
+# Émotions et mécanismes psychologiques > Émotions
+Émotion | emotions; ressenti | Réaction brève du corps et de l'esprit face à une situation importante pour soi.
+Sentiment | etat affectif; ressenti durable | État affectif plus durable et moins intense que l'émotion.
+Peur | crainte; effroi; frayeur | Émotion de protection face à un danger réel ou perçu.
+Tristesse | chagrin; peine; agahinda | Émotion naturelle liée à une perte ou une déception.
+Joie | bonheur; contentement | Émotion positive liée à une satisfaction ou un plaisir.
+Dégoût | repulsion; aversion | Émotion de rejet face à ce qui est perçu comme nuisible ou contraire à ses valeurs.
+Surprise | etonnement | Émotion brève face à un événement inattendu.
+Jalousie | envie; rivalite | Émotion liée à la peur de perdre l'affection d'une personne au profit d'une autre.
+Frustration | contrariete; deception | Émotion ressentie quand un besoin ou un désir est empêché.
+Anxiété d'anticipation | peur de l'avenir; inquietude anticipatoire | Inquiétude liée à ce qui pourrait arriver.
+Solitude | sentiment de solitude; se sentir seul | Sentiment subjectif de manque de liens satisfaisants.
+Ennui | desoeuvrement; lassitude | État de manque d'intérêt ou de stimulation.
+Sentiment d'impuissance | impuissance; desespoir | Sensation de ne pouvoir rien changer à sa situation.
+Sentiment d'abandon | abandon; rejet | Sentiment douloureux d'être délaissé ou rejeté.
+Gratitude | reconnaissance; remerciement | Sentiment de reconnaissance qui renforce le bien-être.
+Intelligence émotionnelle | competence emotionnelle; qi emotionnel | Capacité de reconnaître, comprendre et gérer ses émotions et celles des autres.
+Régulation émotionnelle | gestion des emotions; gerer ses emotions; maitrise emotionnelle | Capacité de moduler l'intensité et l'expression de ses émotions.
+Expression des émotions | exprimer ses emotions; parler de ses emotions | Fait de mettre des mots sur ce qu'on ressent.
+Alexithymie | difficulte a nommer ses emotions | Difficulté à identifier et décrire ses émotions.
+Labilité émotionnelle | emotivite; hypersensibilite emotionnelle | Changements d'émotions rapides et intenses.
+Hypersensibilité | grande sensibilite; hyperemotivite | Sensibilité particulièrement forte aux stimulations et aux émotions.
+Apathie | manque d'energie; indifference | Diminution de la motivation et de la réactivité émotionnelle.
+# Émotions et mécanismes psychologiques > Pensée et cognition
+Cognition | processus cognitifs; fonctions cognitives | Ensemble des processus mentaux : attention, mémoire, langage, raisonnement.
+Attention | concentration; focalisation | Capacité de se concentrer sur une information en ignorant le reste.
+Concentration | se concentrer; difficulte de concentration | Capacité de maintenir son attention sur une tâche.
+Mémoire | memoriser; capacite de memoire | Capacité d'enregistrer, conserver et retrouver des informations.
+Oubli | oublier; trous de memoire | Perte d'accès à une information, souvent normale et aggravée par le stress.
+Apprentissage | apprendre; processus d'apprentissage | Processus par lequel on acquiert connaissances et comportements.
+Langage | communication verbale; parole | Capacité de communiquer par les mots.
+Raisonnement | reflexion; pensee logique | Processus de réflexion qui permet de tirer des conclusions.
+Prise de décision | decision; choix | Processus consistant à choisir entre plusieurs options.
+Pensée automatique | pensees automatiques; pensee spontanee | Pensée rapide et involontaire qui surgit face à une situation et influence l'émotion.
+Pensée négative | pensees negatives; pessimisme | Tendance à interpréter les situations de façon sombre.
+Rumination | ruminer; penser trop; overthinking; tourner en rond | Pensées répétitives centrées sur un problème, sans avancer vers une solution.
+Distorsion cognitive | erreur de pensee; pensee deformee | Façon biaisée d'interpréter une situation, entretenant émotions négatives.
+Catastrophisme | pensee catastrophique; imaginer le pire | Tendance à imaginer le pire scénario.
+Généralisation excessive | generalisation abusive; tout ou rien | Tirer une règle générale d'un seul événement.
+Pensée dichotomique | tout ou rien; pensee noir ou blanc | Voir les choses en extrêmes sans nuance.
+Biais cognitif | biais de pensee | Tendance systématique à traiter l'information de façon déformée.
+Biais de confirmation | confirmation de croyance | Tendance à retenir ce qui confirme ce qu'on croit déjà.
+Dissonance cognitive | contradiction interne | Inconfort ressenti quand croyances et actes se contredisent.
+Croyances limitantes | croyances negatives; croyance sur soi | Idées sur soi ou le monde qui freinent l'action.
+Restructuration cognitive | recadrage; reevaluer ses pensees | Technique consistant à examiner et nuancer des pensées négatives.
+Métacognition | penser sur sa pensee | Capacité de réfléchir à son propre fonctionnement mental.
+Perception | percevoir; interpretation | Façon dont le cerveau interprète les informations sensorielles.
+Intelligence | qi; capacites intellectuelles | Ensemble des capacités de comprendre, raisonner et s'adapter.
+Créativité | imagination; pensee creative | Capacité d'imaginer des idées nouvelles et utiles.
+Conscience de soi | connaissance de soi; introspection | Capacité de se connaître et d'observer ses pensées et émotions.
+Pleine conscience | mindfulness; meditation de pleine conscience; attention au present | Attention volontaire portée au moment présent, sans jugement.
+Méditation | meditation; recueillement | Pratique d'attention et de calme qui aide à la détente.
+# Émotions et mécanismes psychologiques > Mécanismes de défense et apprentissage
+Mécanisme de défense | mecanismes de defense; defense psychique | Processus souvent inconscient protégeant d'une émotion pénible.
+Déni | nier; refus de la realite | Refus d'admettre une réalité douloureuse.
+Refoulement | refouler; refoule | Mise à l'écart de la conscience d'un souvenir ou d'un désir pénible.
+Projection | projeter; attribuer a l'autre | Attribution à autrui de ses propres sentiments inavouables.
+Rationalisation | justification; se justifier | Explication logique donnée pour masquer une motivation réelle.
+Déplacement | deplacer sa colere; transfert de colere | Transfert d'une émotion vers une cible moins menaçante.
+Sublimation | transformation positive | Transformation d'une pulsion en activité valorisée (art, sport).
+Régression psychologique | retour a un stade anterieur | Retour à un mode de fonctionnement plus immature sous l'effet du stress.
+Évitement émotionnel | eviter ses emotions; fuite emotionnelle | Tendance à fuir les émotions difficiles, qui les entretient à long terme.
+Isolement affectif | coupure emotionnelle | Mise à distance des émotions associées à un événement.
+Idéalisation | ideal | Attribution de qualités excessives à une personne.
+Clivage | tout bon tout mauvais; clivage psychique | Division des personnes ou de soi en tout bon ou tout mauvais.
+Transfert | transfert psychanalytique | Report sur le thérapeute de sentiments liés à des relations passées.
+Contre-transfert | reactions du therapeute | Réactions émotionnelles du thérapeute envers la personne accompagnée.
+Inconscient | psychisme inconscient | Part du fonctionnement psychique dont on n'a pas conscience.
+Conditionnement classique | pavlov; apprentissage par association | Apprentissage par association entre deux stimuli.
+Conditionnement opérant | skinner; apprentissage par consequences | Apprentissage dans lequel les conséquences modifient la fréquence d'un comportement.
+Apprentissage social | apprentissage par imitation; modelage; bandura | Apprentissage par l'observation et l'imitation d'autrui.
+Habitude | routine; automatisme | Comportement devenu automatique à force de répétition.
+Motivation | envie d'agir; moteur d'action | Force qui pousse à agir pour atteindre un but.
+Motivation intrinsèque | motivation interne | Motivation venant de l'intérêt ou du plaisir pris à l'activité.
+Motivation extrinsèque | motivation externe; recompense externe | Motivation venant d'une récompense ou d'une contrainte extérieure.
+Procrastination | remettre a plus tard; reporter | Tendance à remettre à plus tard des tâches importantes.
+Perfectionnisme | exigence excessive; peur de l'erreur | Exigences très élevées envers soi, avec peur de l'échec.
+Auto-efficacité | sentiment d'efficacite personnelle | Croyance en sa capacité d'accomplir une tâche.
+Locus de contrôle | lieu de controle | Perception de contrôler ou non ce qui nous arrive.
+Impuissance apprise | impuissance acquise; learned helplessness | État de passivité après des échecs répétés perçus comme inévitables.
+Autocompassion | bienveillance envers soi; se traiter avec gentillesse | Attitude de bienveillance envers soi-même dans l'épreuve.
+Dialogue intérieur | discours interne; voix interieure | Discours intérieur qu'on se tient, parfois très critique.
+Personnalité | traits de personnalite; caractere | Ensemble des traits durables qui caractérisent la façon de penser, sentir et agir.
+Tempérament | temperament de base | Base biologique de la personnalité, présente dès la naissance.
+Identité | sentiment d'identite; construction identitaire | Sentiment de qui l'on est, construit au fil du temps.
+Image de soi | representation de soi; concept de soi | Représentation qu'on a de soi-même.
+Besoins fondamentaux | pyramide de maslow; besoins de base | Besoins essentiels (sécurité, lien, estime) dont la satisfaction soutient la santé mentale.
+Psychologie sociale | psychologie des groupes; comportement social | Étude de l'influence des autres sur nos pensées et comportements.
+Conformité | conformisme; pression du groupe | Tendance à adopter le comportement du groupe.
+Influence sociale | pression sociale; influence | Façon dont les autres affectent nos opinions et actes.
+Obéissance à l'autorité | soumission a l'autorite | Tendance à suivre les ordres d'une autorité, même contre ses valeurs.
+Stéréotype | prejuge; cliche | Croyance simplifiée et généralisée sur un groupe.
+Préjugé | prejuges; idee preconcue | Jugement négatif porté sans connaissance suffisante sur un groupe.
+Effet de groupe | comportement de foule; effet de foule | Modification du comportement des individus au sein d'un groupe.
+Leadership | chef; capacite a diriger | Capacité d'influencer et de guider un groupe.
+Intelligence collective | travail d'equipe; cooperation | Capacité d'un groupe à mieux résoudre des problèmes que chaque membre seul.
+Normes sociales | regles sociales; conventions | Règles implicites qui guident les comportements dans un groupe.
+Culture et santé mentale | culture et psychologie; ethnopsychiatrie; ethnopsychologie | Influence des croyances et traditions sur l'expression et la prise en charge de la souffrance.
+Conceptions culturelles de la souffrance | idiomes de detresse; expressions culturelles de la detresse | Manières propres à une culture d'exprimer et nommer la détresse.
+Croyances religieuses et santé mentale | spiritualite; foi et sante mentale | La foi et la spiritualité peuvent soutenir ou parfois compliquer la gestion de la souffrance.
+Sorcellerie et troubles mentaux | croyance en la sorcellerie; mauvais sort | Croyance locale expliquant certains troubles ; nécessite un dialogue respectueux et une orientation vers les soins.
