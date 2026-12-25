@@ -21,7 +21,7 @@
    • si le relais est injoignable : la page reste en français et un message le signale.
 
   À PERSONNALISER : bloc TRADUCTION de assets/js/config.js
-    TRADUCTION_CLE_GOOGLE ou TRADUCTION_URL, TRADUCTION_TERMES_PROTEGES, TRADUCTIONS_FORCEES.
+    TRADUCTION_TERMES_PROTEGES, TRADUCTIONS_FORCEES.
   Pour exclure un élément de la traduction : lui ajouter translate="no" (ou class="notranslate").
 */
 (function () {
@@ -36,9 +36,7 @@
   const TAILLE_LOT = 40, CARACTERES_LOT = 8000;
 
   const cfg = () => (typeof PH_CONFIG !== "undefined" ? PH_CONFIG : {});
-  const urlApi = () => String(cfg().TRADUCTION_URL || "").trim();           // mode A : relais sécurisé (recommandé)
-  const cleGoogle = () => String(cfg().TRADUCTION_CLE_GOOGLE || "").trim();  // mode B : appel direct Google (le plus simple)
-  const modeActif = () => true;              // sans clé ni relais : mode C (service gratuit)
+  const modeActif = () => true;              // services gratuits : toujours disponible
 
   const etat = { lang: "fr", registre: new Set(), memoire: new Map(), observateur: null, minuteur: null, enCours: false, attente: null, essais: 0, rebalayer: false, ecouteurs: [] };
 
@@ -59,7 +57,7 @@
   }
 
   // ---------- Cache navigateur (localStorage) ----------
-  const cleCache = lang => `phtr:v2:${lang}`;
+  const cleCache = lang => `phtr:v3:${lang}`;
   function lireCache(lang) { try { return JSON.parse(localStorage.getItem(cleCache(lang)) || "{}"); } catch (e) { return {}; } }
   const caches = {}; let sauvegardeEnAttente = null;
   const cacheDe = lang => caches[lang] || (caches[lang] = lireCache(lang));   // un cache distinct PAR langue
@@ -79,20 +77,16 @@
   function erreurTrad(code, detail) { const e = new Error(code + (detail ? " : " + detail : "")); e.code = code; return e; }
   const MESSAGES_ERREUR = {
     hors_ligne: "Pas de connexion Internet : la traduction est impossible pour le moment.",
-    non_configure: "La traduction n'est pas encore configurée sur ce site (adresse du relais manquante).",
     delai: "Le serveur de traduction met trop de temps à répondre. Réessayez dans un instant.",
     reseau: "Le serveur de traduction est injoignable (réseau ou bloqueur de contenu).",
-    acces: "Accès refusé par le serveur de traduction : l'adresse de ce site n'est pas autorisée.",
-    cle: "Le service Google refuse la requête (clé API ou facturation à vérifier).",
     quota: "Limite de traduction atteinte pour le moment. Réessayez plus tard.",
     service: "Le service Google Traduction a rencontré une erreur. Réessayez plus tard.",
     reponse: "Réponse inattendue du serveur de traduction.",
-    widget: "Si le service de traduction n'est pas disponible, veuillez utiliser la traduction directe de votre navigateur.",
     inconnue: "Erreur inattendue de traduction."
   };
   // Mode C (aucune clé ni relais) : adresse gratuite de Google Traduction, NON OFFICIELLE et sans
   // garantie. Seul le texte est envoyé, morceau par morceau ; les balises et les noms protégés restent ici.
-  async function traduireTexte(lang, texte) {
+  async function traduireGoogle(lang, texte) {
     if (etat.memoire.has("m:" + lang + texte)) return etat.memoire.get("m:" + lang + texte);
     const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
     try {
@@ -109,6 +103,7 @@
     } catch (e) { throw e.code && typeof e.code === "string" ? e : erreurTrad(e.name === "AbortError" ? "delai" : "reseau", e.message); }
     finally { clearTimeout(t); }
   }
+  const traduireTexte = (lang, texte) => traduireGoogle(lang, texte);
   async function appelerLibre(lang, sources) {
     const taches = [];
     const docs = sources.map(src => {
@@ -120,46 +115,36 @@
       }
       return corps;
     });
-    let i = 0;
-    await Promise.all(Array.from({ length: 4 }, async () => {
-      while (i < taches.length) {
-        const n = taches[i++];
-        if (etat.lang !== lang) throw erreurTrad("annule");
-        const m = n.nodeValue.match(/^(\s*)([\s\S]*?)(\s*)$/);
-        n.nodeValue = m[1] + await traduireTexte(lang, m[2].replace(/\s+/g, " ")) + m[3];
+    const propre = n => n.nodeValue.trim().replace(/\s+/g, " ");
+    const connu = x => etat.memoire.has("m:" + lang + x);
+    const groupes = []; let groupe = [], taille = 0;
+    for (const x of new Set(taches.map(propre))) {
+      if (connu(x)) continue;
+      if (groupe.length && taille + x.length > 1500) { groupes.push(groupe); groupe = []; taille = 0; }
+      groupe.push(x); taille += x.length + 1;
+    }
+    if (groupe.length) groupes.push(groupe);
+    for (const g of groupes) {
+      if (etat.lang !== lang) throw erreurTrad("annule");
+      let lignes = (await traduireTexte(lang, g.join("\n"))).split("\n");
+      if (lignes.length !== g.length) {                     // découpage perdu : un texte à la fois
+        lignes = [];
+        for (const x of g) { if (etat.lang !== lang) throw erreurTrad("annule"); lignes.push(await traduireTexte(lang, x)); }
       }
-    }));
+      // Réponse identique au français : le service n'a rien traduit, on réessaiera.
+      else if (g.length >= 5 && g.every((x, k) => x === lignes[k].trim())) { etat.memoire.delete("m:" + lang + g.join("\n")); throw erreurTrad("reponse", "non traduit"); }
+      g.forEach((x, k) => etat.memoire.set("m:" + lang + x, lignes[k].trim()));
+    }
+    taches.forEach(n => {
+      const m = n.nodeValue.match(/^(\s*)[\s\S]*?(\s*)$/);
+      n.nodeValue = m[1] + etat.memoire.get("m:" + lang + propre(n)) + m[2];
+    });
     return docs.map(d => d.innerHTML);
   }
 
   async function appelerRelais(lang, sources) {
     if (navigator.onLine === false) throw erreurTrad("hors_ligne");
-    if (!urlApi() && !cleGoogle()) return appelerLibre(lang, sources);
-    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 25000);
-    const direct = !urlApi();
-    const adresse = direct ? "https://translation.googleapis.com/language/translate/v2?key=" + encodeURIComponent(cleGoogle()) : urlApi();
-    const corps = direct ? { q: sources.map(protegerTermes), source: "fr", target: lang, format: "html" } : { target: lang, q: sources.map(protegerTermes) };
-    let r;
-    try {
-      r = await fetch(adresse, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps), signal: ctl.signal });
-    } catch (e) { throw erreurTrad(e.name === "AbortError" ? "delai" : "reseau", e.message); }
-    finally { clearTimeout(t); }
-    if (!r.ok) {
-      let d = {}; try { d = await r.json(); } catch (e) {}
-      if (direct) {                                                 // erreurs renvoyées directement par Google
-        if (r.status === 429) throw erreurTrad("quota", "HTTP 429");
-        if (r.status === 400 || r.status === 401 || r.status === 403) throw erreurTrad("cle", "Google HTTP " + r.status + (d.error && d.error.message ? " — " + d.error.message : ""));
-        throw erreurTrad("service", "HTTP " + r.status);
-      }
-      if (r.status === 403) throw erreurTrad("acces", "HTTP 403");
-      if (r.status === 429 || d.http === 429) throw erreurTrad("quota", "HTTP " + r.status);
-      if (d.http === 400 || d.http === 401 || d.http === 403) throw erreurTrad("cle", "Google HTTP " + d.http);
-      throw erreurTrad("service", "HTTP " + r.status);
-    }
-    let j; try { j = await r.json(); } catch (e) { throw erreurTrad("reponse", "JSON illisible"); }
-    if (direct && j.data && Array.isArray(j.data.translations)) j = { t: j.data.translations.map(x => x.translatedText) };
-    if (!Array.isArray(j.t) || j.t.length !== sources.length) throw erreurTrad("reponse", "nombre de textes différent");
-    return j.t;
+    return appelerLibre(lang, sources);
   }
 
   // Traduit une liste de chaînes HTML sources ; retourne une table source → traduction.
@@ -267,7 +252,7 @@
       const definitif = e.code === "cle" || e.code === "acces";     // réglage à corriger : inutile d'insister
       if (!etat.essais) message((MESSAGES_ERREUR[e.code] || MESSAGES_ERREUR.inconnue) + (definitif ? "" : " Nouvel essai automatique en cours…"));
       if (!definitif) {
-        const delai = Math.min(30000, 3000 * Math.pow(2, etat.essais++));
+        const delai = Math.max(e.code === "quota" ? 30000 : 0, Math.min(30000, 3000 * Math.pow(2, etat.essais++)));
         etat.attente = setTimeout(() => { etat.attente = null; traduirePage(); }, delai);
       }
       observer();

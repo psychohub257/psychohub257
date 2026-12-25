@@ -58,20 +58,7 @@ const PH_CONFIG = {
   RESPONSABLE_TRAITEMENT_NOM: "Coordination PSYCHO HUB",   // ex : "Coordination PSYCHO HUB"
   RESPONSABLE_TRAITEMENT_EMAIL: "dephaokagoma@gmail.com", // ex : "donnees@psychohub.bi"
 
-  // --- TRADUCTION (sélecteur de langue EN / Ikirundi / Ikinyarwanda / Kiswahili) ----------
-  // À PERSONNALISER. Voir tools/traduction-proxy/README.md (déploiement en 10 min).
-  // TRADUCTION_URL : adresse du relais sécurisé (Cloudflare Worker) qui appelle l'API
-  //   officielle Google Cloud Translation. Laissé vide (et sans clé) : le site utilise le service gratuit NON OFFICIEL
-  //   de Google Traduction, sans garantie de disponibilité. Configurez A ou B en production.
-  // Deux façons de brancher la traduction (choisir UNE seule, la plus simple est la B) :
-  //  B) TRADUCTION_CLE_GOOGLE : votre clé API Google Cloud Translation, restreinte à l'adresse
-  //     de votre site (« Restrictions relatives aux sites Web ») ET à l'API Cloud Translation.
-  //     Aucun serveur à installer. Ajoutez un budget/quota d'alerte dans Google Cloud.
-  TRADUCTION_CLE_GOOGLE: "",   // ex : "AIzaSy..."
-  //  A) TRADUCTION_URL : relais Cloudflare (tools/traduction-proxy) : la clé reste secrète
-  //     et les traductions sont mises en cache pour tous les visiteurs (moins coûteux).
-  TRADUCTION_URL: "",   // ex : "https://psychohub-traduction.votrecompte.workers.dev"
-  // Termes à ne JAMAIS traduire (noms propres, marque, sigles).
+  // Traduction : services gratuits uniquement (Google Traduction). Aucune clé.
   TRADUCTION_TERMES_PROTEGES: ["PSYCHO HUB", "Psycho Hub", "WhatsApp", "Facebook", "Instagram", "TikTok", "YouTube", "LinkedIn", "Gmail", "Google Maps"],
   // Corrections manuelles prioritaires sur la traduction automatique :
   // texte français EXACT → traduction voulue (à faire relire par un locuteur natif, surtout le kirundi).
