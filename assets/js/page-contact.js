@@ -68,7 +68,7 @@
     function rendre() {
       if (PH_CONFIG.WHATSAPP_NUMERO) {
         const url = `https://wa.me/${PH_CONFIG.WHATSAPP_NUMERO}?text=${encodeURIComponent(texte.value)}`;
-        zone.innerHTML = `<a class="ph-bouton ph-bouton--secondaire" href="${url}" target="_blank" rel="noopener">Ouvrir WhatsApp</a>`;
+        zone.innerHTML = `<a class="ph-bouton ph-bouton--primaire" href="${url}" target="_blank" rel="noopener">Ouvrir WhatsApp</a>`;
       } else {
         zone.innerHTML = `<button class="ph-bouton ph-bouton--desactive" disabled>WhatsApp non configuré</button><p class="ph-champ__aide" style="display:block;">Le numéro WhatsApp officiel n'a pas encore été renseigné (voir <code>assets/js/config.js</code>).</p>`;
       }
@@ -84,7 +84,7 @@
     const zone = document.getElementById("ph-facebook-action");
     if (!zone) return;
     if (PH_CONFIG.FACEBOOK_URL) {
-      zone.innerHTML = `<a class="ph-bouton ph-bouton--secondaire" href="${phEscapeHtml(PH_CONFIG.FACEBOOK_URL)}" target="_blank" rel="noopener">Ouvrir la page Facebook</a>`;
+      zone.innerHTML = `<a class="ph-bouton ph-bouton--primaire" href="${phEscapeHtml(PH_CONFIG.FACEBOOK_URL)}" target="_blank" rel="noopener">Ouvrir la page Facebook</a>`;
     } else {
       zone.innerHTML = `<button class="ph-bouton ph-bouton--desactive" disabled>Page Facebook non configurée</button><p class="ph-champ__aide" style="display:block;">L'adresse de la page Facebook officielle n'a pas encore été renseignée (voir <code>assets/js/config.js</code>).</p>`;
     }
@@ -97,7 +97,7 @@
     const zone = document.getElementById("ph-appel-action");
     if (!zone) return;
     if (PH_CONFIG.TELEPHONE_APPEL) {
-      zone.innerHTML = `<a class="ph-bouton ph-bouton--secondaire" href="tel:${phEscapeHtml(PH_CONFIG.TELEPHONE_APPEL)}">Appeler ${phEscapeHtml(PH_CONFIG.TELEPHONE_APPEL)}</a>`;
+      zone.innerHTML = `<a class="ph-bouton ph-bouton--primaire" href="tel:${phEscapeHtml(PH_CONFIG.TELEPHONE_APPEL)}">Appeler ${phEscapeHtml(PH_CONFIG.TELEPHONE_APPEL)}</a>`;
     } else {
       zone.innerHTML = `<button class="ph-bouton ph-bouton--desactive" disabled>Numéro non configuré</button><p class="ph-champ__aide" style="display:block;">Le numéro de téléphone officiel n'a pas encore été renseigné (voir <code>assets/js/config.js</code>).</p>`;
     }
