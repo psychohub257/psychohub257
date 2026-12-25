@@ -1,27 +1,9 @@
 /*
-  PSYCHO HUB — Page Contact : sélection de canal + formulaire e-mail réel
-  (via EmailJS, service tiers compatible avec un hébergement 100% statique),
-  avec validation client, anti-spam (honeypot + délai minimal), et AUCUNE
-  simulation d'envoi réussi si le service n'est pas configuré.
+  PSYCHO HUB — Page Contact : sélection du canal (e-mail, WhatsApp,
+  Facebook, appel). L'e-mail s'envoie depuis la messagerie du visiteur.
 */
 (function () {
   "use strict";
-
-  const horodatageChargement = Date.now();
-  let emailjsCharge = false;
-
-  function chargerEmailJs(callback) {
-    if (emailjsCharge) { callback(); return; }
-    const script = document.createElement("script");
-    script.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
-    script.onload = () => {
-      emailjsCharge = true;
-      try { emailjs.init({ publicKey: PH_CONFIG.EMAILJS_PUBLIC_KEY }); } catch (e) { /* ignore */ }
-      callback();
-    };
-    script.onerror = () => callback(new Error("Impossible de charger le service d'envoi (connexion internet requise)."));
-    document.body.appendChild(script);
-  }
 
   // --------------------------------------------------------------
   // Sélection du canal
@@ -47,85 +29,33 @@
   }
 
   // --------------------------------------------------------------
-  // Canal e-mail
+  // Canal e-mail : ouvre la messagerie du visiteur avec le
+  // destinataire, l'objet et le message qu'il a saisis.
   // --------------------------------------------------------------
-  function emailJsConfigure() {
-    return !!(PH_CONFIG.EMAILJS_SERVICE_ID && PH_CONFIG.EMAILJS_TEMPLATE_ID && PH_CONFIG.EMAILJS_PUBLIC_KEY);
-  }
+  function initEmail() {
+    const envoyer = document.getElementById("ph-mail-envoyer");
+    if (!envoyer) return;
+    const adresse = PH_CONFIG.EMAIL_RECEPTION;
 
-  function initFormulaireEmail() {
-    const form = document.getElementById("ph-formulaire-contact");
-    if (!form) return;
-    const alerteConfig = document.getElementById("ph-alerte-email-config");
-    const alerteSucces = document.getElementById("ph-alerte-succes");
-    const alerteErreur = document.getElementById("ph-alerte-erreur");
-    const alerteErreurTexte = document.getElementById("ph-alerte-erreur-texte");
-    const boutonEnvoyer = document.getElementById("ph-bouton-envoyer");
-
-    if (!emailJsConfigure()) {
-      alerteConfig.classList.add("ph-visible");
-      alerteConfig.innerHTML = `<span aria-hidden="true">${phIcon("info", { taille: 16 })}</span><span>Le service d'envoi n'est pas encore configuré par le responsable du site (voir <code>assets/js/config.js</code>). Le formulaire ci-dessous reste fonctionnel pour la validation, mais aucun message ne peut être transmis tant que ce service n'est pas activé — en attendant, utilisez un autre canal de contact.</span>`;
+    if (!adresse) {
+      document.querySelector("#ph-canal-email .ph-mailme").innerHTML =
+        "<p>L'adresse e-mail officielle n'a pas encore été renseignée. Merci d'utiliser un autre canal.</p>";
+      return;
     }
 
-    function validerChamp(id, condition) {
-      const champ = document.getElementById(id).closest(".ph-champ");
-      champ.classList.toggle("ph-champ--erreur", !condition);
-      return condition;
+    const objet = document.getElementById("ph-mail-objet");
+    const corps = document.getElementById("ph-mail-corps");
+    document.getElementById("ph-mail-a").textContent = adresse;
+
+    function actualiser() {
+      const texte = corps.value.replace(/\r?\n/g, "\r\n");
+      envoyer.href = `mailto:${adresse}?subject=${encodeURIComponent(objet.value)}&body=${encodeURIComponent(texte)}`;
     }
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      alerteSucces.classList.remove("ph-visible");
-      alerteErreur.classList.remove("ph-visible");
-
-      const email = document.getElementById("ph-champ-email").value;
-      const objet = document.getElementById("ph-champ-objet").value;
-      const message = document.getElementById("ph-champ-message").value;
-      const piege = document.getElementById("ph-site-web").value;
-
-      const emailOk = validerChamp("ph-champ-email", phEmailValide(email));
-      const objetOk = validerChamp("ph-champ-objet", objet.trim().length > 0);
-      const messageOk = validerChamp("ph-champ-message", message.trim().length >= 10);
-      if (!emailOk || !objetOk || !messageOk) return;
-
-      // Anti-spam : champ piège rempli, ou soumission anormalement rapide (< 3s)
-      if (piege.trim() !== "" || Date.now() - horodatageChargement < 3000) {
-        alerteErreurTexte.textContent = "La soumission a été bloquée par la protection anti-spam. Merci de réessayer.";
-        alerteErreur.classList.add("ph-visible");
-        return;
-      }
-
-      if (!emailJsConfigure()) {
-        alerteErreurTexte.textContent = "Le service d'envoi n'est pas configuré : votre message n'a pas pu être transmis. Merci d'utiliser un autre canal de contact ci-dessus.";
-        alerteErreur.classList.add("ph-visible");
-        return;
-      }
-
-      boutonEnvoyer.disabled = true;
-      boutonEnvoyer.textContent = "Envoi en cours…";
-      chargerEmailJs(function (erreurChargement) {
-        if (erreurChargement) {
-          alerteErreurTexte.textContent = erreurChargement.message;
-          alerteErreur.classList.add("ph-visible");
-          boutonEnvoyer.disabled = false;
-          boutonEnvoyer.textContent = "Envoyer le message";
-          return;
-        }
-        emailjs.send(PH_CONFIG.EMAILJS_SERVICE_ID, PH_CONFIG.EMAILJS_TEMPLATE_ID, {
-          from_email: email, objet: objet, message: message,
-          to_email: PH_CONFIG.EMAIL_RECEPTION || "(non configuré)",
-        }).then(function () {
-          alerteSucces.classList.add("ph-visible");
-          form.reset();
-        }).catch(function (err) {
-          alerteErreurTexte.textContent = "L'envoi a échoué (" + (err && err.text ? err.text : "erreur du service") + "). Merci de réessayer ou d'utiliser un autre canal.";
-          alerteErreur.classList.add("ph-visible");
-        }).finally(function () {
-          boutonEnvoyer.disabled = false;
-          boutonEnvoyer.textContent = "Envoyer le message";
-        });
-      });
-    });
+    objet.addEventListener("input", actualiser);
+    corps.addEventListener("input", actualiser);
+    // Recalcul au clic : couvre le remplissage automatique du navigateur.
+    envoyer.addEventListener("click", actualiser);
+    actualiser();
   }
 
   // --------------------------------------------------------------
@@ -175,7 +105,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     initCanaux();
-    initFormulaireEmail();
+    initEmail();
     initWhatsapp();
     initFacebook();
     initAppel();
