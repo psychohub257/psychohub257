@@ -1,8 +1,0 @@
-# PSYCHO HUB — robots.txt
-# À adapter avec le nom de domaine réel avant la mise en ligne définitive
-# (voir la ligne Sitemap ci-dessous).
-
-User-agent: *
-Allow: /
-
-Sitemap: https://www.votre-domaine-psychohub.bi/sitemap.xml
