@@ -1610,7 +1610,7 @@ body {
 .ph-mailme__titre { margin: var(--ph-espace-1) 0 var(--ph-espace-3); font-size: var(--ph-taille-lg); }
 .ph-mailme__dest { display: flex; gap: var(--ph-espace-3); margin: 0 0 var(--ph-espace-5); padding: 10px 14px; background: var(--ph-vert-tint-1); border-radius: var(--ph-rayon-sm); overflow-wrap: anywhere; }
 .ph-mailme__dest span { font-weight: 600; color: var(--ph-encre-douce); }
-.ph-mailme__envoyer { display: flex; width: 100%; box-sizing: border-box; justify-content: center; text-align: center; }
+.ph-mailme__envoyer { display: flex; width: fit-content; max-width: 100%; margin-inline: auto; text-align: center; }
 .ph-mailme .ph-champ input, .ph-mailme .ph-champ textarea { width: 100%; box-sizing: border-box; }
 @media (max-width: 359px) {
   .ph-contact-mise-en-page, .ph-contact-panneau { padding-inline: 8px; }
