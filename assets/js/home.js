@@ -95,7 +95,7 @@
   function carteEvenementHtml(e) {
     return `<div class="ph-carte__corps">
         <span class="ph-carte__meta">${phFormatDateFr(e.date)}</span>
-        <h3 class="ph-carte__titre">${phEscapeHtml(e.titre)}</h3>
+        <h3 class="ph-carte__titre"><a href="pages/evenement.html?id=${encodeURIComponent(e.id)}">${phEscapeHtml(e.titre)}</a></h3>
         <p class="ph-carte__texte">${phEscapeHtml(e.description)}</p>
       </div>`;
   }

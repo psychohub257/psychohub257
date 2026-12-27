@@ -13,28 +13,28 @@
     const index = [];
 
     (typeof PSYCHOHUB_ACTUALITES !== "undefined" ? PSYCHOHUB_ACTUALITES : []).forEach(a => {
-      index.push({ type: "Actualité", titre: a.titre, extrait: a.resume, href: `${(typeof PH_PAGE !== "undefined" && PH_PAGE === "accueil") ? "pages/" : ""}actualite.html?id=${a.id}` });
+      index.push({ type: "Actualité", titre: a.titre, extrait: a.resume, href: phPageUrl(`actualite.html?id=${a.id}`) });
     });
 
     (typeof PSYCHOHUB_FAQ !== "undefined" ? PSYCHOHUB_FAQ : []).forEach((f, i) => {
-      index.push({ type: "FAQ", titre: f.question, extrait: f.reponse, href: `faq.html#faq-${i}` });
+      index.push({ type: "FAQ", titre: f.question, extrait: f.reponse, href: phPageUrl(`faq.html#faq-${i}`) });
     });
 
     (typeof PSYCHOHUB_ARTICLES !== "undefined" ? PSYCHOHUB_ARTICLES : []).forEach(a => {
-      index.push({ type: "Article", titre: a.titre, extrait: a.resume, href: `services.html#informer` });
+      index.push({ type: "Article", titre: a.titre, extrait: a.resume, href: phPageUrl("services.html#informer") });
     });
 
     (typeof PSYCHOHUB_CONFERENCES !== "undefined" ? PSYCHOHUB_CONFERENCES : []).forEach(c => {
-      index.push({ type: "Conférence", titre: c.titre, extrait: `${c.lieu} — ${c.description}`, href: `services.html#echanger` });
+      index.push({ type: "Conférence", titre: c.titre, extrait: `${c.lieu} — ${c.description}`, href: phPageUrl("services.html#echanger") });
     });
 
     (typeof PSYCHOHUB_ATELIERS !== "undefined" ? PSYCHOHUB_ATELIERS : []).forEach(a => {
-      index.push({ type: a.type, titre: a.titre, extrait: a.description, href: `services.html#echanger` });
+      index.push({ type: a.type, titre: a.titre, extrait: a.description, href: phPageUrl("services.html#echanger") });
     });
 
     // Événements (data/evenements.js) : lien vers la fiche détaillée de chaque événement.
     (typeof PSYCHOHUB_EVENEMENTS !== "undefined" ? PSYCHOHUB_EVENEMENTS : []).forEach(e => {
-      index.push({ type: "Événement", titre: e.titre, extrait: `${e.categorie || ""} ${e.lieu || ""} ${e.commune || ""} — ${e.description}`, href: `${(typeof PH_PAGE !== "undefined" && PH_PAGE === "accueil") ? "pages/" : ""}evenement.html?id=${e.id}` });
+      index.push({ type: "Événement", titre: e.titre, extrait: `${e.categorie || ""} ${e.lieu || ""} ${e.commune || ""} — ${e.description}`, href: phPageUrl(`evenement.html?id=${e.id}`) });
     });
 
     (typeof PSYCHOHUB_STRUCTURES !== "undefined" ? PSYCHOHUB_STRUCTURES : []).forEach(s => {
@@ -42,7 +42,7 @@
         type: "Structure (démo)",
         titre: s.nom,
         extrait: `${s.commune}, ${s.province} — ${s.categorie}`,
-        href: `${(typeof PH_PAGE !== "undefined" && PH_PAGE === "accueil") ? "pages/" : ""}structure.html?id=${s.id}`,
+        href: phPageUrl(`structure.html?id=${s.id}`),
       });
     });
 

@@ -157,11 +157,12 @@
 
     const set = items.map(phCarteEvenement).join("");
     // Défilement infini : 3 copies de la série ; on repositionne discrètement
-    // sur la copie centrale quand on atteint une copie de bord. Les copies
-    // sont masquées aux lecteurs d'écran et au clavier (inert).
+    // sur la copie centrale quand on atteint une copie de bord. Les copies restent
+    // cliquables mais sont masquées aux lecteurs d'écran et au clavier.
     const infini = items.length >= 4;
-    const clone = `<div class="ph-evt-carrousel__clone" style="display:contents" aria-hidden="true" inert>${set}</div>`;
+    const clone = `<div class="ph-evt-carrousel__clone" style="display:contents" aria-hidden="true">${set}</div>`;
     vue.innerHTML = infini ? clone + set + clone : set;
+    vue.querySelectorAll(".ph-evt-carrousel__clone a").forEach(a => { a.tabIndex = -1; });
 
     if (!infini) { if (prec) prec.disabled = true; if (suiv) suiv.disabled = true; return; }
 
@@ -170,13 +171,23 @@
       return cartes.length > 1 ? cartes[1].offsetLeft - cartes[0].offsetLeft : vue.clientWidth;
     }
     function largeurSerie() { return pas() * items.length; }
-    function centrer() { vue.style.scrollSnapType = "none"; vue.scrollLeft = largeurSerie(); requestAnimationFrame(() => { vue.style.scrollSnapType = ""; }); }
+    function centrer() {
+      const carte = vue.querySelectorAll(".ph-evt-carte")[items.length];
+      const c = carte.getBoundingClientRect(), v = vue.getBoundingClientRect();
+      vue.style.scrollSnapType = "none";
+      vue.scrollLeft += (c.left + c.width / 2) - (v.left + v.width / 2);
+      requestAnimationFrame(() => { vue.style.scrollSnapType = ""; });
+    }
     function recadrer() {
       const L = largeurSerie();
       if (!L) return;
-      if (vue.scrollLeft < L * 0.5 || vue.scrollLeft > L * 1.5) {
+      // Écart, en cartes, entre la carte au milieu et le début de la série centrale.
+      const carte = vue.querySelectorAll(".ph-evt-carte")[items.length];
+      const c = carte.getBoundingClientRect(), v = vue.getBoundingClientRect();
+      const ecart = (v.left + v.width / 2) - (c.left + c.width / 2);
+      if (ecart < -pas() / 2 || ecart > L - pas() / 2) {
         vue.style.scrollSnapType = "none";
-        vue.scrollLeft += vue.scrollLeft < L * 0.5 ? L : -L;
+        vue.scrollLeft += ecart < 0 ? L : -L;
         requestAnimationFrame(() => { vue.style.scrollSnapType = ""; });
       }
     }

@@ -48,6 +48,7 @@
     const s = t.trim();
     if (!/\p{L}/u.test(s)) return false;                       // pas de lettres (nombres, ponctuation, emoji)
     if (/^[\w.+-]+@[\w.-]+\.\w+$/.test(s) || /^(https?:\/\/|www\.)\S+$/i.test(s)) return false;   // e-mail, adresse web
+    if (/^([a-z0-9-]+\.)+(bi|com|org|net|info|int|edu|gov|africa)(\/\S*)?$/i.test(s)) return false;   // adresse de site sans « http »
     return true;
   }
   function protegerTermes(html) {
@@ -154,7 +155,8 @@
     for (const src of new Set(sources)) {
       const brut = enTexte(src).trim();
       const cle = hash(src);
-      if (forcees[brut] !== undefined) resultat.set(src, echapper(forcees[brut]));
+      // Une correction forcée est du texte brut : jamais sur un bloc contenant un lien ou un bouton (il disparaîtrait).
+      if (forcees[brut] !== undefined && !/<(a|button)\b/i.test(src)) resultat.set(src, echapper(forcees[brut]));
       else if (etat.memoire.has(lang + cle)) resultat.set(src, etat.memoire.get(lang + cle));
       else if (cacheDe(lang)[cle] !== undefined) { etat.memoire.set(lang + cle, cacheDe(lang)[cle]); resultat.set(src, cacheDe(lang)[cle]); }
       else aTraduire.push(src);
