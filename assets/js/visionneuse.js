@@ -16,6 +16,7 @@
   const style = document.createElement("style");
   style.textContent = `
     img[data-ph-zoomable] { cursor: zoom-in; }
+    @media (hover: none) { img[data-ph-zoomable] { cursor: pointer; } }
     #ph-visionneuse { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
       margin: 0; padding: 2vmin; border: 0; box-sizing: border-box; background: rgba(10, 20, 17, 0.94);
       cursor: zoom-out; overflow: hidden; outline: none; }
@@ -82,6 +83,7 @@
   function preparer(img) {
     if (img.matches(EXCLUS)) return;
     img.setAttribute("data-ph-zoomable", "");
+    img.onclick = img.onclick || function () {};   // iPhone / iPad : sans cela, Safari peut ignorer le toucher
     img.tabIndex = img.closest("[aria-hidden='true']") ? -1 : 0;   // copies de carrousel : hors clavier
   }
   function balayer(racine) {

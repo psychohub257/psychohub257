@@ -199,6 +199,15 @@ function phChargerAssistant() {
   document.body.appendChild(script);
 }
 
+// Agrandissement des photos au clic : voir assets/js/visionneuse.js.
+function phChargerVisionneuse() {
+  if (document.getElementById("ph-visionneuse-script")) return;
+  const script = document.createElement("script");
+  script.id = "ph-visionneuse-script";
+  script.src = phAssetUrl("assets/js/visionneuse.js");
+  document.body.appendChild(script);
+}
+
 // Partage natif avec solution de secours fiable sur ordinateur et dans les WebView.
 function phInitialiserPartage() {
   if (document.documentElement.dataset.phShareReady === "true") return;
@@ -299,6 +308,7 @@ function phInjectPartials() {
   if (piedNode) piedNode.outerHTML = phRenderFooter();
   phInitialiserPartage();
   phChargerAssistant();
+  phChargerVisionneuse();
 }
 
 document.addEventListener("DOMContentLoaded", phInjectPartials);
