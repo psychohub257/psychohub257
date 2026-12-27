@@ -1385,7 +1385,7 @@ body {
 }
 .ph-evt-carrousel__vue::-webkit-scrollbar { display: none; }
 .ph-evt-carrousel__vue:focus-visible { outline: 2px solid var(--ph-vert); outline-offset: 2px; }
-.ph-evt-carrousel__vue .ph-evt-carte { flex: 0 0 300px; width: 300px; scroll-snap-align: start; }
+.ph-evt-carrousel__vue .ph-evt-carte { flex: 0 0 300px; width: 300px; scroll-snap-align: center; }
 .ph-evt-carrousel__btn {
   background: #fff; border: 1.5px solid var(--ph-vert); color: var(--ph-vert-fonce); border-radius: 999px;
   width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center;
