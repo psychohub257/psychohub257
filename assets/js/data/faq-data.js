@@ -45,7 +45,7 @@ const PSYCHOHUB_FAQ = [
   {
     categorie: "Contact",
     question: "Comment contacter l'équipe de PSYCHO HUB ?",
-    reponse: "La rubrique Contact permet d'écrire par e-mail, WhatsApp, Facebook ou par un appel simple, selon le canal que vous choisissez. Merci de ne pas transmettre d'informations médicales sensibles ou de détails personnels urgents via ce formulaire."
+    reponse: "La rubrique Contact permet d'écrire par e-mail, WhatsApp, Facebook ou par un appel simple, selon le canal que vous choisissez. Merci de ne pas transmettre d'informations médicales sensibles ou de détails personnels urgents par ces canaux."
   },
   {
     categorie: "Site et accessibilité",
