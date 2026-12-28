@@ -1,4 +1,4 @@
-/* PSYCHO HUB — Composants réutilisables */
+/* PsychoHub — Composants réutilisables */
 
 /* ============ EN-TÊTE / NAVIGATION ============ */
 .ph-entete {
@@ -1327,7 +1327,7 @@ body {
 }
 
 
-/* PSYCHO HUB — Ajustements audit v8 : canaux alignés et zone Contact verte. */
+/* PsychoHub — Ajustements audit v8 : canaux alignés et zone Contact verte. */
 .ph-contact-mise-en-page {
   background: var(--ph-vert);
   border-radius: var(--ph-rayon-lg);
@@ -1341,7 +1341,7 @@ body {
 }
 
 
-/* ===== Ajustements ciblés PSYCHOHUB v9 ===== */
+/* ===== Ajustements ciblés PsychoHub v9 ===== */
 /* Transition réelle du diaporama : entrée latérale droite -> gauche. */
 .ph-diaporama__scene { animation: none; }
 .ph-diaporama__scene.ph-diaporama__scene--entree {

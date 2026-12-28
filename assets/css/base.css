@@ -1,4 +1,4 @@
-/* PSYCHO HUB — Fondations : reset léger, typographie, grille, accessibilité */
+/* PsychoHub — Fondations : reset léger, typographie, grille, accessibilité */
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
