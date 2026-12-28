@@ -1620,3 +1620,29 @@ body {
 
 /* Contact : boutons WhatsApp, Facebook et Appel centrés (même couleur que « Envoyer un message »). */
 #ph-whatsapp-action, #ph-facebook-action, #ph-appel-action { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+/* ============ À PROPOS : contributeurs ============ */
+.ph-contrib-intro { max-width: 720px; margin: 0 auto var(--ph-espace-7); text-align: center; }
+.ph-contrib-intro p { font-size: var(--ph-taille-md); color: var(--ph-encre-douce); }
+.ph-contrib-groupe + .ph-contrib-groupe { margin-top: var(--ph-espace-8); }
+.ph-contrib-groupe > h3 { text-align: center; margin-bottom: var(--ph-espace-2); }
+.ph-contrib-groupe > h3::after { content: ""; display: block; width: 56px; height: 4px; margin: var(--ph-espace-3) auto 0; border-radius: 4px; background: var(--ph-orange); }
+.ph-contrib-groupe > p { text-align: center; color: var(--ph-encre-douce); margin: 0 auto var(--ph-espace-6); max-width: 56ch; }
+.ph-contrib-liste { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ph-espace-5); }
+.ph-contrib { flex: 0 1 340px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: var(--ph-espace-3); padding: var(--ph-espace-5); background: var(--ph-blanc); border: 1px solid var(--ph-bordure); border-top: 4px solid var(--ph-vert); border-radius: var(--ph-rayon-md); box-shadow: var(--ph-ombre-douce); text-align: center; }
+.ph-contrib__demo { align-self: flex-end; }
+.ph-contrib__image { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; display: flex; align-items: center; justify-content: center; font-family: var(--ph-police-titre); font-size: var(--ph-taille-xl); color: #fff; }
+.ph-contrib__nom { font-size: var(--ph-taille-md); margin: 0; overflow-wrap: anywhere; }
+.ph-contrib__infos { width: 100%; margin: var(--ph-espace-2) 0 0; text-align: left; font-size: var(--ph-taille-sm); }
+.ph-contrib__infos > div { padding: var(--ph-espace-2) 0; border-top: 1px solid var(--ph-bordure); }
+.ph-contrib__infos dt { font-size: var(--ph-taille-xs); font-weight: 600; color: var(--ph-vert-fonce); }
+.ph-contrib__infos dd { margin: 0; color: var(--ph-encre-douce); }
+.ph-contrib__liens { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ph-espace-3); margin: auto 0 0; font-size: var(--ph-taille-sm); overflow-wrap: anywhere; }
+.ph-contrib-appel { margin-top: var(--ph-espace-8); padding: var(--ph-espace-7) var(--ph-espace-5); border-radius: var(--ph-rayon-lg); background: var(--ph-vert-fonce); color: #fff; text-align: center; }
+.ph-contrib-appel h3 { color: #fff; }
+.ph-contrib-appel p { max-width: 56ch; margin-inline: auto; color: #fff; }
+.ph-contrib-appel__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ph-espace-3); margin-top: var(--ph-espace-5); }
+.ph-contrib-appel .ph-bouton--contour { border-color: #fff; color: #fff; }
+.ph-contrib-appel .ph-bouton--contour:hover,
+.ph-contrib-appel .ph-bouton--contour:focus-visible { background: transparent; color: var(--ph-orange); }
+.ph-contrib-groupe { scroll-margin-top: 90px; }
