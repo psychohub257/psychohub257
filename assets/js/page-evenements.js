@@ -22,7 +22,11 @@
       .filter(e => !etat.categorie || e.categorie === etat.categorie)
       .filter(e => etat.periode === "tous" || (etat.periode === "avenir" ? !phEvenementEstPasse(e) : phEvenementEstPasse(e)))
       .filter(e => !q || normaliser([e.titre, e.description, e.categorie, e.lieu, e.commune, e.province, e.organisateur].join(" ")).includes(q))
-      .sort((a, b) => etat.periode === "passes" ? b.date.localeCompare(a.date) : (a.date + (a.heureDebut || "")).localeCompare(b.date + (b.heureDebut || "")));
+      // « À venir » : le plus proche d'abord. « Tous » et « Terminés » : de la date la plus lointaine à la plus ancienne.
+      .sort((a, b) => {
+        const x = a.date + (a.heureDebut || ""), y = b.date + (b.heureDebut || "");
+        return etat.periode === "avenir" ? x.localeCompare(y) : y.localeCompare(x);
+      });
   }
 
   function rendre() {

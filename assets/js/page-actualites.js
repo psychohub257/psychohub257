@@ -48,7 +48,7 @@
 
     const boutons = [];
     boutons.push(`<button type="button" class="ph-pagination__fleche" data-page="${pageActuelle - 1}" ${pageActuelle === 1 ? "disabled" : ""} aria-label="Page précédente">‹</button>`);
-    for (let p = 1; p <= totalPages; p++) {
+    for (const p of phNumerosDePage(pageActuelle, totalPages)) {
       boutons.push(`<button type="button" class="ph-pagination__page" data-page="${p}" aria-current="${p === pageActuelle ? "page" : "false"}" aria-label="Page ${p}">${p}</button>`);
     }
     boutons.push(`<button type="button" class="ph-pagination__fleche" data-page="${pageActuelle + 1}" ${pageActuelle === totalPages ? "disabled" : ""} aria-label="Page suivante">›</button>`);

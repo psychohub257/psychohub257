@@ -140,6 +140,13 @@ const PH_REGEX_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 function phEmailValide(valeur) { return PH_REGEX_EMAIL.test(valeur.trim()); }
 function phTelephoneValide(valeur) { return /^[+]?[\d\s().-]{7,20}$/.test(valeur.trim()); }
 
+// Numéros de page à afficher : par groupes fixes de 10 (1 à 10, puis 11 à 20, etc.).
+function phNumerosDePage(page, total) {
+  const debut = Math.floor((page - 1) / 10) * 10 + 1;
+  const fin = Math.min(debut + 9, total);
+  return Array.from({ length: fin - debut + 1 }, (_, i) => debut + i);
+}
+
 // Pagination réutilisable avec boutons fléchés (‹ précédent / suivant ›) de part et d'autre
 // des numéros de page (utilisée par « Orientations » et « Voir tous les événements »).
 //   nav      : élément <nav class="ph-pagination"> à remplir
@@ -151,7 +158,7 @@ function phRendrePagination(nav, page, total, onChange) {
   if (total <= 1) { nav.innerHTML = ""; return; }
   const b = [];
   b.push(`<button type="button" class="ph-pagination__nav" data-page="${page - 1}" ${page === 1 ? "disabled" : ""} aria-label="Page précédente" title="Précédent"><span aria-hidden="true">‹</span></button>`);
-  for (let p = 1; p <= total; p++) {
+  for (const p of phNumerosDePage(page, total)) {
     b.push(`<button type="button" class="ph-pagination__page" data-page="${p}" aria-current="${p === page ? "true" : "false"}" aria-label="Page ${p}">${p}</button>`);
   }
   b.push(`<button type="button" class="ph-pagination__nav" data-page="${page + 1}" ${page === total ? "disabled" : ""} aria-label="Page suivante" title="Suivant"><span aria-hidden="true">›</span></button>`);
