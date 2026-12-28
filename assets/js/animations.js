@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Moteur d'animations (v41)
+  PsychoHub — Moteur d'animations (v41)
   ======================================================================
   1. ENTRÉE AU DÉFILEMENT : les blocs de contenu apparaissent (en glissant) quand ils
      entrent dans l'écran, avec un décalage entre frères. Le contenu ajouté après coup

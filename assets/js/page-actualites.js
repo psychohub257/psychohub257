@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Page Actualités : deux rubriques indépendantes.
+  PsychoHub — Page Actualités : deux rubriques indépendantes.
     1. « À venir »     : carrousel infini des événements (données : data/evenements.js)
     2. « Plus récents » : carrousel + grille/liste filtrable des actualités (data/actualites.js)
 
@@ -225,7 +225,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     // Les deux rubriques sont indépendantes : une erreur dans l'une n'empêche pas l'autre.
-    try { initCarrouselEvenements(); } catch (e) { console.error("PSYCHO HUB — carrousel « À venir » :", e); }
+    try { initCarrouselEvenements(); } catch (e) { console.error("PsychoHub — carrousel « À venir » :", e); }
     remplirCarrouselComplet();
     initFiltreCategorie();
     initToggleVue();

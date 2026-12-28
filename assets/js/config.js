@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Configuration du site
+  PsychoHub — Configuration du site
   --------------------------------------------------------------
   TOUTES les coordonnées réelles, clés et identifiants de service
   à renseigner avant la mise en ligne sont centralisés ICI.
@@ -21,8 +21,8 @@ const PH_CONFIG = {
   // devront être adaptés séparément si le nom change — voir
   // docs/A-PERSONNALISER.md, section 1.
   PROFIL: {
-    NOM_PARTIE_1: "PSYCHO",   // première partie du nom, affichée en couleur neutre
-    NOM_PARTIE_2: "HUB",      // seconde partie, affichée dans la couleur d'accent
+    NOM_PARTIE_1: "Psycho",   // première partie du nom, affichée en couleur neutre
+    NOM_PARTIE_2: "Hub",      // seconde partie, affichée dans la couleur d'accent
     ACCROCHE: "La plateforme dédiée à la promotion de la psychologie au Burundi.",
     // Chemin vers un logo personnalisé (image), ex. "assets/img/favicon.svg".
     // Laissez vide pour conserver le pictogramme original fourni par défaut.
@@ -55,11 +55,11 @@ const PH_CONFIG = {
   NUMERO_URGENCE: "+257 69 998 549",
 
   // --- Politique de confidentialité : responsable du traitement ---
-  RESPONSABLE_TRAITEMENT_NOM: "Coordination PSYCHO HUB",   // ex : "Coordination PSYCHO HUB"
+  RESPONSABLE_TRAITEMENT_NOM: "Coordination PsychoHub",   // ex : "Coordination PsychoHub"
   RESPONSABLE_TRAITEMENT_EMAIL: "dephaokagoma@gmail.com", // ex : "donnees@psychohub.bi"
 
   // Traduction : services gratuits uniquement (Google Traduction). Aucune clé.
-  TRADUCTION_TERMES_PROTEGES: ["PSYCHO HUB", "Psycho Hub", "WhatsApp", "Facebook", "Instagram", "TikTok", "YouTube", "LinkedIn", "Gmail", "Google Maps"],
+  TRADUCTION_TERMES_PROTEGES: ["PsychoHub", "WhatsApp", "Facebook", "Instagram", "TikTok", "YouTube", "LinkedIn", "Gmail", "Google Maps"],
   // Corrections manuelles prioritaires sur la traduction automatique :
   // texte français EXACT → traduction voulue (à faire relire par un locuteur natif, surtout le kirundi).
   TRADUCTIONS_FORCEES: {

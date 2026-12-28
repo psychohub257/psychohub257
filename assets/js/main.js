@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Comportements transverses : menu mobile, sélecteur de
+  PsychoHub — Comportements transverses : menu mobile, sélecteur de
   langue (traduction : voir traduction.js), mise en avant de section au scroll.
   Chargé après partials.js sur chaque page.
 */

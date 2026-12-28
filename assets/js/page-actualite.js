@@ -1,4 +1,4 @@
-/* PSYCHO HUB — Page détail d'une actualité (?id=actu-XX). */
+/* PsychoHub — Page détail d'une actualité (?id=actu-XX). */
 (function () {
   "use strict";
 
@@ -17,7 +17,7 @@
       return;
     }
 
-    document.getElementById("ph-titre-page").textContent = item.titre + " — PSYCHO HUB";
+    document.getElementById("ph-titre-page").textContent = item.titre + " — PsychoHub";
     cible.innerHTML = `
       <p><a href="actualites.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Toutes les actualités</a></p>
       <span class="ph-badge ph-badge--vert">${phEscapeHtml(item.categorie)}</span>

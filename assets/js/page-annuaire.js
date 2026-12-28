@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Annuaire géographique (Orientations).
+  PsychoHub — Annuaire géographique (Orientations).
   Sélection province → commune en cascade, filtres dynamiques,
   bascule grille/liste, pagination. Toutes les données proviennent
   de assets/js/data/communes.js et assets/js/data/structures.js.

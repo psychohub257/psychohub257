@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — En-tête, pied de page et navigation mobile partagés.
+  PsychoHub — En-tête, pied de page et navigation mobile partagés.
   Injectés en JavaScript sur chaque page pour éviter de dupliquer le
   même balisage HTML dix fois (voir cahier des charges, §6 : "éviter
   de dupliquer les mêmes données dans plusieurs pages"). Fonctionne
@@ -43,7 +43,7 @@ const PH_LOGO_SVG_DEFAUT = `
 </svg>`;
 
 function phProfil() {
-  const defaut = { NOM_PARTIE_1: "PSYCHO", NOM_PARTIE_2: "HUB", ACCROCHE: "", LOGO_IMG: "" };
+  const defaut = { NOM_PARTIE_1: "Psycho", NOM_PARTIE_2: "Hub", ACCROCHE: "", LOGO_IMG: "" };
   return (typeof PH_CONFIG !== "undefined" && PH_CONFIG.PROFIL) ? PH_CONFIG.PROFIL : defaut;
 }
 
@@ -57,7 +57,7 @@ function phLogoHtml() {
 
 function phNomHtml() {
   const profil = phProfil();
-  return `<span class="ph-nom-1">${phEscapeHtml(profil.NOM_PARTIE_1)}</span> <span class="ph-nom-2">${phEscapeHtml(profil.NOM_PARTIE_2)}</span>`;
+  return `<span class="ph-nom-1">${phEscapeHtml(profil.NOM_PARTIE_1)}</span><span class="ph-nom-2">${phEscapeHtml(profil.NOM_PARTIE_2)}</span>`;
 }
 
 function phRenderHeader() {
@@ -144,7 +144,7 @@ function phRenderFooter() {
   <footer class="ph-pied">
     <div class="ph-conteneur ph-pied__colonnes">
       <div class="ph-pied__col ph-pied__col--info">
-        <p class="ph-pied__copyright notranslate" translate="no">© ${new Date().getFullYear()} ${phEscapeHtml(profil.NOM_PARTIE_1)} ${phEscapeHtml(profil.NOM_PARTIE_2)}</p>
+        <p class="ph-pied__copyright notranslate" translate="no">© ${new Date().getFullYear()} ${phEscapeHtml(profil.NOM_PARTIE_1)}${phEscapeHtml(profil.NOM_PARTIE_2)}</p>
         <p class="ph-pied__accroche">${phEscapeHtml(profil.ACCROCHE)}</p>
       </div>
       <div class="ph-pied__col ph-pied__col--reseaux">

@@ -1,4 +1,4 @@
-/* PSYCHO HUB — Accordéon FAQ, accessible clavier, groupé par catégorie. */
+/* PsychoHub — Accordéon FAQ, accessible clavier, groupé par catégorie. */
 (function () {
   "use strict";
 

@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — DONNÉES DES ÉVÉNEMENTS  (fichier dédié : n'affecte PAS les actualités)
+  PsychoHub — DONNÉES DES ÉVÉNEMENTS  (fichier dédié : n'affecte PAS les actualités)
   ===========================================================================
   Ce fichier alimente :
     • le carrousel « À venir » de la page Actualités (9 prochains événements) ;
@@ -74,7 +74,7 @@ const PSYCHOHUB_EVENEMENTS = [
     latitude: -3.3822,
     longitude: 29.3644,
     tarif: "Entrée libre",
-    organisateur: "Équipe PSYCHO HUB (exemple)",
+    organisateur: "Équipe PsychoHub (exemple)",
     contactTelephone: "+257 00 00 00 00",
     contactEmail: "contact@exemple.bi",
     contactWhatsapp: "",
@@ -124,7 +124,7 @@ const PSYCHOHUB_EVENEMENTS = [
     latitude: -2.9075,
     longitude: 29.8306,
     tarif: "Entrée libre",
-    organisateur: "Équipe PSYCHO HUB (exemple)",
+    organisateur: "Équipe PsychoHub (exemple)",
     contactTelephone: "+257 00 00 00 00",
     contactEmail: "contact@exemple.bi",
     contactWhatsapp: "",
@@ -399,7 +399,7 @@ const PSYCHOHUB_EVENEMENTS = [
     latitude: -3.3822,
     longitude: 29.3644,
     tarif: "Gratuit",
-    organisateur: "Équipe PSYCHO HUB (exemple)",
+    organisateur: "Équipe PsychoHub (exemple)",
     contactTelephone: "+257 00 00 00 00",
     contactEmail: "webinaire@exemple.bi",
     contactWhatsapp: "",
@@ -424,7 +424,7 @@ const PSYCHOHUB_EVENEMENTS = [
     latitude: -2.922,
     longitude: 29.629,
     tarif: "Entrée libre",
-    organisateur: "Équipe PSYCHO HUB (exemple)",
+    organisateur: "Équipe PsychoHub (exemple)",
     contactTelephone: "+257 00 00 00 00",
     contactEmail: "contact@exemple.bi",
     contactWhatsapp: "",

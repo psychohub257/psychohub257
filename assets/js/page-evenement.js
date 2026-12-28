@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Fiche détaillée d'un événement (pages/evenement.html?id=evt-XX)
+  PsychoHub — Fiche détaillée d'un événement (pages/evenement.html?id=evt-XX)
   Affiche : titre, description, catégorie, lieu + adresse complète, date et
   heure, droit d'entrée, contacts des organisateurs, carte Google Maps
   intégrée, partage, ajout à l'agenda (Google Agenda),
@@ -74,7 +74,7 @@
     const cible = document.getElementById("ph-evenement-contenu");
     const passe = phEvenementEstPasse(e);
     const carte = phCarteGoogle(e);
-    document.getElementById("ph-titre-page").textContent = e.titre + " — PSYCHO HUB";
+    document.getElementById("ph-titre-page").textContent = e.titre + " — PsychoHub";
 
     const inscriptionBtn = passe ? "" : (e.lienInscription
       ? `<a class="ph-bouton ph-bouton--primaire" href="${phEscapeHtml(e.lienInscription)}" target="_blank" rel="noopener">S'inscrire en ligne</a>`

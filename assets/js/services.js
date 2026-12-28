@@ -1,4 +1,4 @@
-/* PSYCHO HUB — Remplit les listes dynamiques de la page Services. */
+/* PsychoHub — Remplit les listes dynamiques de la page Services. */
 (function () {
   "use strict";
 

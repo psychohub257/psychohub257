@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Recherche globale (en-tête).
+  PsychoHub — Recherche globale (en-tête).
   Interroge les contenus réellement disponibles : actualités, FAQ,
   articles d'exemple, conférences/ateliers et profils de l'annuaire.
   Nécessite que les fichiers de assets/js/data/*.js soient chargés

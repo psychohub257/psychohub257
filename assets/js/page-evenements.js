@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Page « Voir tous les événements » (pages/evenements.html)
+  PsychoHub — Page « Voir tous les événements » (pages/evenements.html)
   Grille par défaut, bascule en liste, filtres (catégorie, période, recherche),
   nombre total d'événements, pagination automatique par groupe de 6 avec
   boutons fléchés.

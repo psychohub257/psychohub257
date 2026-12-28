@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Script spécifique à la page d'accueil.
+  PsychoHub — Script spécifique à la page d'accueil.
   Remplit le carrousel d'actualités récentes et la grille des
   événements à venir affichés sous le hero.
 */

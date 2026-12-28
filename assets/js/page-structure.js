@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Fiche détaillée d'une structure (?id=struct-XXXX).
+  PsychoHub — Fiche détaillée d'une structure (?id=struct-XXXX).
   Règles strictement respectées :
   - Un champ absent est masqué, jamais inventé.
   - La carte Google Maps n'est affichée que si "coordonnees" {lat, lng} est
@@ -91,7 +91,7 @@
       return;
     }
 
-    document.getElementById("ph-titre-page").textContent = s.nom + " — PSYCHO HUB";
+    document.getElementById("ph-titre-page").textContent = s.nom + " — PsychoHub";
     // s.photo : voir docs/A-PERSONNALISER.md pour remplacer cet avatar modèle
     // par une vraie photo. Sans photo définie, l'avatar de secours
     // (initiales sur fond coloré) s'affiche à la place.

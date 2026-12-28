@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Scroll motion (v42) : animations liées au défilement
+  PsychoHub — Scroll motion (v42) : animations liées au défilement
   ======================================================================
   Contrairement aux animations d'entrée (animations.js, déclenchées une fois), ces effets
   suivent la position de défilement en continu :

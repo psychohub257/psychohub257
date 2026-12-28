@@ -1,4 +1,4 @@
-/* PSYCHO HUB — Affiche les cartes des contributeurs.
+/* PsychoHub — Affiche les cartes des contributeurs.
    Données : data/equipe.js et data/partenaires.js.
    Pagination : mêmes règles que le reste du site (6 par page, flèches,
    numéros de page par groupes de 10 — voir phRendrePagination dans utils.js). */

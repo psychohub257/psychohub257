@@ -1,16 +1,16 @@
-// Données de la FAQ — PSYCHO HUB
+// Données de la FAQ — PsychoHub
 // Pour MODIFIER : éditez ou ajoutez des objets { question, reponse, categorie } ci-dessous.
 // "categorie" sert uniquement à regrouper visuellement les questions (libre, texte simple).
 const PSYCHOHUB_FAQ = [
   {
-    categorie: "À propos de PSYCHO HUB",
-    question: "Qu'est-ce que PSYCHO HUB ?",
-    reponse: "PSYCHO HUB est une plateforme d'information et d'orientation consacrée à la promotion de la psychologie. Sa mission est d'informer, de favoriser les échanges et d'orienter le public vers des ressources et des structures d'accompagnement psychologique et psychosocial."
+    categorie: "À propos de PsychoHub",
+    question: "Qu'est-ce que PsychoHub ?",
+    reponse: "PsychoHub est une plateforme d'information et d'orientation consacrée à la promotion de la psychologie. Sa mission est d'informer, de favoriser les échanges et d'orienter le public vers des ressources et des structures d'accompagnement psychologique et psychosocial."
   },
   {
-    categorie: "À propos de PSYCHO HUB",
-    question: "PSYCHO HUB est-il un centre de soins ou un cabinet médical ?",
-    reponse: "Non. PSYCHO HUB est une plateforme éditoriale d'information et d'orientation. Elle ne réalise pas de diagnostic, ne dispense pas de soins et ne se substitue pas à une consultation professionnelle."
+    categorie: "À propos de PsychoHub",
+    question: "PsychoHub est-il un centre de soins ou un cabinet médical ?",
+    reponse: "Non. PsychoHub est une plateforme éditoriale d'information et d'orientation. Elle ne réalise pas de diagnostic, ne dispense pas de soins et ne se substitue pas à une consultation professionnelle."
   },
   {
     categorie: "Contenus",
@@ -20,7 +20,7 @@ const PSYCHOHUB_FAQ = [
   {
     categorie: "Contenus",
     question: "Puis-je proposer un article, un témoignage ou une vidéo ?",
-    reponse: "Les modalités de contribution seront précisées par l'équipe de PSYCHO HUB. En attendant, vous pouvez utiliser la rubrique Contact pour transmettre une proposition."
+    reponse: "Les modalités de contribution seront précisées par l'équipe de PsychoHub. En attendant, vous pouvez utiliser la rubrique Contact pour transmettre une proposition."
   },
   {
     categorie: "Annuaire et orientation",
@@ -40,11 +40,11 @@ const PSYCHOHUB_FAQ = [
   {
     categorie: "Urgence",
     question: "Que faire en cas de danger immédiat ou de crise urgente ?",
-    reponse: "En cas de danger immédiat, contactez sans attendre les services d'urgence ou un professionnel local compétent. Le numéro affiché sur le site doit être complété et vérifié par le responsable de PSYCHO HUB avant mise en ligne."
+    reponse: "En cas de danger immédiat, contactez sans attendre les services d'urgence ou un professionnel local compétent. Le numéro affiché sur le site doit être complété et vérifié par le responsable de PsychoHub avant mise en ligne."
   },
   {
     categorie: "Contact",
-    question: "Comment contacter l'équipe de PSYCHO HUB ?",
+    question: "Comment contacter l'équipe de PsychoHub ?",
     reponse: "La rubrique Contact permet d'écrire par e-mail, WhatsApp, Facebook ou par un appel simple, selon le canal que vous choisissez. Merci de ne pas transmettre d'informations médicales sensibles ou de détails personnels urgents par ces canaux."
   },
   {

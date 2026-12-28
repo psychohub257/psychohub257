@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Traduction de TOUTE la page (EN / Ikirundi / Ikinyarwanda / Kiswahili)
+  PsychoHub — Traduction de TOUTE la page (EN / Ikirundi / Ikinyarwanda / Kiswahili)
   =====================================================================
   Pourquoi ce module : le widget « Google Traduction pour sites web » (element.js) utilisé
   auparavant n'est plus supporté par Google depuis le 1er octobre 2026. Il est remplacé par
@@ -250,7 +250,7 @@
       } while (etat.rebalayer);
     } catch (e) {
       if (e.code === "annule" || etat.lang !== demandee) { etat.rebalayer = false; etat.enCours = false; indicateur(false); return await traduirePage(); }
-      console.warn("PSYCHO HUB — traduction indisponible [" + (e.code || "inconnue") + "] :", e.message);
+      console.warn("PsychoHub — traduction indisponible [" + (e.code || "inconnue") + "] :", e.message);
       const definitif = e.code === "cle" || e.code === "acces";     // réglage à corriger : inutile d'insister
       if (!etat.essais) message((MESSAGES_ERREUR[e.code] || MESSAGES_ERREUR.inconnue) + (definitif ? "" : " Nouvel essai automatique en cours…"));
       if (!definitif) {

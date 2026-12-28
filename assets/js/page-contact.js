@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Page Contact : sélection du canal (e-mail, WhatsApp,
+  PsychoHub — Page Contact : sélection du canal (e-mail, WhatsApp,
   Facebook, appel). L'e-mail s'envoie depuis la messagerie du visiteur.
 */
 (function () {

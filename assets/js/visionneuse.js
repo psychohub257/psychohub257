@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Agrandissement des photos.
+  PsychoHub — Agrandissement des photos.
   Un clic (ou Entrée au clavier) sur une photo l'affiche en entier, en grand.
   Un nouveau clic n'importe où, ou la touche Échap, la referme. Aucun bouton.
   La photo de titre de l'accueil est une image de fond CSS : elle n'est pas concernée.

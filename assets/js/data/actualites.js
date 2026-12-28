@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — DONNÉES DES ACTUALITÉS  (fichier dédié : n'affecte PAS les événements)
+  PsychoHub — DONNÉES DES ACTUALITÉS  (fichier dédié : n'affecte PAS les événements)
   ===========================================================================
   Alimente la rubrique « Plus récents » de la page Actualités, la fiche
   d'une actualité (pages/actualite.html?id=...), la recherche, l'assistant

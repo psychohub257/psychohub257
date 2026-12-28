@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Partenaires : associations et institutions (page « À propos »)
+  PsychoHub — Partenaires : associations et institutions (page « À propos »)
   • Remplacez les textes et la photo par les vraies informations.
   • photo : image CARRÉE (PNG de préférence), affichée en cercle. "" = initiales.
   • demo: true  → mention « Profil d'exemple ». Passez à false UNIQUEMENT pour un

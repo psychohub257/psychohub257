@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Effet "agrandissement au centre" pour les carrousels
+  PsychoHub — Effet "agrandissement au centre" pour les carrousels
   d'actualités : la carte qui arrive au milieu de la zone d'affichage
   reçoit une légère mise en avant (classe .ph-actu-carte--focus).
   Réutilisé par la page d'accueil et la page Actualités.

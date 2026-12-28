@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Assistant intégré du site (v4.1.2).
+  PsychoHub — Assistant intégré du site (v4.1.2).
   ------------------------------------------------------------------
   Principes (à respecter si ce fichier est modifié) :
 
@@ -348,7 +348,7 @@
       : `Je suis désolé que vous traversiez cela. Votre vie compte. ${urgence}, près d'une personne de confiance, et éloignez de vous tout objet qui pourrait vous blesser. Vous n'avez pas à rester seul(e) : parlez-en maintenant à quelqu'un.`;
     return {
       reponse: texte,
-      liens: [{ href: "annuaire.html", label: "Trouver une structure d'écoute" }, { href: "contact.html", label: "Contacter PSYCHO HUB" }],
+      liens: [{ href: "annuaire.html", label: "Trouver une structure d'écoute" }, { href: "contact.html", label: "Contacter PsychoHub" }],
       priorite: true
     };
   }
@@ -379,7 +379,7 @@
     if (typeof PSYCHOHUB_KB === "undefined") taches.push(chargerScript("assistant-kb.js"));
     if (typeof PSYCHOHUB_SITE_INDEX === "undefined") taches.push(chargerScript("site-index.js"));
     RES.promesse = Promise.all(taches).then(() => {
-      try { construireIndex(); } catch (e) { console.error("PSYCHO HUB Assistant — index :", e); }
+      try { construireIndex(); } catch (e) { console.error("PsychoHub Assistant — index :", e); }
       RES.pret = true;
     });
     return RES.promesse;
@@ -1176,7 +1176,7 @@
       "parle je a un humain", "parle je a une machine", "chatbot", "chat bot", "assistant virtuel", "agent conversationnel", "agent virtuel", "modele de langage", "ia generative",
       "tu es vivant", "tu es une personne", "tu es un humain", "tu es une vraie personne", "qui es tu", "qui etes vous", "acces a internet", "es tu connecte", "etes vous connecte",
       "are you a robot", "are you human", "are you an ai", "are you real", "are you a bot", "who are you"])) return null;
-    return { reponse: "Je suis l'assistant du site PSYCHO HUB, sans connexion à Internet : je cherche dans les contenus du site (FAQ, actualités, services, pages, annuaire) et dans une base de définitions. Si je ne trouve pas, je le dis.", liens: [{ href: "a-propos.html", label: "À propos" }] };
+    return { reponse: "Je suis l'assistant du site PsychoHub, sans connexion à Internet : je cherche dans les contenus du site (FAQ, actualités, services, pages, annuaire) et dans une base de définitions. Si je ne trouve pas, je le dis.", liens: [{ href: "a-propos.html", label: "À propos" }] };
   }
   function reponseLangue(q) {
     if (!aUneExpression(q.n0, ["changer de langue", "traduire le site", "traduction du site", "autre langue", "langue du site", "lire en anglais", "site en anglais", "site en kirundi", "site en swahili", "traduire la page",
@@ -1196,16 +1196,16 @@
     if (cfg.WHATSAPP_NUMERO) canaux.push("WhatsApp");
     if (cfg.FACEBOOK_URL) canaux.push("Facebook");
     return {
-      reponse: canaux.length ? `Vous pouvez joindre PSYCHO HUB par : ${canaux.join(", ")}. Choisissez le canal sur la page Contact.`
+      reponse: canaux.length ? `Vous pouvez joindre PsychoHub par : ${canaux.join(", ")}. Choisissez le canal sur la page Contact.`
         : "La page Contact est disponible, mais aucun canal (e-mail, téléphone, WhatsApp, Facebook) n'est encore configuré dans cette version du site.",
       liens: [{ href: "contact.html", label: "Page Contact" }]
     };
   }
   function reponseLangueSimple(n) {
-    if (/\b(hello|hi|good morning|good evening|good afternoon|good night|hello there|hey there|greetings)\b/.test(n)) return { reponse: "Hello! I am the PSYCHO HUB assistant. Ask me about psychology topics or support structures in Burundi. I do not replace a health professional.", liens: [] };
+    if (/\b(hello|hi|good morning|good evening|good afternoon|good night|hello there|hey there|greetings)\b/.test(n)) return { reponse: "Hello! I am the PsychoHub assistant. Ask me about psychology topics or support structures in Burundi. I do not replace a health professional.", liens: [] };
     if (/\b(thank you|thanks|thank u|thx|many thanks|cheers)\b/.test(n)) return { reponse: "You're welcome.", liens: [] };
-    if (/\b(habari|asante|mambo|hujambo|jambo|shikamoo)\b/.test(n)) return { reponse: "Karibu! Mimi ni msaidizi wa PSYCHO HUB. Uliza kuhusu afya ya akili au miundo ya msaada.", liens: [] };
-    if (/\b(muraho|amahoro|mwiriwe|mwaramutse|uraho)\b/.test(n)) return { reponse: "Muraho! Ndi umufasha wa PSYCHO HUB. Mushobora kubaza ku buzima bwo mu mutwe canke ku miryango ifasha.", liens: [] };
+    if (/\b(habari|asante|mambo|hujambo|jambo|shikamoo)\b/.test(n)) return { reponse: "Karibu! Mimi ni msaidizi wa PsychoHub. Uliza kuhusu afya ya akili au miundo ya msaada.", liens: [] };
+    if (/\b(muraho|amahoro|mwiriwe|mwaramutse|uraho)\b/.test(n)) return { reponse: "Muraho! Ndi umufasha wa PsychoHub. Mushobora kubaza ku buzima bwo mu mutwe canke ku miryango ifasha.", liens: [] };
     return null;
   }
 
@@ -1393,10 +1393,10 @@
       <span class="ph-visually-hidden">Ouvrir l'assistant du site (questions-réponses)</span>
     </button>
 
-    <div id="ph-assistant-panneau" class="ph-assistant-panneau" role="dialog" aria-modal="false" aria-label="Assistant PSYCHO HUB" hidden>
+    <div id="ph-assistant-panneau" class="ph-assistant-panneau" role="dialog" aria-modal="false" aria-label="Assistant PsychoHub" hidden>
       <div class="ph-assistant-panneau__entete">
         <div>
-          <strong>Assistant PSYCHO HUB</strong>
+          <strong>Assistant PsychoHub</strong>
           <span class="ph-assistant-panneau__soustitre">Information, psychologie et orientation</span>
         </div>
         <button type="button" id="ph-assistant-fermer" aria-label="Fermer la discussion">×</button>
@@ -1511,7 +1511,7 @@
       bouton.setAttribute("aria-expanded", "true");
       preparerRessources();
       if (!dejaAccueilli) {
-        ajouterMessage(messages, "Bonjour ! Je suis l'assistant PSYCHO HUB.\n Heureux de vous accueillir ! Ici, vous pouvez poser vos questions en toute simplicité.\n Par où voulez-vous commencer ?", "assistant");
+        ajouterMessage(messages, "Bonjour ! Je suis l'assistant PsychoHub.\n Heureux de vous accueillir ! Ici, vous pouvez poser vos questions en toute simplicité.\n Par où voulez-vous commencer ?", "assistant");
         dejaAccueilli = true;
       }
       setTimeout(() => champ.focus(), 50);
@@ -1576,7 +1576,7 @@
             const idJournal = journaliser(valeur, resultat, false);
             ajouterMessage(messages, resultat, "assistant", idJournal);
           } catch (erreur) {
-            console.error("PSYCHO HUB Assistant:", erreur);
+            console.error("PsychoHub Assistant:", erreur);
             ajouterMessage(messages, "Une erreur technique empêche de traiter cette question. Essayez une formulation plus courte.", "assistant");
             journaliser(valeur, null, true);
           } finally {

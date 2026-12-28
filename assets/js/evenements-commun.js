@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Fonctions COMMUNES aux événements
+  PsychoHub — Fonctions COMMUNES aux événements
   --------------------------------------------------------------
   Partagées par :
     • pages/actualites.html   (carrousel « À venir »)      → page-actualites.js

@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Fonctions utilitaires partagées (sécurité, formatage).
+  PsychoHub — Fonctions utilitaires partagées (sécurité, formatage).
   Chargé avant les scripts spécifiques à chaque page.
 */
 

@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Équipe du projet : fondateur et coordination (page « À propos »)
+  PsychoHub — Équipe du projet : fondateur et coordination (page « À propos »)
   • Remplacez les textes et la photo par les vraies informations.
   • photo : image CARRÉE (PNG de préférence), affichée en cercle. "" = initiales.
   • demo: true  → mention « Profil d'exemple ». Passez à false UNIQUEMENT pour un

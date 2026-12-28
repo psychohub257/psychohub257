@@ -1,5 +1,5 @@
 /*
-  PSYCHO HUB — Consultation du journal local de l'assistant (page interne, non référencée dans
+  PsychoHub — Consultation du journal local de l'assistant (page interne, non référencée dans
   la navigation). Lit directement le localStorage du navigateur : aucune dépendance à
   assistant.js, aucune requête réseau. La clé utilisée (JOURNAL_CLE) doit rester identique à
   celle utilisée par assets/js/assistant.js (fonction journaliser), sans quoi cette page ne
