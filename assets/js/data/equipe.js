@@ -1,7 +1,7 @@
 /*
   PsychoHub — Équipe du projet : fondateur et coordination (page « À propos »)
   • Remplacez les textes et la photo par les vraies informations.
-  • photo : image CARRÉE (PNG de préférence), affichée en cercle. "" = initiales.
+  • photo : image CARRÉE (JPG de préférence), affichée en cercle. "" = initiales.
   • demo: true  → mention « Profil d'exemple ». Passez à false UNIQUEMENT pour un
     profil réel, vérifié, dont la publication a été acceptée.
   • autresCompetences : laissez "" pour masquer la rubrique.
@@ -20,7 +20,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Porte la vision du projet et veille à la qualité des contenus.",
     depuis: "2021",
     email: "equipe1@exemple.test",
-    photo: "assets/img/equipe/equipe-01.png"
+    photo: "assets/img/equipe/equipe-01.JPG"
   },
   {
     demo: true,
@@ -33,7 +33,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Organise le travail de l'équipe et suit les priorités.",
     depuis: "2024",
     email: "equipe2@exemple.test",
-    photo: "assets/img/equipe/equipe-02.png"
+    photo: "assets/img/equipe/equipe-02.JPG"
   },
   {
     demo: true,
@@ -46,7 +46,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Planifie les articles et vérifie leur clarté.",
     depuis: "2024",
     email: "equipe3@exemple.test",
-    photo: "assets/img/equipe/equipe-03.png"
+    photo: "assets/img/equipe/equipe-03.JPG"
   },
   {
     demo: true,
@@ -59,7 +59,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Prépare les rencontres et accueille les participants.",
     depuis: "2025",
     email: "equipe4@exemple.test",
-    photo: "assets/img/equipe/equipe-04.png"
+    photo: "assets/img/equipe/equipe-04.JPG"
   },
   {
     demo: true,
@@ -72,7 +72,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Met à jour l'annuaire des structures.",
     depuis: "2025",
     email: "equipe5@exemple.test",
-    photo: "assets/img/equipe/equipe-05.png"
+    photo: "assets/img/equipe/equipe-05.JPG"
   },
   {
     demo: true,
@@ -85,7 +85,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Assure le bon fonctionnement du site.",
     depuis: "2025",
     email: "equipe6@exemple.test",
-    photo: "assets/img/equipe/equipe-06.png"
+    photo: "assets/img/equipe/equipe-06.JPG"
   },
   {
     demo: true,
@@ -98,7 +98,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Fait connaître les activités du projet.",
     depuis: "2025",
     email: "equipe7@exemple.test",
-    photo: "assets/img/equipe/equipe-07.png"
+    photo: "assets/img/equipe/equipe-07.JPG"
   },
   {
     demo: true,
@@ -111,7 +111,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Fait le lien avec les communautés locales.",
     depuis: "2026",
     email: "equipe8@exemple.test",
-    photo: "assets/img/equipe/equipe-08.png"
+    photo: "assets/img/equipe/equipe-08.JPG"
   },
   {
     demo: true,
@@ -124,7 +124,7 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Accompagne les associations et institutions partenaires.",
     depuis: "2026",
     email: "equipe9@exemple.test",
-    photo: "assets/img/equipe/equipe-09.png"
+    photo: "assets/img/equipe/equipe-09.JPG"
   },
   {
     demo: true,
@@ -137,6 +137,6 @@ const PSYCHOHUB_EQUIPE = [
     mission: "Coordonne les actions dans les écoles.",
     depuis: "2026",
     email: "equipe10@exemple.test",
-    photo: "assets/img/equipe/equipe-10.png"
+    photo: "assets/img/equipe/equipe-10.JPG"
   }
 ];
