@@ -1,7 +1,7 @@
 /*
   PsychoHub — Partenaires : associations et institutions (page « À propos »)
   • Remplacez les textes et la photo par les vraies informations.
-  • photo : image CARRÉE (PNG de préférence), affichée en cercle. "" = initiales.
+  • photo : image CARRÉE (JPG de préférence), affichée en cercle. "" = initiales.
   • demo: true  → mention « Profil d'exemple ». Passez à false UNIQUEMENT pour un
     profil réel, vérifié, dont la publication a été acceptée.
   • Un champ laissé vide ("") n'est pas affiché.
@@ -18,7 +18,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2025",
     site: "https://partenaire1.exemple.test",
     email: "contact@partenaire1.exemple.test",
-    photo: "assets/img/partenaires/partenaire-01.png"
+    photo: "assets/img/partenaires/partenaire-01.jpg"
   },
   {
     demo: true,
@@ -30,7 +30,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2025",
     site: "https://partenaire2.exemple.test",
     email: "contact@partenaire2.exemple.test",
-    photo: "assets/img/partenaires/partenaire-02.png"
+    photo: "assets/img/partenaires/partenaire-02.jpg"
   },
   {
     demo: true,
@@ -42,7 +42,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2025",
     site: "https://partenaire3.exemple.test",
     email: "contact@partenaire3.exemple.test",
-    photo: "assets/img/partenaires/partenaire-03.png"
+    photo: "assets/img/partenaires/partenaire-03.jpg"
   },
   {
     demo: true,
@@ -54,7 +54,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2025",
     site: "https://partenaire4.exemple.test",
     email: "contact@partenaire4.exemple.test",
-    photo: "assets/img/partenaires/partenaire-04.png"
+    photo: "assets/img/partenaires/partenaire-04.jpg"
   },
   {
     demo: true,
@@ -66,7 +66,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2025",
     site: "https://partenaire5.exemple.test",
     email: "contact@partenaire5.exemple.test",
-    photo: "assets/img/partenaires/partenaire-05.png"
+    photo: "assets/img/partenaires/partenaire-05.jpg"
   },
   {
     demo: true,
@@ -78,7 +78,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2026",
     site: "https://partenaire6.exemple.test",
     email: "contact@partenaire6.exemple.test",
-    photo: "assets/img/partenaires/partenaire-06.png"
+    photo: "assets/img/partenaires/partenaire-06.jpg"
   },
   {
     demo: true,
@@ -90,7 +90,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2026",
     site: "https://partenaire7.exemple.test",
     email: "contact@partenaire7.exemple.test",
-    photo: "assets/img/partenaires/partenaire-07.png"
+    photo: "assets/img/partenaires/partenaire-07.jpg"
   },
   {
     demo: true,
@@ -102,7 +102,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2026",
     site: "https://partenaire8.exemple.test",
     email: "contact@partenaire8.exemple.test",
-    photo: "assets/img/partenaires/partenaire-08.png"
+    photo: "assets/img/partenaires/partenaire-08.jpg"
   },
   {
     demo: true,
@@ -114,7 +114,7 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2026",
     site: "https://partenaire9.exemple.test",
     email: "contact@partenaire9.exemple.test",
-    photo: "assets/img/partenaires/partenaire-09.png"
+    photo: "assets/img/partenaires/partenaire-09.jpg"
   },
   {
     demo: true,
@@ -126,6 +126,6 @@ const PSYCHOHUB_PARTENAIRES = [
     depuis: "2026",
     site: "https://partenaire10.exemple.test",
     email: "contact@partenaire10.exemple.test",
-    photo: "assets/img/partenaires/partenaire-10.png"
+    photo: "assets/img/partenaires/partenaire-10.jpg"
   }
 ];
