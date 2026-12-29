@@ -140,12 +140,18 @@ const PH_REGEX_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 function phEmailValide(valeur) { return PH_REGEX_EMAIL.test(valeur.trim()); }
 function phTelephoneValide(valeur) { return /^[+]?[\d\s().-]{7,20}$/.test(valeur.trim()); }
 
-// Numéros de page à afficher : par groupes fixes de 10 (1 à 10, puis 11 à 20, etc.).
+// Numéros de page à afficher : par groupes fixes de 5 (1 à 5, puis 6 à 10, etc.),
+// suivis de « … » et de la dernière page tant qu'elle n'est pas dans le groupe.
+// Exemple sur 23 pages : 1 2 3 4 5 … 23, puis 6 7 8 9 10 … 23, puis 21 22 23.
+const PH_PAGES_PAR_GROUPE = 5;
 function phNumerosDePage(page, total) {
-  const debut = Math.floor((page - 1) / 10) * 10 + 1;
-  const fin = Math.min(debut + 9, total);
-  return Array.from({ length: fin - debut + 1 }, (_, i) => debut + i);
+  const debut = Math.floor((page - 1) / PH_PAGES_PAR_GROUPE) * PH_PAGES_PAR_GROUPE + 1;
+  const fin = Math.min(debut + PH_PAGES_PAR_GROUPE - 1, total);
+  const numeros = Array.from({ length: fin - debut + 1 }, (_, i) => debut + i);
+  if (fin < total) numeros.push("…", total);
+  return numeros;
 }
+const PH_PAGINATION_POINTS = '<span class="ph-pagination__points" aria-hidden="true">…</span>';
 
 // Pagination réutilisable avec boutons fléchés (‹ précédent / suivant ›) de part et d'autre
 // des numéros de page (utilisée par « Orientations » et « Voir tous les événements »).
@@ -159,6 +165,7 @@ function phRendrePagination(nav, page, total, onChange) {
   const b = [];
   b.push(`<button type="button" class="ph-pagination__nav" data-page="${page - 1}" ${page === 1 ? "disabled" : ""} aria-label="Page précédente" title="Précédent"><span aria-hidden="true">‹</span></button>`);
   for (const p of phNumerosDePage(page, total)) {
+    if (p === "…") { b.push(PH_PAGINATION_POINTS); continue; }
     b.push(`<button type="button" class="ph-pagination__page" data-page="${p}" aria-current="${p === page ? "true" : "false"}" aria-label="Page ${p}">${p}</button>`);
   }
   b.push(`<button type="button" class="ph-pagination__nav" data-page="${page + 1}" ${page === total ? "disabled" : ""} aria-label="Page suivante" title="Suivant"><span aria-hidden="true">›</span></button>`);
