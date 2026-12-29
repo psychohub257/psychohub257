@@ -1654,6 +1654,8 @@ body {
 .ph-contrib-fiche::backdrop { background: rgba(10, 20, 17, 0.6); }
 .ph-contrib-fiche__corps { display: flex; flex-direction: column; align-items: center; gap: var(--ph-espace-3); padding: var(--ph-espace-5); text-align: center; }
 .ph-contrib-fiche__fermer { align-self: flex-end; width: 38px; height: 38px; margin: calc(var(--ph-espace-3) * -1) calc(var(--ph-espace-3) * -1) 0 0; border: 1px solid var(--ph-bordure); border-radius: 50%; background: var(--ph-blanc); color: var(--ph-encre); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.ph-contrib-fiche__fermer { border-color: var(--ph-erreur); background: var(--ph-erreur); color: #fff; }
+.ph-contrib-fiche__fermer:hover, .ph-contrib-fiche__fermer:focus-visible { background: #A5352A; border-color: #A5352A; }
 html.ph-fiche-ouverte { overflow: hidden; }
 .ph-contrib__infos { width: 100%; margin: var(--ph-espace-2) 0 0; text-align: left; font-size: var(--ph-taille-sm); }
 .ph-contrib__infos > div { padding: var(--ph-espace-2) 0; border-top: 1px solid var(--ph-bordure); }
@@ -1674,3 +1676,21 @@ html.ph-fiche-ouverte { overflow: hidden; }
 .ph-contrib-appel .ph-bouton--contour:hover,
 .ph-contrib-appel .ph-bouton--contour:focus-visible { background: transparent; color: var(--ph-orange); }
 .ph-contrib-groupe { scroll-margin-top: 90px; }
+
+/* Pagination : « … » avant la dernière page */
+.ph-pagination__points { min-width: 20px; text-align: center; color: var(--ph-encre-douce); font-weight: 600; user-select: none; }
+@media (max-width: 480px) {
+  .ph-pagination { gap: 3px; }
+  .ph-pagination button, .ph-pagination .ph-pagination__nav { min-width: 28px; padding: 0 3px; }
+  .ph-pagination__points { min-width: 14px; }
+}
+
+/* Contributeurs sur téléphone : grille serrée de 3 colonnes × 2 lignes */
+@media (max-width: 600px) {
+  .ph-contrib-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-inline: calc(8px - var(--ph-espace-5)); }
+  .ph-contrib-grille .ph-contrib--mini { flex-basis: auto; gap: 4px; padding: 10px 3px 8px; }
+  .ph-contrib-grille .ph-contrib__image { width: 56px; height: 56px; font-size: var(--ph-taille-base); }
+  .ph-contrib-grille .ph-contrib__nom { font-size: 0.8rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
+  .ph-contrib-grille .ph-contrib__fonction { font-size: 0.72rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
+  .ph-contrib-grille .ph-contrib__exemple { font-size: 0.64rem; }
+}
