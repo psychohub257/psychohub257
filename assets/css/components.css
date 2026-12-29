@@ -1636,7 +1636,7 @@ body {
 .ph-contrib-piste > :first-child { margin-left: auto; }
 .ph-contrib-piste > :last-child { margin-right: auto; }
 .ph-contrib-grille { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ph-espace-3); }
-.ph-contrib--mini { flex: 0 0 156px; min-width: 0; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: var(--ph-espace-4) var(--ph-espace-2); background: var(--ph-blanc); border: 1px solid var(--ph-bordure); border-top: 4px solid var(--ph-accent); border-radius: var(--ph-rayon-md); box-shadow: var(--ph-ombre-douce); font: inherit; color: var(--ph-encre); text-align: center; cursor: pointer; }
+.ph-contrib--mini { flex: 0 0 156px; min-width: 0; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 3px 7px; background: var(--ph-blanc); border: 1px solid var(--ph-bordure); border-top: 4px solid var(--ph-accent); border-radius: var(--ph-rayon-md); box-shadow: var(--ph-ombre-douce); font: inherit; color: var(--ph-encre); text-align: center; cursor: pointer; }
 .ph-contrib--mini:hover, .ph-contrib--mini:focus-visible { border-color: var(--ph-accent); }
 .ph-contrib__image { width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; object-fit: cover; display: flex; align-items: center; justify-content: center; font-family: var(--ph-police-titre); font-size: var(--ph-taille-lg); color: #fff; }
 .ph-contrib__image--detail { width: 120px; height: 120px; }
@@ -1687,8 +1687,8 @@ html.ph-fiche-ouverte { overflow: hidden; }
 
 /* Contributeurs sur téléphone : grille serrée de 3 colonnes × 2 lignes */
 @media (max-width: 600px) {
-  .ph-contrib-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-inline: calc(8px - var(--ph-espace-5)); }
-  .ph-contrib-grille .ph-contrib--mini { flex-basis: auto; gap: 4px; padding: 10px 3px 8px; }
+  .ph-contrib-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-inline: calc(16px - var(--ph-espace-5)); }
+  .ph-contrib-grille .ph-contrib--mini { flex-basis: auto; gap: 3px; padding: 8px 1px 5px; }
   .ph-contrib-grille .ph-contrib__image { width: 56px; height: 56px; font-size: var(--ph-taille-base); }
   .ph-contrib-grille .ph-contrib__nom { font-size: 0.8rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
   .ph-contrib-grille .ph-contrib__fonction { font-size: 0.72rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
