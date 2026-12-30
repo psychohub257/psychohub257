@@ -50,7 +50,23 @@
     });
   }
 
+  // Les choix sont écrits dans l'adresse de la page : ils survivent au « retour » depuis une fiche.
+  function memoriser() {
+    const q = new URLSearchParams();
+    if (etat.province) q.set("province", etat.province);
+    if (etat.commune) q.set("commune", etat.commune);
+    if (etat.public) q.set("public", etat.public);
+    if (etat.vue !== "grille") q.set("vue", etat.vue);
+    if (etat.page > 1) q.set("page", etat.page);
+    const requete = q.toString();
+    try {
+      history.replaceState(history.state, "", location.pathname + (requete ? "?" + requete : "") + location.hash);
+      sessionStorage.setItem("ph-annuaire", requete);
+    } catch (_) { /* stockage ou historique indisponible : la page reste utilisable */ }
+  }
+
   function afficherInvite(texte) {
+    memoriser();
     document.getElementById("ph-annuaire-resultats-zone").hidden = true;
     const invite = document.getElementById("ph-annuaire-invite");
     invite.hidden = false;
@@ -134,6 +150,7 @@
       container.className = "";
       container.innerHTML = `<div class="ph-etat-vide">Aucune structure ne correspond à ces critères pour cette commune.</div>`;
       pagination.innerHTML = "";
+      memoriser();
       return;
     }
 
@@ -144,6 +161,8 @@
 
     container.className = etat.vue === "grille" ? "ph-grille ph-grille--3" : "ph-liste-structures";
     container.innerHTML = pageItems.map(carteGrille).join("");
+
+    memoriser();
 
     // Pagination (6 par page) avec boutons fléchés : voir phRendrePagination (utils.js).
     phRendrePagination(pagination, etat.page, nbPages, (p) => {
@@ -175,22 +194,31 @@
   function preselectionDepuisUrl() {
     const province = phGetQueryParam("province");
     const commune = phGetQueryParam("commune");
+    const publicCible = phGetQueryParam("public");
+    const vue = phGetQueryParam("vue");
+    const page = parseInt(phGetQueryParam("page"), 10);
     const selP = document.getElementById("ph-select-province");
     const selC = document.getElementById("ph-select-commune");
     if (!province || !selP || typeof PSYCHOHUB_REFERENTIEL === "undefined" || !PSYCHOHUB_REFERENTIEL[province]) return;
-    selP.value = province;
-    selP.dispatchEvent(new Event("change"));
-    if (commune && PSYCHOHUB_REFERENTIEL[province].includes(commune)) {
-      selC.value = commune;
-      selC.dispatchEvent(new Event("change"));
-      // Public cible (?public=Enfants) : appliqué seulement s'il existe dans cette commune.
-      const publicCible = phGetQueryParam("public");
-      const selPublic = document.getElementById("ph-filtre-public");
-      if (publicCible && selPublic && [...selPublic.options].some(o => o.value === publicCible)) {
-        selPublic.value = publicCible;
-        selPublic.dispatchEvent(new Event("change"));
-      }
+    if (vue === "liste") {
+      etat.vue = "liste";
+      document.querySelectorAll("#ph-annuaire-resultats-zone .ph-vue-toggle button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.vue === "liste")));
     }
+    selP.value = province;
+    etat.province = province;
+    selC.disabled = false;
+    selC.innerHTML = `<option value=""> Sélectionner une commune </option>` +
+      PSYCHOHUB_REFERENTIEL[province].map(c => `<option value="${c}">${c}</option>`).join("");
+    if (!commune || !PSYCHOHUB_REFERENTIEL[province].includes(commune)) {
+      afficherInvite(`Choisissez maintenant une commune de la province ${province}.`);
+      return;
+    }
+    selC.value = commune;
+    etat.commune = commune;
+    // Public cible inconnu dans cette commune : ignoré par remplirFiltresDynamiques.
+    etat.public = publicCible || "";
+    etat.page = page > 0 ? page : 1;
+    afficherResultats();
   }
 
   document.addEventListener("DOMContentLoaded", function () {

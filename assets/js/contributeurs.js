@@ -56,11 +56,14 @@
       : ligne("Formation", p.formation) + ligne("Domaine", p.domaine) + ligne("Autres compétences", (p.autresCompetences || "").trim()) + ligne("Localisation", p.lieu) + ligne("Mission", p.mission) + ligne("Dans l'équipe depuis", p.depuis);
     fiche.dataset.groupe = partenaire ? "partenaires" : "equipe";
     fiche.innerHTML = `<div class="ph-contrib-fiche__corps">
-      <button type="button" class="ph-contrib-fiche__fermer" aria-label="Fermer" title="Fermer"><span aria-hidden="true">×</span></button>
-      ${exemple(p)}
-      ${image(p, true)}
+      <div class="ph-contrib-fiche__tete">
+        <button type="button" class="ph-contrib-fiche__fermer" aria-label="Fermer" title="Fermer"><span aria-hidden="true">×</span></button>
+        ${image(p, true)}
+      </div>
       <h4 class="ph-contrib__nom" id="ph-contrib-fiche-nom">${t(p.nom)}</h4>
       <span class="ph-badge ${partenaire ? "ph-badge--orange" : "ph-badge--vert"}">${t(fonction(p, partenaire))}</span>
+      ${exemple(p)}
+      ${p.bio ? `<div class="ph-contrib__bio"><h5>${partenaire ? "Présentation" : "Biographie"}</h5><p>${t(p.bio)}</p></div>` : ""}
       <dl class="ph-contrib__infos">${infos}</dl>
       ${liens(p)}
     </div>`;

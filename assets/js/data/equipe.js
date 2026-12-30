@@ -5,6 +5,7 @@
   • demo: true  → mention « Profil d'exemple ». Passez à false UNIQUEMENT pour un
     profil réel, vérifié, dont la publication a été acceptée.
   • autresCompetences : laissez "" pour masquer la rubrique.
+  • bio : courte biographie (2 à 4 phrases), affichée en premier dans la fiche.
   • Un champ laissé vide ("") n'est pas affiché.
   • email et site ne sont cliquables que si demo vaut false.
 */
@@ -12,6 +13,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Aline Exemple",
+    bio: "Biographie d'exemple : Aline Exemple a une formation en psychologie clinique et suit au sein de PsychoHub le volet « santé mentale communautaire ». À remplacer par un court parcours réel.",
     role: "Fondatrice",
     formation: "Licence en psychologie clinique",
     domaine: "Santé mentale communautaire",
@@ -25,6 +27,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Eric Modèle",
+    bio: "Biographie d'exemple : Eric Modèle a une formation en sciences sociales et suit au sein de PsychoHub le volet « coordination des activités ». À remplacer par un court parcours réel.",
     role: "Coordinateur général",
     formation: "Licence en sciences sociales",
     domaine: "Coordination des activités",
@@ -38,6 +41,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Diane Exemple",
+    bio: "Biographie d'exemple : Diane Exemple a une formation en psychologie et suit au sein de PsychoHub le volet « rédaction et relecture ». À remplacer par un court parcours réel.",
     role: "Coordinatrice des contenus",
     formation: "Master en psychologie",
     domaine: "Rédaction et relecture",
@@ -51,6 +55,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Patrick Modèle",
+    bio: "Biographie d'exemple : Patrick Modèle a une formation en communication et suit au sein de PsychoHub le volet « conférences et ateliers ». À remplacer par un court parcours réel.",
     role: "Coordinateur des événements",
     formation: "Licence en communication",
     domaine: "Conférences et ateliers",
@@ -64,6 +69,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Nadia Exemple",
+    bio: "Biographie d'exemple : Nadia Exemple a une formation en psychologie et suit au sein de PsychoHub le volet « annuaire et orientation ». À remplacer par un court parcours réel.",
     role: "Coordinatrice de l'orientation",
     formation: "Licence en psychologie",
     domaine: "Annuaire et orientation",
@@ -77,6 +83,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Claude Modèle",
+    bio: "Biographie d'exemple : Claude Modèle a une formation en informatique et suit au sein de PsychoHub le volet « site web et outils ». À remplacer par un court parcours réel.",
     role: "Coordinateur numérique",
     formation: "Licence en informatique",
     domaine: "Site web et outils",
@@ -90,6 +97,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Grâce Exemple",
+    bio: "Biographie d'exemple : Grâce Exemple a une formation en journalisme et suit au sein de PsychoHub le volet « réseaux sociaux ». À remplacer par un court parcours réel.",
     role: "Chargée de communication",
     formation: "Licence en journalisme",
     domaine: "Réseaux sociaux",
@@ -103,6 +111,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Yves Modèle",
+    bio: "Biographie d'exemple : Yves Modèle a une formation en travail social et suit au sein de PsychoHub le volet « actions de proximité ». À remplacer par un court parcours réel.",
     role: "Coordinateur communautaire",
     formation: "Diplôme en travail social",
     domaine: "Actions de proximité",
@@ -116,6 +125,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Carine Exemple",
+    bio: "Biographie d'exemple : Carine Exemple a une formation en gestion et suit au sein de PsychoHub le volet « relations institutionnelles ». À remplacer par un court parcours réel.",
     role: "Coordinatrice des partenariats",
     formation: "Licence en gestion",
     domaine: "Relations institutionnelles",
@@ -129,6 +139,7 @@ const PSYCHOHUB_EQUIPE = [
   {
     demo: true,
     nom: "Olivier Modèle",
+    bio: "Biographie d'exemple : Olivier Modèle a une formation en sciences de l'éducation et suit au sein de PsychoHub le volet « sensibilisation en milieu scolaire ». À remplacer par un court parcours réel.",
     role: "Coordinateur provincial",
     formation: "Licence en sciences de l'éducation",
     domaine: "Sensibilisation en milieu scolaire",

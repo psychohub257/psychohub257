@@ -6,18 +6,21 @@
 (function () {
   "use strict";
 
-  // --- Diaporama "actualités récentes" --------------------------------
-  // Affiche une actualité à la fois avec un déplacement horizontal fluide,
-  // reste stable quelques secondes, puis passe à la suivante. Navigation
-  // manuelle possible via les deux flèches ; survol/clavier met en pause
-  // le défilement automatique, qui reprend ensuite.
+  // --- Actualités récentes ---------------------------------------------
+  // Les 5 dernières actualités, puis une 6e case « Voir toutes les actualités ».
+  // Une case visible sur mobile, 3 sur ordinateur (voir .ph-diaporama__diapo).
+  // Flèches ou glissement du doigt ; défilement automatique en pause au survol,
+  // au toucher, au clavier et si la personne préfère moins de mouvement.
+  const PH_ACCUEIL_ACTUS = 5;
+  const PH_ACCUEIL_ACTUS_PAUSE_MS = 4500;
+
   function remplirActualitesRecentes() {
     const section = document.getElementById("actualites-recentes");
     const diaporama = document.getElementById("ph-diaporama-actus");
-    const scene = document.getElementById("ph-diaporama-actus-scene");
-    if (!section || !diaporama || !scene || typeof PSYCHOHUB_ACTUALITES === "undefined" || !PSYCHOHUB_ACTUALITES.length) return;
+    const piste = document.getElementById("ph-diaporama-actus-scene");
+    if (!section || !diaporama || !piste || typeof PSYCHOHUB_ACTUALITES === "undefined" || !PSYCHOHUB_ACTUALITES.length) return;
 
-    const recentes = [...PSYCHOHUB_ACTUALITES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+    const recentes = [...PSYCHOHUB_ACTUALITES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, PH_ACCUEIL_ACTUS);
 
     const carteHtml = (a) => `
       <article class="ph-carte ph-actu-carte">
@@ -37,43 +40,37 @@
         </div>
       </div>`;
 
-    const diapositives = recentes.map(carteHtml).concat([carteFinale]);
-    let index = 0;
-    let minuteur = null;
-    const DUREE_AFFICHAGE_MS = 4500;
-
-    function afficher(i) {
-      index = ((i % diapositives.length) + diapositives.length) % diapositives.length;
-      // Réinitialiser l'animation à chaque changement pour garantir un
-      // véritable déplacement de droite vers la gauche (et non un fondu).
-      scene.classList.remove("ph-diaporama__scene--entree");
-      scene.innerHTML = diapositives[index];
-      void scene.offsetWidth; // force le recalcul avant de relancer l'animation
-      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        scene.classList.add("ph-diaporama__scene--entree");
-      }
-    }
-    function relancerMinuteur() {
-      if (minuteur) clearInterval(minuteur);
-      minuteur = null;
-      // On respecte la préférence "mouvement réduit" : pas de changement
-      // automatique dans ce cas, seule la navigation manuelle reste active.
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      minuteur = setInterval(() => afficher(index + 1), DUREE_AFFICHAGE_MS);
-    }
-    function suivant() { afficher(index + 1); relancerMinuteur(); }
-    function precedent() { afficher(index - 1); relancerMinuteur(); }
-
-    diaporama.querySelector(".ph-diaporama__fleche--suiv").addEventListener("click", suivant);
-    diaporama.querySelector(".ph-diaporama__fleche--prec").addEventListener("click", precedent);
-    diaporama.addEventListener("mouseenter", () => { if (minuteur) { clearInterval(minuteur); minuteur = null; } });
-    diaporama.addEventListener("mouseleave", relancerMinuteur);
-    diaporama.addEventListener("focusin", () => { if (minuteur) { clearInterval(minuteur); minuteur = null; } });
-    diaporama.addEventListener("focusout", relancerMinuteur);
-
-    afficher(0);
-    relancerMinuteur();
+    piste.innerHTML = recentes.map(carteHtml).concat([carteFinale])
+      .map(h => `<div class="ph-diaporama__diapo">${h}</div>`).join("");
     section.hidden = false;
+
+    const calme = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let minuteur = null, survol = false, toucher = false;
+
+    // Un « pas » = le nombre de cases visibles (1 sur mobile, 3 sur ordinateur).
+    function avancer(sens) {
+      const fin = piste.scrollWidth - piste.clientWidth;
+      const pas = piste.clientWidth + parseFloat(getComputedStyle(piste).columnGap || 0);
+      let x = piste.scrollLeft + sens * pas;
+      if (sens > 0 && piste.scrollLeft >= fin - 2) x = 0;
+      if (sens < 0 && piste.scrollLeft <= 2) x = fin;
+      piste.scrollTo({ left: x, behavior: calme.matches ? "auto" : "smooth" });
+    }
+    function programmer() {
+      clearInterval(minuteur);
+      if (calme.matches) return;
+      minuteur = setInterval(() => {
+        if (survol || toucher || document.hidden || diaporama.querySelector(":focus-visible")) return;
+        avancer(1);
+      }, PH_ACCUEIL_ACTUS_PAUSE_MS);
+    }
+    diaporama.querySelector(".ph-diaporama__fleche--suiv").addEventListener("click", () => { avancer(1); programmer(); });
+    diaporama.querySelector(".ph-diaporama__fleche--prec").addEventListener("click", () => { avancer(-1); programmer(); });
+    diaporama.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") survol = true; });
+    diaporama.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { survol = false; programmer(); } });
+    piste.addEventListener("touchstart", () => { toucher = true; }, { passive: true });
+    ["touchend", "touchcancel"].forEach(n => piste.addEventListener(n, () => { toucher = false; programmer(); }, { passive: true }));
+    programmer();
   }
 
   // --- Grille "événements à venir" ------------------------------------

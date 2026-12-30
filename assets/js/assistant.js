@@ -1492,7 +1492,11 @@
   }
 
   function init() {
-    if (document.getElementById("ph-assistant-racine")) return;
+    const amorce = document.getElementById("ph-assistant-racine");
+    if (amorce) {
+      if (!amorce.dataset.amorce) return;                  // déjà installé
+      amorce.remove();                                     // bouton provisoire posé par partials.js
+    }
     document.body.insertAdjacentHTML("beforeend", MARKUP);
 
     const bouton = document.getElementById("ph-assistant-bouton");
@@ -1597,22 +1601,6 @@
     });
   }
 
-  // Arrivée sur une page avec une ancre : réaligne sur la cible tant que la personne n'a pas fait défiler.
-  function realignerAncre() {
-    if (location.hash.length < 2) return;
-    let cible = null;
-    try { cible = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (_) { /* hash invalide */ }
-    if (!cible || cible.classList.contains("ph-accordeon__item")) return;
-    let manuel = false;
-    ["wheel", "touchstart", "keydown", "mousedown"].forEach(ev =>
-      window.addEventListener(ev, () => { manuel = true; }, { once: true, passive: true }));
-    const aligner = () => { if (!manuel) cible.scrollIntoView({ behavior: "instant", block: "start" }); };
-    aligner();
-    if (document.readyState === "complete") aligner(); else window.addEventListener("load", aligner, { once: true });
-    setTimeout(aligner, 400);
-    setTimeout(aligner, 1200);
-  }
-
   // ============================================================
   // 11. Journal local des échanges (diagnostic hors ligne, sur l'appareil de la personne)
   // ============================================================
@@ -1675,7 +1663,6 @@
   }
 
   init();
-  realignerAncre();
 
   // API locale (tests, extensions futures) : aucun secret, aucune requête réseau.
   try {

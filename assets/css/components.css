@@ -1657,11 +1657,12 @@ body {
 .ph-contrib-defile[hidden], .ph-contrib-grille[hidden] { display: none; }
 .ph-contrib-tous { display: flex; margin: var(--ph-espace-5) auto 0; background: transparent; border: 2px solid var(--ph-accent); color: var(--ph-encre); }
 .ph-contrib-tous:hover, .ph-contrib-tous:focus-visible { background: var(--ph-accent); color: #fff; }
-.ph-contrib-fiche { width: min(440px, calc(100% - 24px)); max-height: calc(100% - 24px); padding: 0; border: 0; border-top: 5px solid var(--ph-accent); border-radius: var(--ph-rayon-lg); background: var(--ph-blanc); color: var(--ph-encre); box-shadow: var(--ph-ombre-douce); overflow-y: auto; overscroll-behavior: contain; }
+.ph-contrib-fiche { width: min(760px, calc(100% - 16px)); max-height: calc(100% - 24px); padding: 0; border: 0; border-top: 5px solid var(--ph-accent); border-radius: var(--ph-rayon-lg); background: var(--ph-blanc); color: var(--ph-encre); box-shadow: var(--ph-ombre-douce); overflow-y: auto; overscroll-behavior: contain; }
 .ph-contrib-fiche::backdrop { background: rgba(10, 20, 17, 0.6); }
 .ph-contrib-fiche__corps { display: flex; flex-direction: column; align-items: center; gap: var(--ph-espace-3); padding: var(--ph-espace-5); text-align: center; }
-.ph-contrib-fiche__fermer { align-self: flex-end; width: 38px; height: 38px; margin: calc(var(--ph-espace-3) * -1) calc(var(--ph-espace-3) * -1) 0 0; border: 1px solid var(--ph-bordure); border-radius: 50%; background: var(--ph-blanc); color: var(--ph-encre); font-size: 1.4rem; line-height: 1; cursor: pointer; }
-.ph-contrib-fiche__fermer { border-color: var(--ph-erreur); background: var(--ph-erreur); color: #fff; }
+/* Le bouton de fermeture est à droite, au même niveau que le haut de la photo : il ne prend aucune ligne à lui. */
+.ph-contrib-fiche__tete { position: relative; align-self: stretch; display: flex; justify-content: center; }
+.ph-contrib-fiche__fermer { position: absolute; right: 0; top: 0; width: 38px; height: 38px; padding: 0; border: 1px solid var(--ph-erreur); border-radius: 50%; background: var(--ph-erreur); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; }
 .ph-contrib-fiche__fermer:hover, .ph-contrib-fiche__fermer:focus-visible { background: #A5352A; border-color: #A5352A; }
 html.ph-fiche-ouverte { overflow: hidden; }
 .ph-contrib__infos { width: 100%; margin: var(--ph-espace-2) 0 0; text-align: left; font-size: var(--ph-taille-sm); }
@@ -1767,3 +1768,41 @@ p, li { text-wrap: pretty; }
 }
 .ph-orbites:has(.ph-planete:focus-visible) .ph-orbite__rotation,
 .ph-orbites:has(.ph-planete:focus-visible) .ph-planete-contre { animation-play-state: paused; }
+
+.ph-contrib__bio { width: 100%; text-align: left; }
+.ph-contrib__bio h5 { margin: 0 0 4px; font-size: var(--ph-taille-xs); font-weight: 600; color: var(--ph-vert-fonce); }
+.ph-contrib__bio p { margin: 0; max-width: none; font-size: var(--ph-taille-sm); color: var(--ph-encre-douce); }
+@media (max-width: 480px) { .ph-contrib-fiche__corps { padding: var(--ph-espace-4) var(--ph-espace-3); } }
+@media (min-width: 640px) {
+  .ph-contrib__infos { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--ph-espace-5); }
+}
+
+/* ===== Actualités récentes (accueil) : une à la fois sur mobile, 3 à 3 sur ordinateur ===== */
+.ph-diaporama__piste {
+  display: flex; flex: 1; min-width: 0; gap: var(--ph-espace-5);
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-block: 6px; overscroll-behavior-x: contain;
+}
+.ph-diaporama__piste::-webkit-scrollbar { display: none; }
+.ph-diaporama__diapo { flex: 0 0 100%; min-width: 0; display: flex; justify-content: center; scroll-snap-align: start; }
+.ph-diaporama__diapo > * { width: 100%; max-width: 420px; }
+.ph-diaporama__diapo > .ph-cta-carte { flex: 1 1 auto; min-height: 220px; }
+@media (max-width: 480px) { .ph-diaporama__diapo { padding-inline: 26px; box-sizing: border-box; } }
+@media (min-width: 600px) { .ph-diaporama__diapo { flex-basis: calc((100% - var(--ph-espace-5)) / 2); } }
+@media (min-width: 900px) {
+  .ph-diaporama__diapo { flex-basis: calc((100% - 2 * var(--ph-espace-5)) / 3); }
+  .ph-diaporama__diapo > * { max-width: none; }
+}
+
+/* ===== Ordinateur : la page occupe la largeur de l'écran (environ 82 px de marge à 1280 px) ===== */
+@media (min-width: 1024px) {
+  :root { --ph-contenu-max: 1680px; }
+  .ph-conteneur { padding-inline: clamp(32px, 6.4vw, 96px); }
+  main .ph-conteneur[style*="max-width"] { max-width: var(--ph-contenu-max) !important; }
+  main .ph-conteneur:not(.ph-centre-texte) p { max-width: 110ch; }
+  .ph-section__entete { max-width: 900px; }
+}
+
+/* Ordinateur : la grande photo d'un article reste dans la hauteur de l'écran (un clic la montre en entier). */
+@media (min-width: 1024px) {
+  #ph-actualite-contenu img { max-height: 520px; width: 100%; object-fit: cover; object-position: center 30%; }
+}

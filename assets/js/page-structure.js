@@ -113,6 +113,10 @@
       <div class="ph-fiche__grille">
         <div>
           <h2 class="ph-visually-hidden">Détails de la structure</h2>
+          ${s.description ? `<div class="ph-fiche__bloc">
+            <h3>Description</h3>
+            <p>${phEscapeHtml(s.description)}</p>
+          </div>` : ""}
           <div class="ph-fiche__bloc">
             <h3>Services proposés</h3>
             <p>${s.services.map(x => `<span class="ph-badge ph-badge--vert" style="margin:2px;">${phEscapeHtml(x)}</span>`).join(" ")}</p>
@@ -153,4 +157,14 @@
       <p style="margin-top:var(--ph-espace-5);"><button type="button" class="ph-bouton ph-bouton--secondaire ph-bouton--icone" data-ph-share data-share-title="${phEscapeHtml(s.nom)}" aria-label="Partager cette structure" title="Partager cette structure">${phIcon("share", { taille: 17 })}</button></p>
     `;
   });
+  // « Retour à l'annuaire » : retrouve la province, la commune et les filtres choisis.
+  document.addEventListener("click", function (e) {
+    const lien = e.target.closest && e.target.closest('a[href="annuaire.html"]');
+    if (!lien || !lien.closest("#ph-fiche-contenu")) return;
+    try {
+      const q = sessionStorage.getItem("ph-annuaire");
+      if (q) lien.href = "annuaire.html?" + q;
+    } catch (_) { /* stockage indisponible */ }
+  }, true);
+
 })();

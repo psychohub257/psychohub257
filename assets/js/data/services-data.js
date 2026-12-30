@@ -24,21 +24,21 @@ const PSYCHOHUB_ARTICLES = [
     titre: "Qu'est-ce que la santé mentale, concrètement ?",
     resume: "Une définition simple, loin des clichés, pour comprendre ce que recouvre vraiment ce terme.",
     date: "2026-10-15",
-    image: "assets/img/actualites/actu-04.jpg",
+    image: "assets/img/actualites/Publications/actu-04.jpg",
   },
   {
     id: "art-02",
     titre: "Stress, anxiété, angoisse : quelles différences ?",
     resume: "Trois mots souvent confondus, expliqués simplement avec des exemples du quotidien.",
     date: "2026-09-28",
-    image: "assets/img/actualites/actu-02.jpg",
+    image: "assets/img/actualites/Publications/actu-02.jpg",
   },
   {
     id: "art-03",
     titre: "Comment reconnaître l'épuisement émotionnel chez un proche",
     resume: "Des signes concrets à observer, sans poser de diagnostic, pour savoir quand orienter vers un professionnel.",
     date: "2026-09-10",
-    image: "assets/img/actualites/actu-03.jpg",
+    image: "assets/img/actualites/Publications/actu-03.jpg",
   },
   {
     id: "art-04",
@@ -52,7 +52,7 @@ const PSYCHOHUB_ARTICLES = [
     titre: "Parler à ses enfants d'un sujet difficile",
     resume: "Des repères simples pour adapter son discours à l'âge de l'enfant, sans minimiser ni dramatiser.",
     date: "2026-08-05",
-    image: "assets/img/actualites/actu-05.jpg",
+    image: "assets/img/actualites/Publications/actu-05.jpg",
   },
 ];
 
@@ -63,15 +63,15 @@ const PSYCHOHUB_PODCASTS = [
 ];
 
 const PSYCHOHUB_CONFERENCES = [
-  { id: "conf-01", titre: "Santé mentale en milieu étudiant", date: "2026-12-05", lieu: "Gitega (exemple)", description: "Conférence ouverte aux étudiants et encadrants sur la gestion du stress académique.", image: "assets/img/actualites/actu-08.jpg" },
-  { id: "conf-02", titre: "Rompre l'isolement : le rôle des communautés", date: "2027-01-18", lieu: "Bujumbura (exemple)", description: "Table ronde sur les dispositifs de soutien de proximité.", image: "assets/img/actualites/actu-09.jpg" },
-  { id: "conf-03", titre: "Psychologie et vie professionnelle", date: "2027-02-09", lieu: "Ngozi (exemple)", description: "Un regard sur le bien-être psychologique en contexte de travail.", image: "assets/img/actualites/actu-06.jpg" },
+  { id: "conf-01", titre: "Santé mentale en milieu étudiant", date: "2026-12-05", lieu: "Gitega (exemple)", description: "Conférence ouverte aux étudiants et encadrants sur la gestion du stress académique.", image: "assets/img/actualites/Evenements/actu-08.jpg" },
+  { id: "conf-02", titre: "Rompre l'isolement : le rôle des communautés", date: "2027-01-18", lieu: "Bujumbura (exemple)", description: "Table ronde sur les dispositifs de soutien de proximité.", image: "assets/img/actualites/Evenements/actu-09.jpg" },
+  { id: "conf-03", titre: "Psychologie et vie professionnelle", date: "2027-02-09", lieu: "Ngozi (exemple)", description: "Un regard sur le bien-être psychologique en contexte de travail.", image: "assets/img/actualites/Evenements/actu-06.jpg" },
 ];
 
 const PSYCHOHUB_ATELIERS = [
   { id: "atelier-01", type: "Atelier", titre: "Gérer son stress au quotidien", date: "2026-12-12", lieu: "Gitega (exemple)", description: "Un atelier participatif autour de techniques simples de gestion du stress.", modalites: "Inscription par e-mail (exemple)", image: "assets/img/services/aud-02.jpg" },
-  { id: "atelier-02", type: "Ciné-débat", titre: "Projection suivie d'un échange libre", date: "2027-01-09", lieu: "Bujumbura (exemple)", description: "Un film comme point de départ pour une discussion encadrée sur la santé mentale.", modalites: "Entrée libre, places limitées (exemple)", image: "assets/img/actualites/actu-06.jpg" },
-  { id: "atelier-03", type: "Atelier", titre: "Soutenir un proche sans s'épuiser", date: "2027-01-24", lieu: "Ngozi (exemple)", description: "Un temps d'échange destiné aux aidants familiaux.", modalites: "Inscription par téléphone (exemple)", image: "assets/img/actualites/actu-07.jpg" },
+  { id: "atelier-02", type: "Ciné-débat", titre: "Projection suivie d'un échange libre", date: "2027-01-09", lieu: "Bujumbura (exemple)", description: "Un film comme point de départ pour une discussion encadrée sur la santé mentale.", modalites: "Entrée libre, places limitées (exemple)", image: "assets/img/actualites/Evenements/actu-06.jpg" },
+  { id: "atelier-03", type: "Atelier", titre: "Soutenir un proche sans s'épuiser", date: "2027-01-24", lieu: "Ngozi (exemple)", description: "Un temps d'échange destiné aux aidants familiaux.", modalites: "Inscription par téléphone (exemple)", image: "assets/img/actualites/Evenements/actu-07.jpg" },
 ];
 
 // NB : les « Événements autour de la psychologie » ont été déplacés vers

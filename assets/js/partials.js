@@ -186,17 +186,53 @@ function phReseauxHtml() {
   return liste.map(l => `<a class="ph-pied__reseau ph-pied__reseau--${l.cle}" href="${phEscapeHtml(l.url)}"${l.externe ? ' target="_blank" rel="noopener noreferrer"' : ""} aria-label="${l.nom}" title="${l.nom}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${PH_ICONES_RESEAUX[l.cle]}</svg></a>`).join("");
 }
 
-// Assistant du site ("IA") : chargé dynamiquement ici, sur CHAQUE page,
-// sans qu'il soit nécessaire d'ajouter une balise <script> dans les
-// fichiers HTML. Son code (moteur de réponse + interface) vit entièrement
-// dans assets/js/assistant.js — voir ce fichier pour le détail et les
-// règles de fonctionnement (aucune information inventée, aucun appel réseau).
+// Assistant du site ("IA") : sur chaque page, seul son bouton est affiché. Le code
+// (assets/js/assistant.js) n'est téléchargé qu'au premier appui, puis le panneau s'ouvre.
 function phChargerAssistant() {
-  if (document.getElementById("ph-assistant-script")) return;
-  const script = document.createElement("script");
-  script.id = "ph-assistant-script";
-  script.src = phAssetUrl("assets/js/assistant.js");
-  document.body.appendChild(script);
+  if (document.getElementById("ph-assistant-racine")) return;
+  document.body.insertAdjacentHTML("beforeend", `<div id="ph-assistant-racine" data-amorce="1">
+    <button type="button" id="ph-assistant-bouton" aria-haspopup="dialog" aria-expanded="false">
+      <span class="ph-assistant-bouton__icone" aria-hidden="true">${phIcon("bot", { taille: 20 })}</span>
+      <span class="ph-assistant-bouton__sigle">IA</span>
+      <span class="ph-assistant-bouton__infobulle" aria-hidden="true">Demander à l'IA</span>
+      <span class="ph-visually-hidden">Ouvrir l'assistant du site (questions-réponses)</span>
+    </button>
+  </div>`);
+  const bouton = document.getElementById("ph-assistant-bouton");
+  bouton.addEventListener("click", function () {
+    if (document.getElementById("ph-assistant-script")) return;   // déjà en cours de chargement
+    bouton.setAttribute("aria-busy", "true");
+    const script = document.createElement("script");
+    script.id = "ph-assistant-script";
+    script.src = phAssetUrl("assets/js/assistant.js");
+    script.onload = function () { const b = document.getElementById("ph-assistant-bouton"); if (b) b.click(); };
+    script.onerror = function () { script.remove(); bouton.removeAttribute("aria-busy"); };   // nouvel essai possible
+    document.body.appendChild(script);
+  });
+}
+
+// Arrivée sur une page avec une ancre : réaligne sur la cible tant que la personne n'a pas fait défiler.
+function phRealignerAncre() {
+  if (location.hash.length < 2) return;
+  let cible = null;
+  try { cible = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (_) { /* hash invalide */ }
+  if (!cible || cible.classList.contains("ph-accordeon__item")) return;
+  let manuel = false;
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach(ev =>
+    window.addEventListener(ev, () => { manuel = true; }, { once: true, passive: true }));
+  const aligner = () => { if (!manuel) cible.scrollIntoView({ behavior: "instant", block: "start" }); };
+  aligner();
+  if (document.readyState === "complete") aligner(); else window.addEventListener("load", aligner, { once: true });
+  setTimeout(aligner, 400);
+  setTimeout(aligner, 1200);
+}
+
+// Fichiers gardés sur l'appareil (retour rapide, consultation hors connexion) : voir sw.js.
+function phActiverHorsLigne() {
+  if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register(phAssetUrl("sw.js")).catch(function () { /* le site fonctionne sans */ });
+  }, { once: true });
 }
 
 // Agrandissement des photos au clic : voir assets/js/visionneuse.js.
@@ -309,6 +345,8 @@ function phInjectPartials() {
   phInitialiserPartage();
   phChargerAssistant();
   phChargerVisionneuse();
+  setTimeout(phRealignerAncre, 0);
+  phActiverHorsLigne();
 }
 
 document.addEventListener("DOMContentLoaded", phInjectPartials);

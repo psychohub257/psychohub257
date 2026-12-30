@@ -131,7 +131,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Sans inscription",
-    image: "assets/img/actualites/actu-01.jpg"
+    image: "assets/img/actualites/Evenements/actu-01.jpg"
   },
   {
     id: "evt-04",
@@ -156,7 +156,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Étudiants et encadrants",
     inscription: "Inscription conseillée",
-    image: "assets/img/actualites/actu-08.jpg"
+    image: "assets/img/actualites/Evenements/actu-08.jpg"
   },
   {
     id: "evt-05",
@@ -181,7 +181,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription conseillée",
-    image: "assets/img/actualites/actu-09.jpg"
+    image: "assets/img/actualites/Evenements/actu-09.jpg"
   },
   {
     id: "evt-06",
@@ -206,7 +206,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Professionnels, employeurs",
     inscription: "Inscription conseillée",
-    image: "assets/img/actualites/actu-06.jpg"
+    image: "assets/img/actualites/Evenements/actu-06.jpg"
   },
   {
     id: "evt-07",
@@ -256,7 +256,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Aidants familiaux",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/actu-07.jpg"
+    image: "assets/img/actualites/Evenements/actu-07.jpg"
   },
   {
     id: "evt-09",
@@ -281,7 +281,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription conseillée",
-    image: "assets/img/actualites/actu-04.jpg"
+    image: "assets/img/actualites/Evenements/actu-04.jpg"
   },
   {
     id: "evt-10",
@@ -306,7 +306,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Professionnels, bénévoles",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/actu-05.jpg"
+    image: "assets/img/actualites/Evenements/actu-05.jpg"
   },
   {
     id: "evt-11",
@@ -331,7 +331,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Enseignants",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/actu-09.jpg"
+    image: "assets/img/actualites/Evenements/actu-09.jpg"
   },
   {
     id: "evt-12",
@@ -356,7 +356,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Praticiens et étudiants avancés",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/actu-03.jpg"
+    image: "assets/img/actualites/Evenements/actu-03.jpg"
   },
   {
     id: "evt-13",
@@ -381,7 +381,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription conseillée",
-    image: "assets/img/actualites/actu-02.jpg"
+    image: "assets/img/actualites/Evenements/actu-02.jpg"
   },
   {
     id: "evt-14",
@@ -406,7 +406,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/actu-01.jpg"
+    image: "assets/img/actualites/Evenements/actu-01.jpg"
   },
   {
     id: "evt-15",
@@ -431,7 +431,7 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Sans inscription",
-    image: "assets/img/actualites/actu-06.jpg"
+    image: "assets/img/actualites/Evenements/actu-06.jpg"
   },
   {
     id: "evt-16",
@@ -456,6 +456,6 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/actu-05.jpg"
+    image: "assets/img/actualites/Evenements/actu-05.jpg"
   },
 ];
