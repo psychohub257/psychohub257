@@ -30,7 +30,7 @@ function phFormatDateFr(iso) {
   }
 }
 
-const PH_PALETTE_AVATAR = ["#009B78", "#F5A623", "#00765C", "#D98C0E", "#1C6E8C"];
+const PH_PALETTE_AVATAR = ["#008566", "#C86400", "#00765C", "#9F4F00", "#1C6E8C"];
 function phHashString(str) {
   let h = 0;
   for (let i = 0; i < str.length; i++) { h = (h << 5) - h + str.charCodeAt(i); h |= 0; }
@@ -189,4 +189,10 @@ function phGoogleMapsLiens(lat, lng, zoom) {
     ouvrir: `https://www.google.com/maps/search/?api=1&query=${q}`,
     itineraire: `https://www.google.com/maps/dir/?api=1&destination=${q}`,
   };
+}
+
+// Photo de profil d'une structure réelle : pastille bleue « Profil vérifié » accrochée sur la photo.
+function phAvatarAvecBadge(avatarHtml, fictif) {
+  if (fictif) return avatarHtml;
+  return `<span class="ph-avatar-cadre">${avatarHtml}<span class="ph-verifie" role="img" aria-label="Profil vérifié" title="Profil vérifié"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ph-verifie__fond" d="M12 1.2l2.6 1.9 3.2-.1 1 3.1 2.6 1.8-1 3.1 1 3.1-2.6 1.8-1 3.1-3.2-.1-2.6 1.9-2.6-1.9-3.2.1-1-3.1-2.6-1.8 1-3.1-1-3.1 2.6-1.8 1-3.1 3.2.1z"/><path class="ph-verifie__coche" d="M7.6 12.2l3 3 5.8-6"/></svg></span></span>`;
 }

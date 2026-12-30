@@ -12,21 +12,24 @@
   /* --- Couleurs de marque (imposées par le cahier des charges) --- */
   --ph-vert:        #009B78;   /* structurant, actions principales */
   --ph-vert-fonce:  #00765C;   /* survol / états actifs du vert */
-  --ph-orange:      #F5A623;   /* accents, appels à l'action */
-  --ph-orange-fonce:#D98C0E;   /* survol de l'orange */
+  --ph-orange:        #C86400;   /* couleur de charte : accents, soulignements, icônes */
+  --ph-orange-fonce:  #9F4F00;   /* survol, petits textes sur fond orange clair */
+  --ph-orange-texte:  #C86400;   /* titres et textes orange sur fond clair */
+  --ph-orange-bouton: #B85C00;   /* fond des boutons : texte blanc lisible */
+  --ph-orange-clair:  #FFB061;   /* orange sur fond vert ou sombre */
   --ph-blanc-casse: #F7F9F8;   /* fond clair de base */
 
   /* --- Teintes dérivées (sections alternées, fonds de badges...) --- */
   --ph-vert-tint-1:  #E7F3EF;  /* fond de section tonalité verte, très clair */
   --ph-vert-tint-2:  #D3ECE3;
-  --ph-orange-tint-1:#FDF1DE;  /* fond de section tonalité orange, très clair */
-  --ph-orange-tint-2:#FBE4BE;
+  --ph-orange-tint-1:#FCF0E4;  /* fond de section tonalité orange, très clair */
+  --ph-orange-tint-2:#F9E0C6;
   --ph-bordure:      #DCE7E2; /* lignes de séparation discrètes */
 
   /* --- Neutres texte (jamais de noir pur, teinte légèrement verte) --- */
   --ph-encre:        #152422; /* texte principal */
   --ph-encre-douce:  #44544F; /* texte secondaire / légendes */
-  --ph-encre-faible: #6E7C78; /* texte tertiaire, placeholders */
+  --ph-encre-faible: #5C6A66; /* texte tertiaire, placeholders */
 
   --ph-blanc:        #FFFFFF;
 

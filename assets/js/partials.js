@@ -39,7 +39,7 @@ const PH_LOGO_SVG_DEFAUT = `
 <svg width="34" height="34" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
   <circle cx="24" cy="24" r="22" fill="#E7F3EF"/>
   <path d="M15 20c0-4.4 4-8 9-8s9 3.6 9 8-4 8-9 8c-1.1 0-2.1-.15-3-.43L16 30l1.3-4.9C15.8 23.8 15 22 15 20z" fill="#009B78"/>
-  <path d="M33 29c0 3.3-3.3 6-7.3 6-.8 0-1.6-.1-2.3-.3l-4 1.6 1-3.7c-1.2-1-1.9-2.3-1.9-3.6 0-3.3 3.3-6 7.3-6s7.2 2.7 7.2 6z" fill="#F5A623"/>
+  <path d="M33 29c0 3.3-3.3 6-7.3 6-.8 0-1.6-.1-2.3-.3l-4 1.6 1-3.7c-1.2-1-1.9-2.3-1.9-3.6 0-3.3 3.3-6 7.3-6s7.2 2.7 7.2 6z" fill="#FFB061"/>
 </svg>`;
 
 function phProfil() {
@@ -140,7 +140,7 @@ function phRenderFooter() {
   ].map(l => `<a href="${l.href}">${l.label}</a>`).join("");
 
   return `
-  <div class="ph-urgence"><div class="ph-conteneur">${urgenceTexte}</div></div>
+  <div class="ph-urgence" role="region" aria-label="Urgence"><div class="ph-conteneur">${urgenceTexte}</div></div>
   <footer class="ph-pied">
     <div class="ph-conteneur ph-pied__colonnes">
       <div class="ph-pied__col ph-pied__col--info">

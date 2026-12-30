@@ -62,7 +62,9 @@ a {
   text-decoration-thickness: 1.5px;
   text-underline-offset: 2px;
 }
-a:hover { color: var(--ph-orange-fonce); }
+a:hover { color: var(--ph-orange-texte); }
+/* Sur fond vert foncé, le survol reste clair pour rester lisible. */
+.ph-pied a:hover, .ph-section--pleine a:not(.ph-bouton):hover { color: var(--ph-orange-tint-1); }
 
 ul, ol { padding-left: 1.3em; }
 
@@ -76,7 +78,7 @@ a.ph-skip-link {
   position: absolute;
   left: -999px;
   top: auto;
-  background: var(--ph-vert);
+  background: var(--ph-vert-fonce);
   color: #fff;
   padding: var(--ph-espace-3) var(--ph-espace-5);
   z-index: 1000;
@@ -105,7 +107,7 @@ a.ph-skip-link:focus {
 .ph-section--blanc   { background: var(--ph-blanc-casse); }
 .ph-section--vert     { background: var(--ph-vert-tint-1); }
 .ph-section--orange   { background: var(--ph-orange-tint-1); }
-.ph-section--pleine   { background: var(--ph-vert); color: #fff; }
+.ph-section--pleine   { background: var(--ph-vert-fonce); color: #fff; }
 .ph-section--pleine h1, .ph-section--pleine h2, .ph-section--pleine h3 { color: #fff; }
 .ph-section--pleine a:not(.ph-bouton) { color: var(--ph-orange-tint-1); }
 

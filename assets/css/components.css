@@ -31,7 +31,7 @@
 .ph-logo { display: flex; align-items: center; gap: var(--ph-espace-2); text-decoration: none; flex-shrink: 0; min-width: 0; }
 .ph-logo__texte { font-family: var(--ph-police-titre); font-size: var(--ph-taille-lg); color: var(--ph-encre); font-weight: 600; white-space: nowrap; }
 .ph-logo__texte .ph-nom-1 { color: var(--ph-vert); }    /* PSYCHO en vert de la charte */
-.ph-logo__texte .ph-nom-2 { color: var(--ph-orange); }  /* HUB en orange de la charte */
+.ph-logo__texte .ph-nom-2 { color: var(--ph-orange-texte); }  /* HUB en orange soutenu */
 .ph-nav {
   display: none; /* affiché ≥768px, voir media query en bas de bloc */
   padding-block: var(--ph-espace-2) var(--ph-espace-3);
@@ -646,10 +646,10 @@
   font-family: var(--ph-police-texte);
 }
 .ph-bouton:active { transform: translateY(1px); }
-.ph-bouton--primaire { background: var(--ph-orange); color: var(--ph-encre); }
-.ph-bouton--primaire:hover { background: var(--ph-orange-fonce); color: var(--ph-encre); }
-.ph-bouton--secondaire { background: var(--ph-vert); color: #fff; }
-.ph-bouton--secondaire:hover { background: var(--ph-vert-fonce); color: #fff; }
+.ph-bouton--primaire { background: var(--ph-orange-bouton); color: #fff; }
+.ph-bouton--primaire:hover { background: var(--ph-orange-fonce); color: #fff; }
+.ph-bouton--secondaire { background: var(--ph-vert-fonce); color: #fff; }
+.ph-bouton--secondaire:hover { background: #005C48; color: #fff; }
 .ph-bouton--contour { background: transparent; border-color: var(--ph-vert); color: var(--ph-vert-fonce); }
 .ph-bouton--contour:hover { background: var(--ph-vert-tint-1); }
 .ph-bouton--discret { background: transparent; color: var(--ph-encre-douce); border-color: var(--ph-bordure); }
@@ -765,7 +765,7 @@
   padding: var(--ph-espace-5);
   border-radius: var(--ph-rayon-md);
   background-image:
-    linear-gradient(rgba(252, 255, 255, 0.486), rgba(206, 143, 7, 0.74)),
+    linear-gradient(rgba(252, 255, 255, 0.62), rgba(200, 100, 0, 0.56)),
     url("../img/hero-accueil.jpg");
   background-size: cover;
   background-position: center;
@@ -861,7 +861,14 @@
 @keyframes ph-orbit-spin-ccw { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .ph-orbite__rotation, .ph-planete-contre { animation: none; }
+  /* Sans animation : positions fixes choisies pour que les trois libellés restent lisibles. */
+  .ph-orbite__rotation, .ph-planete-contre { animation: none !important; }
+  .ph-orbite--1 .ph-orbite__rotation { transform: rotate(95deg); }
+  .ph-orbite--1 .ph-planete-contre { transform: rotate(-95deg); }
+  .ph-orbite--2 .ph-orbite__rotation { transform: rotate(270deg); }
+  .ph-orbite--2 .ph-planete-contre { transform: rotate(-270deg); }
+  .ph-orbite--3 .ph-orbite__rotation { transform: rotate(90deg); }
+  .ph-orbite--3 .ph-planete-contre { transform: rotate(-90deg); }
 }
 
 
@@ -921,7 +928,7 @@
   transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
 }
 .ph-diaporama__fleche svg { width: 20px; height: 20px; }
-.ph-diaporama__fleche:hover, .ph-diaporama__fleche:focus-visible { background: var(--ph-vert); color: #fff; }
+.ph-diaporama__fleche:hover, .ph-diaporama__fleche:focus-visible { background: var(--ph-vert-fonce); color: #fff; }
 .ph-diaporama__fleche:active { transform: scale(0.92); }
 
 /* Sous ~480px, la carte (320px) + les deux flèches à côté ne tiennent plus
@@ -1094,7 +1101,7 @@ body {
 .ph-vue-toggle button {
   border: none; background: #fff; padding: 8px 16px; cursor: pointer; font-size: var(--ph-taille-sm); font-weight: 600; color: var(--ph-encre-douce);
 }
-.ph-vue-toggle button[aria-pressed="true"] { background: var(--ph-vert); color: #fff; }
+.ph-vue-toggle button[aria-pressed="true"] { background: var(--ph-vert-fonce); color: #fff; }
 
 .ph-pagination { display: flex; justify-content: center; align-items: center; gap: var(--ph-espace-2); margin-top: var(--ph-espace-6); flex-wrap: wrap; }
 .ph-pagination button {
@@ -1105,7 +1112,7 @@ body {
   border-color: var(--ph-vert); color: var(--ph-vert-fonce);
 }
 .ph-pagination button[aria-current="true"],
-.ph-pagination button[aria-current="page"] { background: var(--ph-vert); color: #fff; border-color: var(--ph-vert); cursor: default; }
+.ph-pagination button[aria-current="page"] { background: var(--ph-vert-fonce); color: #fff; border-color: var(--ph-vert); cursor: default; }
 .ph-pagination__fleche { font-size: 1.05rem; line-height: 1; }
 .ph-pagination button[disabled] {
   opacity: 0.4; cursor: not-allowed; background: var(--ph-blanc-casse);
@@ -1145,7 +1152,7 @@ body {
 /* Pied de page réduit au minimum : une seule ligne compacte (copyright +
    tagline reprise de config.js, puis les 3 liens indispensables). */
 .ph-pied {
-  background: var(--ph-vert); color: rgba(255,255,255,0.92); padding-block: var(--ph-espace-6);
+  background: var(--ph-vert-fonce); color: rgba(255,255,255,0.92); padding-block: var(--ph-espace-6);
   margin-top: var(--ph-espace-6);
 }
 .ph-pied a { color: #fff; }
@@ -1260,7 +1267,7 @@ body {
    style du navigateur : le panneau resterait visible avant le premier clic. */
 .ph-assistant-panneau[hidden] { display: none; }
 .ph-assistant-panneau__entete {
-  background: var(--ph-vert); color: #fff; padding: var(--ph-espace-3) var(--ph-espace-4);
+  background: var(--ph-vert-fonce); color: #fff; padding: var(--ph-espace-3) var(--ph-espace-4);
   display: flex; align-items: center; justify-content: space-between; gap: var(--ph-espace-3); flex-shrink: 0;
 }
 .ph-assistant-panneau__entete strong { display: block; font-size: var(--ph-taille-sm); }
@@ -1278,7 +1285,7 @@ body {
 .ph-assistant-bulle { max-width: 86%; padding: 9px 13px; border-radius: var(--ph-rayon-md); font-size: var(--ph-taille-sm); line-height: 1.4; }
 .ph-assistant-bulle p { margin: 0; }
 .ph-assistant-bulle--assistant { align-self: flex-start; background: #fff; border: 1px solid var(--ph-bordure); color: var(--ph-encre); border-bottom-left-radius: 4px; }
-.ph-assistant-bulle--utilisateur { align-self: flex-end; background: var(--ph-vert); color: #fff; border-bottom-right-radius: 4px; }
+.ph-assistant-bulle--utilisateur { align-self: flex-end; background: var(--ph-vert-fonce); color: #fff; border-bottom-right-radius: 4px; }
 .ph-assistant-bulle__actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .ph-assistant-bulle__actions a {
   font-size: var(--ph-taille-xs); font-weight: 600; text-decoration: none;
@@ -1305,7 +1312,7 @@ body {
 }
 .ph-assistant-panneau__saisie input:focus-visible { outline: 2px solid var(--ph-vert); outline-offset: 1px; }
 .ph-assistant-panneau__saisie button {
-  background: var(--ph-vert); color: #fff; border: none; border-radius: 50%; width: 38px; height: 38px; flex-shrink: 0;
+  background: var(--ph-vert-fonce); color: #fff; border: none; border-radius: 50%; width: 38px; height: 38px; flex-shrink: 0;
   font-size: 1.1rem; cursor: pointer;
 }
 .ph-assistant-panneau__saisie button:hover { background: var(--ph-vert-fonce); }
@@ -1329,7 +1336,7 @@ body {
 
 /* PsychoHub — Ajustements audit v8 : canaux alignés et zone Contact verte. */
 .ph-contact-mise-en-page {
-  background: var(--ph-vert);
+  background: var(--ph-vert-fonce);
   border-radius: var(--ph-rayon-lg);
   padding: clamp(16px, 3vw, 32px);
   color: #fff;
@@ -1392,7 +1399,7 @@ body {
   font-weight: 700; font-size: 1.6rem; line-height: 1; cursor: pointer;
   transition: background var(--ph-transition), color var(--ph-transition);
 }
-.ph-evt-carrousel__btn:hover:not([disabled]), .ph-evt-carrousel__btn:focus-visible { background: var(--ph-vert); color: #fff; }
+.ph-evt-carrousel__btn:hover:not([disabled]), .ph-evt-carrousel__btn:focus-visible { background: var(--ph-vert-fonce); color: #fff; }
 .ph-evt-carrousel__btn[disabled] { opacity: 0.4; cursor: not-allowed; }
 @media (max-width: 700px) {
   .ph-evt-carrousel { grid-template-columns: 1fr 1fr; row-gap: var(--ph-espace-4); }
@@ -1484,7 +1491,7 @@ body {
 .ph-canal-bouton--whatsapp .ph-canal-bouton__icone { background: #25D366; }
 .ph-canal-bouton--facebook .ph-canal-bouton__icone { background: #1877F2; }
 .ph-canal-bouton--appel .ph-canal-bouton__icone { background: var(--ph-vert); }
-.ph-canal-bouton[aria-pressed="true"] { background: #ecab4a; color: var(--ph-encre); border-color: var(--ph-bordure); }
+.ph-canal-bouton[aria-pressed="true"] { background: var(--ph-orange-bouton); color: #fff; border-color: var(--ph-orange-bouton); }
 .ph-canal-bouton--email[aria-pressed="true"] { box-shadow: inset 3px 0 0 0 #EA4335; }
 .ph-canal-bouton--whatsapp[aria-pressed="true"] { box-shadow: inset 3px 0 0 0 #25D366; }
 .ph-canal-bouton--facebook[aria-pressed="true"] { box-shadow: inset 3px 0 0 0 #1877F2; }
@@ -1497,7 +1504,7 @@ body {
    ====================================================================== */
 .ph-faq__categorie { margin: var(--ph-espace-7) 0 var(--ph-espace-3); font-size: var(--ph-taille-base); }
 .ph-faq__categorie:first-child { margin-top: 0; }
-.ph-faq__categorie .ph-badge { font-family: var(--ph-police-texte); background: var(--ph-orange); color: var(--ph-encre); font-size: var(--ph-taille-sm); padding: 6px 16px; letter-spacing: .01em; }
+.ph-faq__categorie .ph-badge { font-family: var(--ph-police-texte); background: var(--ph-orange-bouton); color: #fff; font-size: var(--ph-taille-sm); padding: 6px 16px; letter-spacing: .01em; }
 .ph-accordeon__item {
   border: 1px solid var(--ph-bordure); border-radius: var(--ph-rayon-md); margin-bottom: var(--ph-espace-3);
   background: #fff; overflow: hidden; box-shadow: 0 1px 2px rgba(21,36,34,0.04);
@@ -1507,7 +1514,7 @@ body {
 .ph-accordeon__item--ouvert { border-color: var(--ph-vert); box-shadow: var(--ph-ombre-douce); }
 .ph-accordeon__bouton { padding: var(--ph-espace-4) var(--ph-espace-5); transition: background var(--ph-transition), color var(--ph-transition); }
 .ph-accordeon__bouton:focus-visible { outline: 3px solid var(--ph-orange); outline-offset: -3px; }
-.ph-accordeon__bouton[aria-expanded="true"] { background: var(--ph-vert); color: #fff; }
+.ph-accordeon__bouton[aria-expanded="true"] { background: var(--ph-vert-fonce); color: #fff; }
 .ph-accordeon__bouton[aria-expanded="true"] .ph-accordeon__icone { color: #fff; }
 .ph-accordeon__panneau-interieur {
   margin: var(--ph-espace-4) var(--ph-espace-4) var(--ph-espace-4); padding: var(--ph-espace-4) var(--ph-espace-5);
@@ -1674,7 +1681,7 @@ html.ph-fiche-ouverte { overflow: hidden; }
 .ph-contrib-appel__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ph-espace-3); margin-top: var(--ph-espace-5); }
 .ph-contrib-appel .ph-bouton--contour { border-color: #fff; color: #fff; }
 .ph-contrib-appel .ph-bouton--contour:hover,
-.ph-contrib-appel .ph-bouton--contour:focus-visible { background: transparent; color: var(--ph-orange); }
+.ph-contrib-appel .ph-bouton--contour:focus-visible { background: transparent; color: var(--ph-orange-clair); }
 .ph-contrib-groupe { scroll-margin-top: 90px; }
 
 /* Pagination : « … » avant la dernière page */
@@ -1694,3 +1701,69 @@ html.ph-fiche-ouverte { overflow: hidden; }
   .ph-contrib-grille .ph-contrib__fonction { font-size: 0.72rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
   .ph-contrib-grille .ph-contrib__exemple { font-size: 0.64rem; }
 }
+
+/* ============ FINITIONS : texte qui s'adapte, éléments à la taille de leur contenu ============ */
+h1, h2, h3, h4, summary, .ph-bouton { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+.ph-bouton, .ph-badge { max-width: 100%; overflow-wrap: break-word; }
+.ph-titre-rubrique { font-size: var(--ph-taille-xxxl); }
+
+@media (max-width: 600px) {
+  h1, .ph-titre-rubrique { font-size: clamp(1.7rem, 8.5vw, 2.25rem); }
+  h2 { font-size: clamp(1.55rem, 7.5vw, 2.5rem); }
+  h3 { font-size: clamp(1.25rem, 5.8vw, 1.875rem); }
+
+  /* Contact : chaque onglet a au moins la largeur de son libellé ; l'adresse e-mail tient sur une ligne. */
+  .ph-canaux { grid-template-columns: repeat(4, minmax(max-content, 1fr)); }
+  .ph-canaux .ph-canal-bouton { padding-inline: 5px; }
+  .ph-mailme__dest { font-size: clamp(0.78rem, 3.7vw, 1rem); }
+
+  /* Filtres des événements : champs alignés sur toute la largeur */
+  .ph-evt-filtres .ph-champ { width: 100%; }
+  .ph-evt-filtres .ph-champ input, .ph-evt-filtres .ph-champ select { width: 100%; box-sizing: border-box; }
+}
+@media (max-width: 340px) { html { font-size: 93.75%; } }
+
+#ph-filtre-categorie { min-height: 40px; max-width: 100%; font: inherit; font-size: var(--ph-taille-sm); }
+#ph-journal-inconnues, .ph-contenu input[type="checkbox"], main input[type="checkbox"] { width: 20px; height: 20px; flex: 0 0 20px; accent-color: var(--ph-vert); }
+
+
+/* Logo de l'en-tête (fond clair) : teintes foncées de la charte, lisibles. */
+.ph-entete .ph-logo__texte .ph-nom-1, .ph-nav-mobile__entete .ph-logo__texte .ph-nom-1 { color: var(--ph-vert-fonce); }
+
+/* Repère de page placé au-dessus de la première rubrique (Services). */
+.ph-repere { margin-bottom: var(--ph-espace-4); }
+
+/* Annuaire : « Public cible » a la même largeur que « province » et « commune ». */
+#ph-annuaire-resultats-zone .ph-filtres .ph-champ { flex: 0 0 100%; }
+#ph-annuaire-resultats-zone .ph-filtres .ph-champ select { width: 100%; box-sizing: border-box; }
+@media (min-width: 680px) {
+  #ph-annuaire-resultats-zone .ph-filtres .ph-champ { flex-basis: calc(50% - var(--ph-espace-4) / 2); }
+}
+
+/* Pastille « Profil vérifié » sur la photo de profil d'une structure. */
+.ph-avatar-cadre { position: relative; display: inline-flex; flex: 0 0 auto; align-self: flex-start; }
+.ph-fiche__entete .ph-avatar-cadre { align-self: center; }
+.ph-verifie { position: absolute; right: -5px; bottom: -5px; width: 24px; height: 24px; display: block; }
+.ph-verifie svg { width: 100%; height: 100%; display: block; }
+.ph-verifie__fond { fill: #1877F2; stroke: #fff; stroke-width: 1.4; }
+.ph-verifie__coche { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+.ph-404__code { color: var(--ph-vert); }
+
+/* Sur les fonds vert foncé, le contour de sélection au clavier reste bien visible. */
+.ph-pied :focus-visible, .ph-section--pleine :focus-visible, .ph-contact-mise-en-page aside :focus-visible,
+.ph-contrib-appel :focus-visible, .ph-assistant-panneau__entete :focus-visible { outline-color: var(--ph-orange-clair); }
+
+/* Orbites cliquables : les anneaux (superposés) laissent passer le clic. Au survol ou au clavier, la rotation
+   se met en pause pour pouvoir viser. */
+.ph-orbite, .ph-orbite__rotation, .ph-planete-ancre, .ph-planete-contre { pointer-events: none; }
+/* Seuls le rond et l'étiquette réagissent (pas le rectangle vide autour, qui masquait les voisins). */
+.ph-planete { cursor: pointer; }
+.ph-planete__point, .ph-planete__label { pointer-events: auto; }
+@media (hover: hover) {
+  .ph-orbites:has(.ph-planete:hover) .ph-orbite__rotation,
+  .ph-orbites:has(.ph-planete:hover) .ph-planete-contre { animation-play-state: paused; }
+}
+.ph-orbites:has(.ph-planete:focus-visible) .ph-orbite__rotation,
+.ph-orbites:has(.ph-planete:focus-visible) .ph-planete-contre { animation-play-state: paused; }

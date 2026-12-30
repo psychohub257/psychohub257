@@ -102,9 +102,9 @@
     cible.innerHTML = `
       <p><a href="annuaire.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Retour à l'annuaire</a></p>
       <div class="ph-fiche__entete">
-        ${avatarHtml}
+        ${phAvatarAvecBadge(avatarHtml, s.fictif)}
         <div>
-          <span class="ph-badge ${s.fictif ? 'ph-badge--demo' : 'ph-badge--verified'}">${s.fictif ? 'Profil de démonstration' : 'Profil vérifié'}</span>
+          ${s.fictif ? '<span class="ph-badge ph-badge--demo">Profil de démonstration</span>' : ""}
           <h1 style="margin:var(--ph-espace-2) 0 0;">${phEscapeHtml(s.nom)}</h1>
           <p class="ph-fiche__categorie">${phEscapeHtml(s.categorie || '')}</p>
         </div>
@@ -112,6 +112,7 @@
 
       <div class="ph-fiche__grille">
         <div>
+          <h2 class="ph-visually-hidden">Détails de la structure</h2>
           <div class="ph-fiche__bloc">
             <h3>Services proposés</h3>
             <p>${s.services.map(x => `<span class="ph-badge ph-badge--vert" style="margin:2px;">${phEscapeHtml(x)}</span>`).join(" ")}</p>

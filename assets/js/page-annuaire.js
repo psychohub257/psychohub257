@@ -107,14 +107,14 @@
       : `<div class="ph-carte-structure__avatar" style="background:${phCouleurAvatar(s.id)};">${phInitiales(s.nom)}</div>`;
     return `<a class="ph-carte-structure" href="structure.html?id=${encodeURIComponent(s.id)}">
       <div class="ph-carte-structure__entete">
-        ${avatarHtml}
-        <span class="ph-badge ${s.fictif ? 'ph-badge--demo' : 'ph-badge--verified'}">${s.fictif ? 'Profil de démonstration' : 'Profil vérifié'}</span>
+        ${phAvatarAvecBadge(avatarHtml, s.fictif)}
+        ${s.fictif ? '<span class="ph-badge ph-badge--demo">Profil de démonstration</span>' : ""}
       </div>
       <p class="ph-carte-structure__nom">${phEscapeHtml(s.nom)}</p>
       <p class="ph-carte-structure__cat">${phEscapeHtml(s.categorie)}</p>
       <p class="ph-carte-structure__lieu"><span aria-hidden="true">${phIcon("map-pin", { taille: 14 })}</span> ${phEscapeHtml(adresseCourte(s))}</p>
       <p class="ph-carte-structure__publics">${(s.publicsCibles || []).map(p => `<span class="ph-badge ph-badge--orange" style="font-size:var(--ph-taille-xs);">${phEscapeHtml(p)}</span>`).join("")}</p>
-      <p class="ph-carte-structure__desc">${phEscapeHtml(s.description.slice(0, 110))}${s.description.length > 110 ? "…" : ""}</p>
+      <p class="ph-carte-structure__desc">${phEscapeHtml(s.description.length > 110 ? s.description.slice(0, 110).replace(/\s+\S*$/, "") : s.description)}${s.description.length > 110 ? "…" : ""}</p>
     </a>`;
   }
 

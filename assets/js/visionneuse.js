@@ -83,6 +83,14 @@
   function preparer(img) {
     if (img.matches(EXCLUS)) return;
     img.setAttribute("data-ph-zoomable", "");
+    // Lecteurs d'écran : une photo qu'on peut ouvrir doit avoir un nom (et le rôle de bouton hors d'un lien).
+    if (!img.closest("[aria-hidden='true']")) {
+      if (!img.alt) img.alt = "Photo";
+      if (!img.closest("a, button")) {
+        img.setAttribute("role", "button");
+        img.setAttribute("aria-label", "Agrandir : " + img.alt);
+      }
+    }
     img.onclick = img.onclick || function () {};   // iPhone / iPad : sans cela, Safari peut ignorer le toucher
     img.tabIndex = img.closest("[aria-hidden='true']") ? -1 : 0;   // copies de carrousel : hors clavier
   }
