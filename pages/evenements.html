@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/components.css">
 <link rel="stylesheet" href="../assets/css/animations.css">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 </head>
 <body>
 <div id="ph-entete-placeholder"></div>
@@ -27,6 +28,7 @@
 
   <section class="ph-section ph-section--blanc" style="padding-top:var(--ph-espace-5);">
     <div class="ph-conteneur">
+      <h2 class="ph-visually-hidden" data-ph-index="non">Liste des événements</h2>
       <div class="ph-filtres ph-evt-filtres">
         <div class="ph-champ" style="margin-bottom:0;">
           <label for="ph-evt-recherche">Rechercher</label>

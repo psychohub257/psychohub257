@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/components.css">
 <link rel="stylesheet" href="../assets/css/animations.css">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 <style>
   .ph-sous-bloc { margin-bottom: var(--ph-espace-7); }
   .ph-sous-bloc h3 { display:flex; align-items:center; gap:10px; }
@@ -20,13 +21,15 @@
 <div id="ph-entete-placeholder"></div>
 
 <main id="ph-contenu-principal">
+    <h1 class="ph-visually-hidden" data-ph-index="non">Nos services : informer, échanger et orienter</h1>
 
   <!-- ========== A. INFORMER ========== -->
   <section class="ph-section ph-section--vert" id="informer" aria-labelledby="informer-titre">
     <div class="ph-conteneur">
+      <span class="ph-badge ph-badge--vert ph-repere">Services</span>
       <div class="ph-section__entete">
         <span class="ph-section__kicker">Rubrique 1</span>
-        <h1 id="informer-titre">Informer</h1>
+        <h2 id="informer-titre" class="ph-titre-rubrique">Informer</h2>
         <p>Des contenus de vulgarisation pour comprendre la psychologie avec des mots simples et rigoureux.</p>
       </div>
 
@@ -53,7 +56,7 @@
     <div class="ph-conteneur">
       <div class="ph-section__entete">
         <span class="ph-section__kicker">Rubrique 2</span>
-        <h1 id="echanger-titre">Échanger</h1>
+        <h2 id="echanger-titre" class="ph-titre-rubrique">Échanger</h2>
         <p>Conférences, ateliers, ciné-débats et événements pour échanger librement autour de la psychologie.</p>
       </div>
 
@@ -76,13 +79,13 @@
   <section class="ph-section ph-section--pleine" id="orienter" aria-labelledby="orienter-titre">
     <div class="ph-conteneur ph-centre-texte" style="max-width:680px;">
       <span class="ph-section__kicker" style="color:var(--ph-orange-tint-1);">Rubrique 3</span>
-      <h1 id="orienter-titre">Orienter</h1>
+      <h2 id="orienter-titre" class="ph-titre-rubrique">Orienter</h2>
       <p class="ph-centre-texte" style="color:rgba(255,255,255,0.88);">
         Cette rubrique vous aide à repérer des structures, associations et organisations
         susceptibles de proposer un accompagnement psychologique ou psychosocial, classées
         par province et par commune.
       </p>
-      <p class="ph-centre-texte" style="font-size:var(--ph-taille-sm); color:rgba(255,255,255,0.75);">
+      <p class="ph-centre-texte" style="font-size:var(--ph-taille-sm); color:rgba(255,255,255,0.94);">
         L'annuaire fournit des informations d'orientation : il ne remplace ni une évaluation
         clinique, ni une prise en charge par un professionnel compétent.
       </p>
