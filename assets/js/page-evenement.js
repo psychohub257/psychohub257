@@ -131,6 +131,7 @@
         <div class="ph-grille ph-grille--3">${similaires.map(phCarteEvenement).join("")}</div>` : ""}
       <p style="margin-top:var(--ph-espace-7);"><a href="contact.html" class="ph-bouton ph-bouton--contour">Une question ? Contactez-nous</a></p>`;
 
+    phRetourLien(cible.querySelector('a[href="evenements.html"]'), e.id, "evenements");
     document.getElementById("ph-evt-imprimer")?.addEventListener("click", imprimerFiche);
     // Ouverture depuis un aperçu intégré (iframe) : la page s'ouvre dans un onglet et imprime d'elle-même.
     if (phGetQueryParam("imprimer") === "1") setTimeout(() => { try { window.print(); } catch (err) { /* voir imprimerFiche() */ } }, 500);

@@ -1439,9 +1439,7 @@ body {
 .ph-pagination .ph-pagination__nav { min-width: 38px; font-size: 1.25rem; line-height: 1; }
 
 /* Fiche détaillée */
-.ph-evt-fiche__image { border-radius: var(--ph-rayon-md); overflow: hidden; margin-block: var(--ph-espace-5); max-height: 340px; }
-.ph-evt-fiche__image .ph-carte__media { height: 340px; max-height: 340px; aspect-ratio: auto; }
-@media (max-width: 600px) { .ph-evt-fiche__image, .ph-evt-fiche__image .ph-carte__media { height: 200px; max-height: 200px; } }
+.ph-evt-fiche__image { margin-block: var(--ph-espace-5); }
 .ph-evt-fiche { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ph-espace-6); }
 @media (min-width: 860px) { .ph-evt-fiche { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; } }
 .ph-evt-fiche__titre { font-size: var(--ph-taille-lg); margin: var(--ph-espace-6) 0 var(--ph-espace-3); }
@@ -1533,6 +1531,65 @@ body {
 /* v24 — Accueil, agenda : fondu lors du changement d'événement (voir home.js, PH_ACCUEIL_EVT_FONDU_MS) */
 .ph-carte--fondu { transition: opacity 0.6s ease; }
 .ph-carte--fondu.est-masque { opacity: 0; }
+
+/* Publications et « Tous les événements » : 2 colonnes (4 sur PC), photos 16:9. */
+.ph-colonnes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; max-width: 960px; margin-inline: auto; }
+.ph-colonnes__col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.ph-apercu__photo { position: relative; }
+.ph-apercu__photo .ph-carte__media { aspect-ratio: 16/9; }
+.ph-apercu__photo img { object-position: center 30%; }
+.ph-apercu__corps { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: var(--ph-espace-4); min-width: 0; }
+.ph-apercu__titre { font-size: var(--ph-taille-base); font-weight: 700; margin: 0; overflow-wrap: anywhere; }
+.ph-apercu__info { margin: 0; font-size: var(--ph-taille-xs); font-weight: 400; color: var(--ph-encre-faible); }
+.ph-apercu { border-bottom: 3px solid var(--ph-vert); }
+.ph-apercu__bas { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; align-self: stretch; }
+.ph-apercu__meta { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+.ph-apercu .ph-bouton { padding: 4px 14px; min-height: 30px; font-size: var(--ph-taille-xs); flex-shrink: 0; }
+
+/* Vue liste : petite photo 16:9, bouton à droite de la catégorie et de la date ; 2 colonnes sur PC. */
+.ph-liste-apercus { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.ph-liste-apercus .ph-apercu { display: grid; grid-template-columns: 88px minmax(0, 1fr); align-items: start; }
+.ph-liste-apercus .ph-apercu__photo { margin: 10px 0 10px 10px; border-radius: var(--ph-rayon-sm); overflow: hidden; }
+.ph-liste-apercus .ph-apercu__corps { padding: 10px; gap: 6px; }
+.ph-liste-apercus .ph-apercu__titre { font-size: var(--ph-taille-sm); }
+.ph-liste-apercus .ph-apercu__bas { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+.ph-liste-apercus .ph-evt-date { display: none; } /* la date est déjà écrite à côté */
+@media (min-width: 1024px) {
+  .ph-liste-apercus { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .ph-liste-apercus .ph-apercu { grid-template-columns: 120px minmax(0, 1fr); }
+}
+
+/* Charte : publications en vert (couleurs par défaut), événements en orange.
+   Il suffit d'ajouter « ph-theme-evt » à une zone pour que ses éléments verts passent à l'orange. */
+.ph-theme-evt {
+  --ph-vert: var(--ph-orange);
+  --ph-vert-fonce: var(--ph-orange-bouton);
+  --ph-vert-tint-1: var(--ph-orange-tint-1);
+  --ph-vert-tint-2: var(--ph-orange-tint-2);
+}
+.ph-theme-evt .ph-bouton--secondaire:hover { background: var(--ph-orange-fonce); }
+.ph-theme-evt .ph-badge--vert, .ph-theme-evt .ph-badge--orange { color: var(--ph-orange-fonce); }
+@media (min-width: 1024px) {
+  .ph-colonnes { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; max-width: none; }
+  .ph-colonnes__col { gap: 16px; }
+}
+.ph-retrouve { outline: 3px solid var(--ph-vert); outline-offset: 2px; }
+@media (max-width: 600px) {
+  .ph-apercu__corps { padding: 10px; }
+  .ph-apercu__titre { font-size: var(--ph-taille-sm); }
+  .ph-apercu .ph-evt-date { top: 6px; left: 6px; padding: 2px 6px; font-size: 0.65rem; }
+  .ph-apercu .ph-evt-date strong { font-size: 0.95rem; }
+}
+
+/* Accueil, « Événements à venir » : vignette 16:9 à côté de la date.
+   Marges resserrées et description limitée pour que la case ne grandisse pas. */
+.ph-evt-accueil { padding-block: 12px 14px; gap: 6px; }
+.ph-evt-accueil__entete { display: flex; align-items: center; justify-content: space-between; gap: var(--ph-espace-3); min-height: 45px; }
+.ph-evt-accueil__photo { width: 80px; height: 45px; flex-shrink: 0; object-fit: cover; border-radius: var(--ph-rayon-sm); }
+.ph-evt-accueil .ph-carte__texte { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .ph-evt-accueil .ph-carte__texte { -webkit-line-clamp: 3; line-clamp: 3; }
+}
 
 /* ===== v27 : traduction de la page ===== */
 .ph-trad-en-cours body { cursor: progress; }
@@ -1803,6 +1860,9 @@ p, li { text-wrap: pretty; }
 }
 
 /* Ordinateur : la grande photo d'un article reste dans la hauteur de l'écran (un clic la montre en entier). */
-@media (min-width: 1024px) {
-  #ph-actualite-contenu img { max-height: 520px; width: 100%; object-fit: cover; object-position: center 30%; }
-}
+
+/* Fiches (publication et événement) : la photo est montrée en entier, sans bande de couleur autour. */
+#ph-actualite-contenu .ph-carte__media:not([aria-hidden]),
+.ph-evt-fiche__image .ph-carte__media:not([aria-hidden]) { display: block; aspect-ratio: auto; background: none !important; }
+#ph-actualite-contenu .ph-carte__media img,
+.ph-evt-fiche__image .ph-carte__media img { width: 100%; height: auto; max-height: 80vh; object-fit: contain; margin-inline: auto; border-radius: var(--ph-rayon-md); }

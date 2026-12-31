@@ -1,17 +1,16 @@
 /*
   PsychoHub — Page « Voir tous les événements » (pages/evenements.html)
   Grille par défaut, bascule en liste, filtres (catégorie, période, recherche),
-  nombre total d'événements, pagination automatique par groupe de 6 avec
+  nombre total d'événements, pagination automatique (4 lignes par page) avec
   boutons fléchés.
   Données : assets/js/data/evenements.js — fonctions communes : evenements-commun.js
 
   À PERSONNALISER :
-    • PH_EVENEMENTS_PAR_PAGE : nombre d'événements par page (6)
+    • Événements par page : 4 lignes (8 sur mobile, 16 sur PC), voir phParPage() dans utils.js
 */
 (function () {
   "use strict";
 
-  const PH_EVENEMENTS_PAR_PAGE = 6;
   const etat = { vue: "grille", categorie: "", periode: "avenir", q: "", page: 1 };
 
   function normaliser(t) { return (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
@@ -35,7 +34,7 @@
     const nav = document.getElementById("ph-evt-pagination");
     const total = phListeEvenements().length;
     const items = filtrer();
-    const nbPages = Math.max(1, Math.ceil(items.length / PH_EVENEMENTS_PAR_PAGE));
+    const nbPages = Math.max(1, Math.ceil(items.length / phParPage()));
     etat.page = Math.min(etat.page, nbPages);
 
     const s = n => (n > 1 ? "s" : "");
@@ -47,10 +46,11 @@
       nav.innerHTML = "";
       return;
     }
-    const debut = (etat.page - 1) * PH_EVENEMENTS_PAR_PAGE;
-    const pageItems = items.slice(debut, debut + PH_EVENEMENTS_PAR_PAGE);
-    container.className = etat.vue === "grille" ? "ph-grille ph-grille--3" : "ph-liste-structures";
-    container.innerHTML = pageItems.map(etat.vue === "grille" ? phCarteEvenement : phCarteEvenementListe).join("");
+    const debut = (etat.page - 1) * phParPage();
+    const pageItems = items.slice(debut, debut + phParPage());
+    container.className = etat.vue === "grille" ? "ph-colonnes" : "ph-liste-apercus";
+    const cartes = pageItems.map(phCarteEvenementApercu);
+    container.innerHTML = etat.vue === "grille" ? phColonnes(cartes) : cartes.join("");
     phRendrePagination(nav, etat.page, nbPages, p => {
       etat.page = p; rendre();
       container.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -73,7 +73,24 @@
       b.setAttribute("aria-pressed", "true");
       etat.vue = b.dataset.vue; rendre();
     }));
+    const container = document.getElementById("ph-evt-container");
+    phRetourSuivre(container, id => ({ liste: "evenements", id, etat: { ...etat } }));
+    const memo = phRetourPrendre(["evenements"]);
+    if (memo) restaurer(memo, sel, boutons);
     rendre();
+    if (memo) phRetourDefiler(container.querySelector(`[data-id="${CSS.escape(memo.id)}"]`));
+    phSuivreColonnes(() => etat.page, page => { etat.page = page; rendre(); });
+  }
+
+  // Remet filtres, affichage et page pour retrouver l'événement consulté.
+  function restaurer(memo, sel, boutons) {
+    ["vue", "categorie", "periode", "q"].forEach(k => { if (typeof memo.etat[k] === "string") etat[k] = memo.etat[k]; });
+    if (!filtrer().some(e => e.id === memo.id)) { etat.categorie = ""; etat.q = ""; etat.periode = "tous"; }
+    etat.page = Math.floor(Math.max(0, filtrer().findIndex(e => e.id === memo.id)) / phParPage()) + 1;
+    sel.value = etat.categorie;
+    document.getElementById("ph-evt-periode").value = etat.periode;
+    document.getElementById("ph-evt-recherche").value = etat.q;
+    boutons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.vue === etat.vue)));
   }
   document.addEventListener("DOMContentLoaded", init);
 })();

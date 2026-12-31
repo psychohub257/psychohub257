@@ -90,8 +90,15 @@
   }
 
   function carteEvenementHtml(e) {
-    return `<div class="ph-carte__corps">
-        <span class="ph-carte__meta">${phFormatDateFr(e.date)}</span>
+    // Petite photo 16:9 sur la même ligne que la date (rien si l'événement n'a pas d'image).
+    const vignette = e.image
+      ? `<img class="ph-evt-accueil__photo" src="${phEscapeHtml(e.image)}" alt="" width="80" height="45" loading="lazy" onerror="this.remove()">`
+      : "";
+    return `<div class="ph-carte__corps ph-evt-accueil">
+        <div class="ph-evt-accueil__entete">
+          <span class="ph-carte__meta">${phFormatDateFr(e.date)}</span>
+          ${vignette}
+        </div>
         <h3 class="ph-carte__titre"><a href="pages/evenement.html?id=${encodeURIComponent(e.id)}">${phEscapeHtml(e.titre)}</a></h3>
         <p class="ph-carte__texte">${phEscapeHtml(e.description)}</p>
       </div>`;

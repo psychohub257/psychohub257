@@ -30,5 +30,6 @@
       <p style="margin-top:var(--ph-espace-4);"><button type="button" class="ph-bouton ph-bouton--secondaire ph-bouton--icone" data-ph-share data-share-title="${phEscapeHtml(item.titre)}" aria-label="Partager cette actualité" title="Partager cette actualité">${phIcon("share", { taille: 17 })}</button></p>
       <p style="margin-top:var(--ph-espace-6);"><a href="contact.html" class="ph-bouton ph-bouton--contour">Une question ? Contactez-nous</a></p>
     `;
+    phRetourLien(cible.querySelector('a[href="actualites.html"]'), item.id, "publications");
   });
 })();

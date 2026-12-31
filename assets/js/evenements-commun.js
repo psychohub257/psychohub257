@@ -9,7 +9,7 @@
 
   À PERSONNALISER ici (rarement nécessaire) :
     • Libellés « Terminé », « À venir », « Voir les détails » : fonctions
-      phCarteEvenement() / phCarteEvenementListe() ci-dessous.
+      phCarteEvenement() / phCarteEvenementApercu() ci-dessous.
     • Format des heures : phHeuresEvenement().
 */
 
@@ -68,7 +68,7 @@ function phVisuelEvenement(e) {
 // Carte « grille » (carrousel, grille de la page Voir tous les événements).
 function phCarteEvenement(e) {
   const href = phUrlEvenement(e.id);
-  return `<article class="ph-carte ph-evt-carte${phEvenementEstPasse(e) ? " ph-evt-carte--passe" : ""}">
+  return `<article data-id="${phEscapeHtml(e.id)}" class="ph-carte ph-evt-carte${phEvenementEstPasse(e) ? " ph-evt-carte--passe" : ""}">
     ${phVisuelEvenement(e)}
     <div class="ph-carte__corps">
       <p class="ph-evt-carte__badges"><span class="ph-badge ph-badge--orange">${phEscapeHtml(e.categorie)}</span>${phBadgeStatutEvenement(e)}</p>
@@ -84,17 +84,27 @@ function phCarteEvenement(e) {
   </article>`;
 }
 
-// Carte « liste » (même gabarit que les autres listes du site).
-function phCarteEvenementListe(e) {
-  const href = phUrlEvenement(e.id);
-  return `<article class="ph-carte-structure ph-evt-liste${phEvenementEstPasse(e) ? " ph-evt-carte--passe" : ""}">
-    <div class="ph-evt-liste__date" aria-hidden="true"><strong>${phEscapeHtml(String(Number((e.date || "").split("-")[2] || "")))}</strong>${phEscapeHtml(["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."][Number((e.date || "").split("-")[1]) - 1] || "")}</div>
-    <div class="ph-evt-liste__corps">
-      <p class="ph-carte-structure__nom"><a href="${href}" style="color:inherit; text-decoration:none;">${phEscapeHtml(e.titre)}</a></p>
-      <p class="ph-evt-carte__badges"><span class="ph-badge ph-badge--orange">${phEscapeHtml(e.categorie)}</span>${phBadgeStatutEvenement(e)}</p>
-      <p class="ph-carte-structure__desc">${phFormatDateFr(e.date)}${e.heureDebut ? " · " + phHeuresEvenement(e) : ""} — ${phEscapeHtml(phLieuCourt(e))} — ${phEscapeHtml(e.tarif || "")}</p>
-      <p class="ph-carte-structure__desc">${phEscapeHtml(e.description)}</p>
+// Carte « aperçu » (page Voir tous les événements) : photo 16:9, titre, catégorie, date, bouton.
+// La pastille de date ne figure sur la photo que si l'événement n'est pas encore passé.
+function phCarteEvenementApercu(e) {
+  const passe = phEvenementEstPasse(e);
+  const [, m, j] = (e.date || "").split("-");
+  const mois = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."][Number(m) - 1] || "";
+  const pastille = !passe && j ? `<span class="ph-evt-date" aria-hidden="true"><strong>${Number(j)}</strong>${mois}</span>` : "";
+  return `<article data-id="${phEscapeHtml(e.id)}" class="ph-carte ph-apercu${passe ? " ph-evt-carte--passe" : ""}">
+    <div class="ph-apercu__photo">
+      ${phMediaHtml(e.image, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))")}
+      ${pastille}
     </div>
-    <a href="${href}" class="ph-bouton ph-bouton--contour ph-bouton--petit">Voir les détails</a>
+    <div class="ph-apercu__corps">
+      <h3 class="ph-apercu__titre">${phEscapeHtml(e.titre)}</h3>
+      <div class="ph-apercu__bas">
+        <div class="ph-apercu__meta">
+          <span class="ph-badge ph-badge--orange">${phEscapeHtml(e.categorie)}</span>
+          <p class="ph-apercu__info">${phFormatDateFr(e.date)}</p>
+        </div>
+        <a href="${phUrlEvenement(e.id)}" class="ph-bouton ph-bouton--contour ph-bouton--petit" aria-label="Ouvrir : ${phEscapeHtml(e.titre)}">Ouvrir</a>
+      </div>
+    </div>
   </article>`;
 }

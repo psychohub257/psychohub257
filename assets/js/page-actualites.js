@@ -1,45 +1,33 @@
 /*
   PsychoHub — Page Actualités : deux rubriques indépendantes.
     1. « À venir »     : carrousel infini des événements (données : data/evenements.js)
-    2. « Plus récents » : carrousel + grille/liste filtrable des actualités (data/actualites.js)
+    2. « Publications » : 2 colonnes ou liste, filtrables (data/publications.js)
 
   À PERSONNALISER (constantes juste en dessous) :
     • PH_CARROUSEL_EVENEMENTS_MAX : nombre d'événements du carrousel « À venir » (9)
-    • PH_ACTUS_PAR_PAGE           : actualités par page dans « Plus récents » (6)
-    • PH_CARROUSEL_ACTUS_MAX      : actualités dans le carrousel « Plus récents » (10)
+    • Publications par page : 4 lignes (8 sur mobile, 16 sur PC), voir phParPage() dans utils.js
     • PH_EVT_DEFILEMENT_AUTO_MS   : délai du défilement automatique (0 = désactivé)
 */
 (function () {
   "use strict";
 
+  // Aperçu d'une publication : photo 16:9, titre en gras, date, bouton « Lire ».
   function carteActu(a) {
-    return `<article class="ph-carte ph-actu-carte">
-      ${phMediaHtml(a.image, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}
-      <div class="ph-carte__corps">
-        <span class="ph-carte__meta">${phEscapeHtml(a.categorie)} · ${phFormatDateFr(a.date)}</span>
-        <h3 class="ph-carte__titre"><a href="actualite.html?id=${encodeURIComponent(a.id)}">${phEscapeHtml(a.titre)}</a></h3>
-        <p class="ph-carte__texte">${phEscapeHtml(a.resume)}</p>
-        <div class="ph-carte__pied"><a href="actualite.html?id=${encodeURIComponent(a.id)}" class="ph-bouton ph-bouton--contour ph-bouton--petit">Lire l'article</a></div>
-      </div>
-    </article>`;
-  }
-
-  function carteActuListe(a) {
-    return `<article class="ph-carte-structure">
-      <div class="ph-carte-structure__entete">
-        <div>
-          <p class="ph-carte-structure__nom"><a href="actualite.html?id=${encodeURIComponent(a.id)}" style="color:inherit; text-decoration:none;">${phEscapeHtml(a.titre)}</a></p>
-          <p class="ph-carte-structure__cat">${phEscapeHtml(a.categorie)} · ${phFormatDateFr(a.date)}</p>
+    return `<article data-id="${phEscapeHtml(a.id)}" class="ph-carte ph-apercu">
+      <div class="ph-apercu__photo">${phMediaHtml(a.image, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}</div>
+      <div class="ph-apercu__corps">
+        <h3 class="ph-apercu__titre">${phEscapeHtml(a.titre)}</h3>
+        <div class="ph-apercu__bas">
+          <div class="ph-apercu__meta"><p class="ph-apercu__info">${phFormatDateFr(a.date)}</p></div>
+          <a href="actualite.html?id=${encodeURIComponent(a.id)}" class="ph-bouton ph-bouton--contour ph-bouton--petit" aria-label="Lire : ${phEscapeHtml(a.titre)}">Lire</a>
         </div>
       </div>
-      <p class="ph-carte-structure__desc">${phEscapeHtml(a.resume)}</p>
     </article>`;
   }
 
   let vueActuelle = "grille";
   let categorieActuelle = "";
   let pageActuelle = 1;
-  const PH_ACTUS_PAR_PAGE = 6;
 
   function rendrePagination(totalPages) {
     const nav = document.getElementById("ph-actus-pagination");
@@ -82,24 +70,20 @@
       return;
     }
 
-    // Pagination : 6 actualités par page, pour éviter une page trop longue
+    // Pagination : 4 lignes par page, pour éviter une page trop longue
     // à faire défiler (voir docs/A-PERSONNALISER.md).
-    const totalPages = Math.max(1, Math.ceil(items.length / PH_ACTUS_PAR_PAGE));
+    const totalPages = Math.max(1, Math.ceil(items.length / phParPage()));
     if (pageActuelle > totalPages) pageActuelle = totalPages;
-    const debut = (pageActuelle - 1) * PH_ACTUS_PAR_PAGE;
-    const itemsPage = items.slice(debut, debut + PH_ACTUS_PAR_PAGE);
+    const debut = (pageActuelle - 1) * phParPage();
+    const itemsPage = items.slice(debut, debut + phParPage());
 
     compte.textContent = totalPages > 1
       ? `${items.length} actualité${items.length > 1 ? "s" : ""} au total — page ${pageActuelle} sur ${totalPages}`
       : `${items.length} actualité${items.length > 1 ? "s" : ""} affichée${items.length > 1 ? "s" : ""}`;
 
-    if (vueActuelle === "grille") {
-      container.className = "ph-grille ph-grille--3";
-      container.innerHTML = itemsPage.map(carteActu).join("");
-    } else {
-      container.className = "ph-liste-structures";
-      container.innerHTML = itemsPage.map(carteActuListe).join("");
-    }
+    const cartes = itemsPage.map(carteActu);
+    container.className = vueActuelle === "grille" ? "ph-colonnes" : "ph-liste-apercus";
+    container.innerHTML = vueActuelle === "grille" ? phColonnes(cartes) : cartes.join("");
     rendrePagination(totalPages);
   }
 
@@ -125,20 +109,6 @@
     }));
   }
 
-  // Carrousel limité aux 10 actualités les plus récentes (même si la liste
-  // complète en contient davantage) : au-delà, la piste dupliquée devient
-  // trop longue pour un défilement infini fluide.
-  const PH_CARROUSEL_ACTUS_MAX = 10;
-
-  function remplirCarrouselComplet() {
-    const piste = document.getElementById("ph-carrousel-actus-complet");
-    if (!piste || typeof PSYCHOHUB_ACTUALITES === "undefined") return;
-    const html = [...PSYCHOHUB_ACTUALITES].sort((a, b) => b.date.localeCompare(a.date)).slice(0, PH_CARROUSEL_ACTUS_MAX).map(carteActu).join("");
-    piste.innerHTML = html + html;
-    phActiverGrossissementCarrousel(piste.closest(".ph-carrousel"));
-  }
-
-
   // ==============================================================
   // RUBRIQUE « À VENIR » : carrousel infini d'événements
   // ==============================================================
@@ -156,6 +126,7 @@
     const items = phEvenementsAVenir().slice(0, PH_CARROUSEL_EVENEMENTS_MAX);
     if (!items.length) { racine.hidden = true; if (vide) vide.hidden = false; return; }
 
+    phRetourSuivre(vue, id => ({ liste: "avenir", id, etat: {} }));
     const set = items.map(phCarteEvenement).join("");
     // Défilement infini : 3 copies de la série ; on repositionne discrètement
     // sur la copie centrale quand on atteint une copie de bord. Les copies restent
@@ -172,8 +143,10 @@
       return cartes.length > 1 ? cartes[1].offsetLeft - cartes[0].offsetLeft : vue.clientWidth;
     }
     function largeurSerie() { return pas() * items.length; }
+    const memo = phRetourPrendre(["avenir"]);
+    let cible = memo ? Math.max(0, items.findIndex(e => e.id === memo.id)) : 0;
     function centrer() {
-      const carte = vue.querySelectorAll(".ph-evt-carte")[items.length];
+      const carte = vue.querySelectorAll(".ph-evt-carte")[items.length + cible];
       const c = carte.getBoundingClientRect(), v = vue.getBoundingClientRect();
       vue.style.scrollSnapType = "none";
       vue.scrollLeft += (c.left + c.width / 2) - (v.left + v.width / 2);
@@ -220,16 +193,38 @@
 
     // Centrage initial une fois les images/polices posées.
     centrer();
-    window.addEventListener("load", centrer);
-    relancerAuto();
+    window.addEventListener("load", () => {
+      centrer();
+      if (memo) phRetourDefiler(vue.querySelectorAll(".ph-evt-carte")[items.length + cible]);
+      setTimeout(() => { cible = 0; }, 600);
+    });
+    if (memo) setTimeout(relancerAuto, 10000); else relancerAuto();
+  }
+
+  // Remet filtre, affichage et page pour retrouver la publication consultée.
+  function restaurer(memo) {
+    vueActuelle = memo.etat.vue || "grille";
+    categorieActuelle = memo.etat.categorie || "";
+    let items = [...PSYCHOHUB_ACTUALITES].sort((a, b) => b.date.localeCompare(a.date));
+    if (!items.some(a => a.id === memo.id && (!categorieActuelle || a.categorie === categorieActuelle))) categorieActuelle = "";
+    if (categorieActuelle) items = items.filter(a => a.categorie === categorieActuelle);
+    pageActuelle = Math.floor(Math.max(0, items.findIndex(a => a.id === memo.id)) / phParPage()) + 1;
+    document.getElementById("ph-filtre-categorie").value = categorieActuelle;
+    document.querySelectorAll(".ph-vue-toggle button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.vue === vueActuelle)));
   }
 
   document.addEventListener("DOMContentLoaded", function () {
     // Les deux rubriques sont indépendantes : une erreur dans l'une n'empêche pas l'autre.
     try { initCarrouselEvenements(); } catch (e) { console.error("PsychoHub — carrousel « À venir » :", e); }
-    remplirCarrouselComplet();
     initFiltreCategorie();
     initToggleVue();
+
+    const container = document.getElementById("ph-actus-container");
+    phRetourSuivre(container, id => ({ liste: "publications", id, etat: { vue: vueActuelle, categorie: categorieActuelle } }));
+    const memo = phRetourPrendre(["publications"]);
+    if (memo) restaurer(memo);
     rendreListe();
+    if (memo) phRetourDefiler(container.querySelector(`[data-id="${CSS.escape(memo.id)}"]`));
+    phSuivreColonnes(() => pageActuelle, page => { pageActuelle = page; rendreListe(); });
   });
 })();

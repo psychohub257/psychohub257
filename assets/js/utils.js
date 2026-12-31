@@ -196,3 +196,71 @@ function phAvatarAvecBadge(avatarHtml, fictif) {
   if (fictif) return avatarHtml;
   return `<span class="ph-avatar-cadre">${avatarHtml}<span class="ph-verifie" role="img" aria-label="Profil vérifié" title="Profil vérifié"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ph-verifie__fond" d="M12 1.2l2.6 1.9 3.2-.1 1 3.1 2.6 1.8-1 3.1 1 3.1-2.6 1.8-1 3.1-3.2-.1-2.6 1.9-2.6-1.9-3.2.1-1-3.1-2.6-1.8 1-3.1-1-3.1 2.6-1.8 1-3.1 3.2.1z"/><path class="ph-verifie__coche" d="M7.6 12.2l3 3 5.8-6"/></svg></span></span>`;
 }
+
+// « Retour à la liste » : on mémorise l'élément ouvert pour y revenir (publications et événements).
+const PH_CLE_RETOUR = "ph-retour";
+function phRetourLire() {
+  try { return JSON.parse(sessionStorage.getItem(PH_CLE_RETOUR)) || null; } catch (_) { return null; }
+}
+function phRetourEcrire(memo) {
+  try { sessionStorage.setItem(PH_CLE_RETOUR, JSON.stringify(memo)); } catch (_) { /* stockage indisponible */ }
+}
+// Sur une liste : note l'élément ouvert quand on clique sur son lien. lireMemo(id) → { liste, id, etat }.
+function phRetourSuivre(zone, lireMemo) {
+  if (!zone) return;
+  zone.addEventListener("click", e => {
+    const lien = e.target.closest && e.target.closest('a[href*="?id="]');
+    const carte = lien && lien.closest("[data-id]");
+    if (carte) phRetourEcrire(lireMemo(carte.dataset.id));
+  });
+}
+// Sur une fiche : le lien « Toutes / Tous… » ramène à la liste d'origine, sur l'élément consulté.
+function phRetourLien(lien, id, listeParDefaut) {
+  if (!lien) return;
+  lien.addEventListener("click", () => {
+    const m = phRetourLire();
+    const memo = m && m.id === id ? m : { liste: listeParDefaut, id: id, etat: {} };
+    memo.demande = true; memo.consomme = false;
+    if (memo.liste === "avenir") lien.href = "actualites.html#a-venir";
+    phRetourEcrire(memo);
+  });
+}
+// Au chargement d'une liste : renvoie la position à retrouver (retour arrière ou lien de retour), sinon null.
+function phRetourPrendre(listes) {
+  const m = phRetourLire();
+  if (!m || !listes.includes(m.liste)) return null;
+  const nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  if (!m.demande && !(nav && nav.type === "back_forward" && !m.consomme)) return null;
+  m.demande = false; m.consomme = true;
+  phRetourEcrire(m);
+  return m;
+}
+function phRetourDefiler(element) {
+  if (!element) return;
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  const aller = () => element.scrollIntoView({ block: "center", inline: "nearest", behavior: "instant" });
+  const lancer = () => { aller(); setTimeout(aller, 350); element.classList.add("ph-retrouve"); setTimeout(() => element.classList.remove("ph-retrouve"), 2500); };
+  if (document.readyState === "complete") setTimeout(lancer, 0); else window.addEventListener("load", () => setTimeout(lancer, 0), { once: true });
+}
+
+// Listes en colonnes indépendantes : 2 colonnes sur mobile et tablette, 4 sur PC (toujours 4 lignes par page).
+const PH_MQ_PC = window.matchMedia("(min-width: 1024px)");
+function phNbColonnes() { return PH_MQ_PC.matches ? 4 : 2; }
+function phParPage() { return phNbColonnes() * 4; }
+// Cartes réparties de gauche à droite ; les hauteurs ne s'alignent pas entre colonnes.
+function phColonnes(cartes) {
+  const n = phNbColonnes();
+  return Array.from({ length: n }, (_, c) => `<div class="ph-colonnes__col">${cartes.filter((_, i) => i % n === c).join("")}</div>`).join("");
+}
+// Au passage mobile ↔ PC : rappelle « rendu » avec la page qui garde les mêmes éléments à l'écran.
+function phSuivreColonnes(lirePage, rendu) {
+  let parPage = phParPage();
+  const changer = () => {
+    const nouveau = phParPage();
+    if (nouveau === parPage) return;
+    const page = Math.floor((lirePage() - 1) * parPage / nouveau) + 1;
+    parPage = nouveau;
+    rendu(page);
+  };
+  if (PH_MQ_PC.addEventListener) PH_MQ_PC.addEventListener("change", changer); else PH_MQ_PC.addListener(changer);
+}
