@@ -6,7 +6,7 @@
   Après l'ajout d'un nouveau fichier de base, ajoutez-le à la liste et changez VERSION.
 */
 "use strict";
-const VERSION = "psychohub-v83";
+const VERSION = "psychohub-v86";
 const DELAI_RESEAU_MS = 4000;
 const BASE = [
   "index.html",
@@ -46,7 +46,6 @@ const BASE = [
   "assets/js/partials.js",
   "assets/js/scroll-motion.js",
   "assets/js/search.js",
-  "assets/js/services.js",
   "assets/js/traduction.js",
   "assets/js/utils.js",
   "assets/js/visionneuse.js",
