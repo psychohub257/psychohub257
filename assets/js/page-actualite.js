@@ -24,7 +24,7 @@
       <h1 style="margin-top:var(--ph-espace-3);">${phEscapeHtml(item.titre)}</h1>
       <p style="color:var(--ph-encre-faible); font-size:var(--ph-taille-sm);">${phFormatDateFr(item.date)}</p>
       <div style="border-radius:var(--ph-rayon-md); overflow:hidden; margin-block:var(--ph-espace-5);">
-        ${phMediaHtml(item.image, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}
+        ${phMediaElement(item, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))", true)}
       </div>
       <p style="font-size:var(--ph-taille-md); max-width:70ch;">${phEscapeHtml(item.contenu)}</p>
       <p style="margin-top:var(--ph-espace-4);"><button type="button" class="ph-bouton ph-bouton--secondaire ph-bouton--icone" data-ph-share data-share-title="${phEscapeHtml(item.titre)}" aria-label="Partager cette actualité" title="Partager cette actualité">${phIcon("share", { taille: 17 })}</button></p>

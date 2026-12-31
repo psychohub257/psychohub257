@@ -60,7 +60,7 @@ function phVisuelEvenement(e) {
   const [, m, j] = (e.date || "").split("-");
   const mois = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."][Number(m) - 1] || "";
   return `<div class="ph-evt-carte__visuel">
-    ${phMediaHtml(e.image, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))")}
+    ${phMediaElement(e, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))")}
     <span class="ph-evt-date" aria-hidden="true"><strong>${phEscapeHtml(j ? String(Number(j)) : "")}</strong>${phEscapeHtml(mois)}</span>
   </div>`;
 }
@@ -93,7 +93,7 @@ function phCarteEvenementApercu(e) {
   const pastille = !passe && j ? `<span class="ph-evt-date" aria-hidden="true"><strong>${Number(j)}</strong>${mois}</span>` : "";
   return `<article data-id="${phEscapeHtml(e.id)}" class="ph-carte ph-apercu${passe ? " ph-evt-carte--passe" : ""}">
     <div class="ph-apercu__photo">
-      ${phMediaHtml(e.image, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))")}
+      ${phMediaElement(e, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))")}
       ${pastille}
     </div>
     <div class="ph-apercu__corps">

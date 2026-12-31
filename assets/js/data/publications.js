@@ -20,6 +20,10 @@
   • IMAGE : champ "image" (chemin d'un fichier de assets/img/actualites/Publications/, ou
     "" pour le pictogramme par défaut). N'utilisez que des images dont vous
     détenez les droits ; aucune photo de personne réelle sans consentement.
+  • VIDÉO : champ facultatif "video" : collez simplement le lien (YouTube, Facebook,
+    Vimeo, TikTok, Instagram, Dailymotion ou fichier .mp4). La miniature et le bouton
+    de lecture s'ajoutent tout seuls. Facebook, TikTok, Instagram et Vimeo : la
+    miniature est la photo du champ "image".
   • Actualités par page : 4 lignes (8 sur mobile,
     16 sur PC) : phParPage() dans assets/js/utils.js.
   NE relancez PAS tools/generate_data.py pour ce fichier : il écraserait vos modifications.
@@ -124,7 +128,8 @@ const PSYCHOHUB_ACTUALITES = [
     "titre": "Gérer l'anxiété au quotidien",
     "resume": "Publication modèle : gérer l'anxiété au quotidien.",
     "contenu": "Ce texte est un modèle qui montre la présentation d'une publication complète. Remplacez-le par votre propre article : le contexte, les conseils pratiques et les ressources utiles. (Contenu d'exemple à remplacer.)",
-    "image": "assets/img/actualites/Publications/actu-02.jpg"
+    "image": "assets/img/actualites/Publications/actu-02.jpg",
+    "video": "https://youtu.be/_JrtStzg-2w?si=yVa9hHWKxBYHigco"
   },
   {
     "id": "actu-12",
@@ -133,7 +138,8 @@ const PSYCHOHUB_ACTUALITES = [
     "titre": "Pourquoi l'écoute entre voisins compte autant",
     "resume": "Publication modèle : pourquoi l'écoute entre voisins compte autant.",
     "contenu": "Ce texte est un modèle qui montre la présentation d'une publication complète. Remplacez-le par votre propre article : le contexte, les conseils pratiques et les ressources utiles. (Contenu d'exemple à remplacer.)",
-    "image": "assets/img/actualites/Publications/actu-04.jpg"
+    "image": "assets/img/actualites/Publications/actu-04.jpg",
+    "video": "https://youtu.be/DXRlly3oAeY?si=t13GUMj-V9Q6CcOm"
   },
   {
     "id": "actu-13",
@@ -142,7 +148,8 @@ const PSYCHOHUB_ACTUALITES = [
     "titre": "Enfants et émotions : apprendre à mettre des mots sur ce que l'on ressent",
     "resume": "Publication modèle : enfants et émotions : apprendre à mettre des mots sur ce que l'on ressent.",
     "contenu": "Ce texte est un modèle qui montre la présentation d'une publication complète. Remplacez-le par votre propre article : le contexte, les conseils pratiques et les ressources utiles. (Contenu d'exemple à remplacer.)",
-    "image": "assets/img/actualites/Publications/actu-02.jpg"
+    "image": "assets/img/actualites/Publications/actu-02.jpg",
+    "video": "https://youtu.be/ltCoGCVrZn8?si=_q9XIdWHIo14B4x8"
   },
   {
     "id": "actu-14",

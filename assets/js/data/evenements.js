@@ -41,6 +41,9 @@
  11. IMAGE : "image" = chemin d'une image déposée dans assets/img/ (ou "" pour
      le pictogramme par défaut). N'utilisez que des images dont vous détenez
      les droits.
+ 11 bis. VIDÉO : champ facultatif "video" : collez simplement le lien (YouTube,
+     Facebook, Vimeo, TikTok, Instagram, Dailymotion ou fichier .mp4). La miniature
+     et le bouton de lecture s'ajoutent tout seuls.
  12. NOMBRE D'ÉVÉNEMENTS DU CARROUSEL : constante PH_CARROUSEL_EVENEMENTS_MAX
      en haut de assets/js/page-actualites.js (9 par défaut).
  13. ÉVÉNEMENTS PAR PAGE sur « Voir tous les événements » : constante
@@ -256,7 +259,8 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Aidants familiaux",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/Evenements/evt-07.jpg"
+    image: "assets/img/actualites/Evenements/evt-07.jpg",
+    video: "https://youtu.be/ltCoGCVrZn8?si=_q9XIdWHIo14B4x8"
   },
   {
     id: "evt-09",
@@ -281,7 +285,8 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription conseillée",
-    image: "assets/img/actualites/Evenements/evt-04.jpg"
+    image: "assets/img/actualites/Evenements/evt-04.jpg",
+    video: "https://youtu.be/_JrtStzg-2w?si=yVa9hHWKxBYHigco"
   },
   {
     id: "evt-10",
@@ -406,7 +411,8 @@ const PSYCHOHUB_EVENEMENTS = [
     lienInscription: "",
     public: "Tout public",
     inscription: "Inscription obligatoire",
-    image: "assets/img/actualites/Evenements/evt-01.jpg"
+    image: "assets/img/actualites/Evenements/evt-01.jpg",
+    video: "https://youtu.be/DXRlly3oAeY?si=t13GUMj-V9Q6CcOm"
   },
   {
     id: "evt-15",

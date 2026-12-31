@@ -14,7 +14,7 @@
   // Aperçu d'une publication : photo 16:9, titre en gras, date, bouton « Lire ».
   function carteActu(a) {
     return `<article data-id="${phEscapeHtml(a.id)}" class="ph-carte ph-apercu">
-      <div class="ph-apercu__photo">${phMediaHtml(a.image, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}</div>
+      <div class="ph-apercu__photo">${phMediaElement(a, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}</div>
       <div class="ph-apercu__corps">
         <h3 class="ph-apercu__titre">${phEscapeHtml(a.titre)}</h3>
         <div class="ph-apercu__bas">
@@ -149,7 +149,7 @@
     const infini = items.length >= 4;
     const clone = `<div class="ph-evt-carrousel__clone" style="display:contents" aria-hidden="true">${set}</div>`;
     vue.innerHTML = infini ? clone + set + clone : set;
-    vue.querySelectorAll(".ph-evt-carrousel__clone a").forEach(a => { a.tabIndex = -1; });
+    vue.querySelectorAll(".ph-evt-carrousel__clone :is(a, button)").forEach(a => { a.tabIndex = -1; });
 
     if (!infini) { if (prec) prec.disabled = true; if (suiv) suiv.disabled = true; return; }
 

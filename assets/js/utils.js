@@ -142,15 +142,153 @@ function phIcon(nom, opts) {
 // "emoji" conserve son nom historique pour ne pas casser les appels existants,
 // mais attend désormais la CLÉ d'une icône phIcon() (ex. "newspaper"), pas un
 // caractère emoji littéral.
+// Chemin d'une image du site vu depuis la page en cours.
+function phCheminImage(image) {
+  return (typeof PH_PAGE !== "undefined" && PH_PAGE !== "accueil" && !/^(?:https?:|data:|blob:|\.\.\/)/i.test(image)) ? `../${image}` : image;
+}
+
 function phMediaHtml(image, emoji, degrade) {
   if (image) {
-    const imageUrl = (typeof PH_PAGE !== "undefined" && PH_PAGE !== "accueil" && !/^(?:https?:|data:|blob:|\.\.\/)/i.test(image)) ? `../${image}` : image;
+    const imageUrl = phCheminImage(image);
     return `<div class="ph-carte__media" style="background:${degrade};">
       <img src="${phEscapeHtml(imageUrl)}" alt="" loading="lazy">
     </div>`;
   }
   return `<div class="ph-carte__media" style="background:${degrade};" aria-hidden="true">${phIcon(emoji, { taille: 40 })}</div>`;
 }
+
+/* ============ VIDÉOS AJOUTÉES PAR UN SIMPLE LIEN (champ « video » des publications et événements) ============ */
+// Lien → { nom, url, lecteur, fichier, miniature, vertical } ; null si ce n'est pas un lien web.
+//   lecteur   : adresse du lecteur à afficher sur le site ("" : le visiteur ouvre la vidéo sur la plateforme)
+//   miniature : image fournie par la plateforme ("" : la photo de l'élément sert de miniature)
+function phLireVideo(lien) {
+  let u;
+  try { u = new URL(String(lien || "").trim()); } catch (_) { return null; }
+  if (u.protocol !== "https:" && u.protocol !== "http:") return null;
+  const hote = u.hostname.toLowerCase().replace(/^(www|m|web|mobile|music)\./, "");
+  const chemin = u.pathname;
+  const v = { nom: hote, url: u.href, lecteur: "", fichier: false, miniature: "", vertical: false };
+  let m;
+  if (hote === "youtu.be" || hote === "youtube.com" || hote === "youtube-nocookie.com") {
+    v.nom = "YouTube";
+    m = chemin.match(/^\/(?:embed|shorts|live|v)\/([^/]+)/);
+    const id = hote === "youtu.be" ? chemin.split("/")[1] : u.searchParams.get("v") || (m && m[1]);
+    if (/^[\w-]{11}$/.test(id || "")) {
+      const t = String(u.searchParams.get("t") || u.searchParams.get("start") || "").match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+      const debut = t ? (Number(t[1]) || 0) * 3600 + (Number(t[2]) || 0) * 60 + (Number(t[3]) || 0) : 0;
+      v.lecteur = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1${debut ? "&start=" + debut : ""}`;
+      v.miniature = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+      v.vertical = chemin.startsWith("/shorts/");
+    }
+  } else if (hote === "facebook.com" || hote === "fb.watch" || hote === "fb.com") {
+    v.nom = "Facebook";
+    // Lecture sur le site : adresse complète d'une vidéo publique (les liens raccourcis s'ouvrent sur Facebook).
+    const complet = /\/videos\/(?:[^/]+\/)?\d+/.test(chemin) || /^\/reel\/\d+/.test(chemin) ||
+      (/^\/(watch|video\.php)\/?$/.test(chemin) && /^\d+$/.test(u.searchParams.get("v") || ""));
+    if (hote === "facebook.com" && complet) {
+      v.lecteur = "https://www.facebook.com/plugins/video.php?show_text=false&autoplay=true&href=" + encodeURIComponent(u.href);
+      v.vertical = chemin.startsWith("/reel/");
+    }
+  } else if (hote === "vimeo.com" || hote === "player.vimeo.com") {
+    v.nom = "Vimeo";
+    m = chemin.match(/^\/(?:video\/)?(\d+)(?:\/(\w+))?\/?$/);
+    if (m) {
+      const h = u.searchParams.get("h") || m[2];
+      v.lecteur = `https://player.vimeo.com/video/${m[1]}?autoplay=1${h ? "&h=" + encodeURIComponent(h) : ""}`;
+    }
+  } else if (hote === "dailymotion.com" || hote === "dai.ly") {
+    v.nom = "Dailymotion";
+    m = chemin.match(hote === "dai.ly" ? /^\/(\w+)/ : /^\/video\/(\w+)/);
+    if (m) {
+      v.lecteur = `https://www.dailymotion.com/embed/video/${m[1]}?autoplay=1`;
+      v.miniature = `https://www.dailymotion.com/thumbnail/video/${m[1]}`;
+    }
+  } else if (hote === "tiktok.com" || hote === "vm.tiktok.com") {
+    v.nom = "TikTok";
+    m = chemin.match(/\/video\/(\d+)/);
+    if (m) { v.lecteur = `https://www.tiktok.com/player/v1/${m[1]}?autoplay=1`; v.vertical = true; }
+  } else if (hote === "instagram.com") {
+    v.nom = "Instagram";
+    m = chemin.match(/^\/(p|reel|tv)\/([\w-]+)/);
+    if (m) { v.lecteur = `https://www.instagram.com/${m[1]}/${m[2]}/embed/`; v.vertical = true; }
+  } else if (/\.(mp4|webm|ogv|m4v)$/i.test(chemin)) {
+    v.fichier = true; v.lecteur = u.href;
+  }
+  return v;
+}
+
+const PH_SVG_LECTURE = '<span class="ph-video__rond" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z"/></svg></span>';
+function phAttributsVideo(element) {
+  const titre = phEscapeHtml(element.titre || "");
+  return `data-ph-video="${phEscapeHtml(element.video)}" data-ph-video-titre="${titre}" aria-label="Lire la vidéo : ${titre}"`;
+}
+
+// Miniature indisponible (hors connexion, vidéo retirée) : image suivante, sinon le fond coloré avec le bouton.
+function phMiniatureSecours(img) {
+  const suite = (img.getAttribute("data-secours") || "").split("|").filter(Boolean);
+  img.classList.remove("ph-video__yt");
+  if (!suite.length) { img.remove(); return; }
+  img.setAttribute("data-secours", suite.slice(1).join("|"));
+  img.src = suite[0];
+}
+
+// Photo d'une publication ou d'un événement — ou, si un lien vidéo est renseigné, sa miniature avec le bouton de lecture.
+function phMediaElement(element, emoji, degrade, grand) {
+  const v = phLireVideo(element.video);
+  if (!v) return phMediaHtml(element.image, emoji, degrade);
+  const photo = element.image ? phCheminImage(element.image) : "";
+  let miniature = "";
+  if (v.miniature) {
+    const youtube = v.nom === "YouTube";
+    const source = youtube && grand ? v.miniature.replace("hqdefault", "maxresdefault") : v.miniature;
+    const secours = [source !== v.miniature ? v.miniature : "", photo].filter(Boolean).join("|");
+    miniature = `<img src="${phEscapeHtml(source)}"${youtube && !grand ? ' class="ph-video__yt"' : ""} alt="" loading="lazy" data-ph-zoom="non" data-secours="${phEscapeHtml(secours)}" onload="if(this.naturalWidth<=120)phMiniatureSecours(this)" onerror="phMiniatureSecours(this)">`;
+  } else if (photo) {
+    miniature = `<img src="${phEscapeHtml(photo)}" alt="" loading="lazy" data-ph-zoom="non" onerror="this.remove()">`;
+  } else if (v.fichier) {
+    miniature = `<video src="${phEscapeHtml(v.url)}#t=0.5" preload="metadata" muted playsinline tabindex="-1" aria-hidden="true"></video>`;
+  }
+  return `<div class="ph-carte__media ph-video" style="background:${degrade};">${miniature}<button type="button" class="ph-video__jouer" ${phAttributsVideo(element)}>${PH_SVG_LECTURE}</button></div>`;
+}
+
+// Fenêtre de lecture : la vidéo démarre, avec un lien pour la voir sur sa plateforme d'origine.
+function phOuvrirVideo(lien, titre) {
+  const v = phLireVideo(lien);
+  if (!v) return;
+  let boite = document.getElementById("ph-video-boite");
+  if (!boite) {
+    boite = document.createElement("dialog");
+    boite.id = "ph-video-boite";
+    boite.className = "ph-video-boite";
+    boite.setAttribute("aria-labelledby", "ph-video-titre");
+    document.body.appendChild(boite);
+    boite.addEventListener("click", e => { if (e.target === boite || e.target.closest(".ph-video-boite__fermer")) boite.close(); });
+    // La fenêtre est vidée à la fermeture : la vidéo s'arrête.
+    boite.addEventListener("close", () => { boite.innerHTML = ""; document.documentElement.classList.remove("ph-video-ouverte"); });
+  }
+  const t = phEscapeHtml(titre || "Vidéo");
+  // YouTube refuse la lecture intégrée quand le site est ouvert par double-clic sur un fichier.
+  const local = location.protocol === "file:" && v.nom === "YouTube";
+  let cadre;
+  if (v.fichier) cadre = `<video src="${phEscapeHtml(v.url)}" controls autoplay playsinline></video>`;
+  else if (v.lecteur && !local) cadre = `<iframe src="${phEscapeHtml(v.lecteur)}" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  else cadre = `<p class="ph-video-boite__message">${local ? "La lecture sur le site fonctionne une fois le site en ligne." : "Cette vidéo se regarde sur sa plateforme d'origine."}</p>`;
+  boite.innerHTML = `<div class="ph-video-boite__corps">
+    <div class="ph-video-boite__tete"><h2 id="ph-video-titre">${t}</h2><button type="button" class="ph-video-boite__fermer" aria-label="Fermer" title="Fermer"><span aria-hidden="true">×</span></button></div>
+    <div class="ph-video-boite__cadre${v.vertical ? " ph-video-boite__cadre--vertical" : ""}">${cadre}</div>
+    <p class="ph-video-boite__pied"><a class="ph-bouton ph-bouton--secondaire ph-bouton--petit" href="${phEscapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">${v.fichier ? "Ouvrir la vidéo" : "Voir sur " + phEscapeHtml(v.nom)}</a></p>
+  </div>`;
+  document.documentElement.classList.add("ph-video-ouverte");
+  if (boite.showModal) { if (!boite.open) boite.showModal(); } else boite.setAttribute("open", "");
+}
+// Phase de capture : sur une carte, le bouton de lecture ouvre la vidéo sans changer de page.
+document.addEventListener("click", e => {
+  const bouton = e.target.closest && e.target.closest("[data-ph-video]");
+  if (!bouton) return;
+  e.preventDefault();
+  e.stopPropagation();
+  phOuvrirVideo(bouton.getAttribute("data-ph-video"), bouton.getAttribute("data-ph-video-titre"));
+}, true);
 
 // Validation simple et réutilisable pour les formulaires
 const PH_REGEX_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

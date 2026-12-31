@@ -24,7 +24,7 @@
 
     const carteHtml = (a) => `
       <article class="ph-carte ph-actu-carte">
-        ${phMediaHtml(a.image, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}
+        ${phMediaElement(a, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))")}
         <div class="ph-carte__corps">
           <span class="ph-carte__meta">${phEscapeHtml(a.categorie)} · ${phFormatDateFr(a.date)}</span>
           <h3 class="ph-carte__titre"><a href="pages/actualite.html?id=${encodeURIComponent(a.id)}">${phEscapeHtml(a.titre)}</a></h3>
@@ -90,10 +90,13 @@
   }
 
   function carteEvenementHtml(e) {
-    // Petite photo 16:9 sur la même ligne que la date (rien si l'événement n'a pas d'image).
-    const vignette = e.image
-      ? `<img class="ph-evt-accueil__photo" src="${phEscapeHtml(e.image)}" alt="" width="80" height="45" loading="lazy" onerror="this.remove()">`
+    // Petite photo 16:9 sur la même ligne que la date (rien si l'événement n'a ni image ni vidéo).
+    const video = phLireVideo(e.video);
+    const source = (video && video.miniature) || e.image;
+    let vignette = source
+      ? `<img class="ph-evt-accueil__photo" src="${phEscapeHtml(source)}" alt="" width="80" height="45" loading="lazy"${video ? ' data-ph-zoom="non"' : ""} onerror="this.remove()">`
       : "";
+    if (video) vignette = `<button type="button" class="ph-evt-accueil__video" ${phAttributsVideo(e)}>${vignette}${PH_SVG_LECTURE}</button>`;
     return `<div class="ph-carte__corps ph-evt-accueil">
         <div class="ph-evt-accueil__entete">
           <span class="ph-carte__meta">${phFormatDateFr(e.date)}</span>

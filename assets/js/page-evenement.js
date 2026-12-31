@@ -87,7 +87,7 @@
       <p class="ph-evt-carte__badges" style="margin-top:var(--ph-espace-4);"><span class="ph-badge ph-badge--orange">${phEscapeHtml(e.categorie)}</span>${passe ? `<span class="ph-badge ph-badge--neutre">Terminé</span>` : `<span class="ph-badge ph-badge--vert">${compteARebours(e)}</span>`}</p>
       <h1 style="margin-top:var(--ph-espace-3);">${phEscapeHtml(e.titre)}</h1>
       <p style="color:var(--ph-encre-douce); font-size:var(--ph-taille-md); max-width:70ch;">${phEscapeHtml(e.description)}</p>
-      <div class="ph-evt-fiche__image">${phMediaHtml(e.image, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))")}</div>
+      <div class="ph-evt-fiche__image">${phMediaElement(e, "calendar", "linear-gradient(135deg, var(--ph-vert), var(--ph-orange))", true)}</div>
 
       <div class="ph-evt-fiche">
         <div class="ph-evt-fiche__principal">
