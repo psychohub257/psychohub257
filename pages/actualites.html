@@ -23,12 +23,12 @@
       <span class="ph-badge ph-badge--vert">Actualités</span>
       <h1>Toutes nos actualités</h1>
       <p style="color:var(--ph-encre-douce); max-width:70ch;">Retrouvez ici les prochains événements autour de la psychologie, ainsi que les dernières publications de PsychoHub sur la santé mentale et les initiatives du secteur au Burundi.</p>
-      <!-- Données : événements → assets/js/data/evenements.js ; actualités → assets/js/data/actualites.js -->
+      <!-- Données : événements → assets/js/data/evenements.js ; actualités → assets/js/data/publications.js -->
     </div>
   </section>
 
   <!-- ===== RUBRIQUE 1 : À VENIR (événements) ===== -->
-  <section class="ph-section ph-section--orange" id="a-venir" aria-labelledby="a-venir-titre">
+  <section class="ph-theme-evt ph-section ph-section--orange" id="a-venir" aria-labelledby="a-venir-titre">
     <div class="ph-conteneur">
       <div class="ph-section__entete">
         <span class="ph-section__kicker">Agenda</span>
@@ -49,19 +49,15 @@
     </div>
   </section>
 
-  <!-- ===== RUBRIQUE 2 : PLUS RÉCENTS (actualités) ===== -->
+  <!-- ===== RUBRIQUE 2 : PUBLICATIONS ===== -->
   <section class="ph-section ph-section--blanc" id="plus-recents" aria-labelledby="plus-recents-titre">
     <div class="ph-conteneur">
       <div class="ph-section__entete">
         <span class="ph-section__kicker">Publications</span>
-        <h2 id="plus-recents-titre">Plus récents</h2>
+        <h2 id="plus-recents-titre">Toutes les publications</h2>
       </div>
 
-      <div class="ph-carrousel ph-carrousel--actus" role="region" aria-label="Actualités récentes en défilement automatique (survolez pour mettre en pause)">
-        <div class="ph-carrousel__piste" id="ph-carrousel-actus-complet"></div>
-      </div>
-
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--ph-espace-4); margin-block:var(--ph-espace-6) var(--ph-espace-5);">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--ph-espace-4); margin-bottom:var(--ph-espace-5);">
         <div>
           <label for="ph-filtre-categorie" class="ph-visually-hidden">Filtrer par catégorie</label>
           <select id="ph-filtre-categorie" style="padding:8px 14px; border-radius:var(--ph-rayon-sm); border:1px solid var(--ph-bordure);">
@@ -74,7 +70,7 @@
         </div>
       </div>
       <p class="ph-resultats-compte" id="ph-actus-compte"></p>
-      <div class="ph-grille ph-grille--3" id="ph-actus-container"></div>
+      <div class="ph-colonnes" id="ph-actus-container"></div>
       <nav class="ph-pagination" id="ph-actus-pagination" aria-label="Pages des actualités"></nav>
     </div>
   </section>
@@ -86,7 +82,7 @@
 <script src="../assets/js/utils.js"></script>
 <script src="../assets/js/data/communes.js"></script>
 <script src="../assets/js/data/structures.js"></script>
-<script src="../assets/js/data/actualites.js"></script>
+<script src="../assets/js/data/publications.js"></script>
 <script src="../assets/js/data/evenements.js"></script>
 <script src="../assets/js/data/faq-data.js"></script>
 <script src="../assets/js/data/services-data.js"></script>
