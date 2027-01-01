@@ -83,7 +83,7 @@
     const similaires = phEvenementsAVenir().filter(x => x.id !== e.id && x.categorie === e.categorie).slice(0, 3);
 
     cible.innerHTML = `
-      <p><a href="evenements.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Tous les événements</a></p>
+      <p><a href="evenements.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Retour à tous les événements</a></p>
       <p class="ph-evt-carte__badges" style="margin-top:var(--ph-espace-4);"><span class="ph-badge ph-badge--orange">${phEscapeHtml(e.categorie)}</span>${passe ? `<span class="ph-badge ph-badge--neutre">Terminé</span>` : `<span class="ph-badge ph-badge--vert">${compteARebours(e)}</span>`}</p>
       <h1 style="margin-top:var(--ph-espace-3);">${phEscapeHtml(e.titre)}</h1>
       <p style="color:var(--ph-encre-douce); font-size:var(--ph-taille-md); max-width:70ch;">${phEscapeHtml(e.description)}</p>
@@ -119,7 +119,7 @@
 
           <div class="ph-evt-fiche__actions ph-evt-fiche__actions--pile">
             ${inscriptionBtn}
-            <button type="button" class="ph-bouton ph-bouton--secondaire ph-bouton--icone" data-ph-share data-share-title="${phEscapeHtml(e.titre)}" aria-label="Partager cet événement" title="Partager cet événement">${phIcon("share", { taille: 17 })}</button>
+            <button type="button" class="ph-bouton ph-bouton--secondaire" data-ph-share data-share-title="${phEscapeHtml(e.titre)}" aria-label="Partager cet événement" title="Partager cet événement">Partager…</button>
             ${passe ? "" : `<a class="ph-bouton ph-bouton--contour" href="${phEscapeHtml(lienGoogleAgenda(e))}" target="_blank" rel="noopener">Ajouter à Google Agenda</a>`}
             <button type="button" class="ph-bouton ph-bouton--discret" id="ph-evt-imprimer">Imprimer la fiche</button>
             <p class="ph-note-carte" id="ph-evt-imprimer-note" role="status" hidden></p>
@@ -129,9 +129,9 @@
 
       ${similaires.length ? `<h2 class="ph-evt-fiche__titre" style="margin-top:var(--ph-espace-8);">Dans la même catégorie</h2>
         <div class="ph-grille ph-grille--3">${similaires.map(phCarteEvenement).join("")}</div>` : ""}
-      <p style="margin-top:var(--ph-espace-7);"><a href="contact.html" class="ph-bouton ph-bouton--contour">Une question ? Contactez-nous</a></p>`;
+      <p style="margin-top:var(--ph-espace-7);"><a href="evenements.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Retour à tous les événements</a></p>`;
 
-    phRetourLien(cible.querySelector('a[href="evenements.html"]'), e.id, "evenements");
+    cible.querySelectorAll('a[href="evenements.html"]').forEach(lien => phRetourLien(lien, e.id, "evenements"));
     document.getElementById("ph-evt-imprimer")?.addEventListener("click", imprimerFiche);
     // Ouverture depuis un aperçu intégré (iframe) : la page s'ouvre dans un onglet et imprime d'elle-même.
     if (phGetQueryParam("imprimer") === "1") setTimeout(() => { try { window.print(); } catch (err) { /* voir imprimerFiche() */ } }, 500);

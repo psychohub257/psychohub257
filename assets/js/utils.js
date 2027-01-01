@@ -232,17 +232,46 @@ function phMiniatureSecours(img) {
   img.src = suite[0];
 }
 
-// Photo d'une publication ou d'un événement — ou, si un lien vidéo est renseigné, sa miniature avec le bouton de lecture.
-function phMediaElement(element, emoji, degrade, grand) {
+// Lecture automatique à l'ouverture d'une fiche : avec le son quand le navigateur l'accepte (Chrome, après un
+// clic sur le site) ; sinon sans le son, pour que la vidéo démarre quand même (bouton du son dans le lecteur).
+function phSonAutorise() {
+  if (!/Chrome\/|Chromium\//.test(navigator.userAgent) || /iP(hone|ad|od)/.test(navigator.userAgent)) return false;
+  let venuDuSite = false;
+  try { venuDuSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (_) { /* adresse illisible */ }
+  const nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  return venuDuSite && (!nav || nav.type === "navigate");
+}
+
+// YouTube refuse la lecture intégrée quand le site est ouvert par double-clic sur un fichier.
+function phLectureImpossibleEnLocal(v) { return location.protocol === "file:" && v.nom === "YouTube"; }
+
+// Le lecteur lui-même (« titre » déjà échappé).
+function phLecteurVideo(v, titre, muet) {
+  if (v.fichier) return `<video src="${phEscapeHtml(v.url)}" controls autoplay playsinline${muet ? " muted" : ""}></video>`;
+  const adresse = muet ? v.lecteur + (v.lecteur.includes("?") ? "&" : "?") + (v.nom === "Vimeo" || v.nom === "TikTok" ? "muted=1" : "mute=1") : v.lecteur;
+  return `<iframe src="${phEscapeHtml(adresse)}" title="${titre}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+}
+
+function phLienPlateforme(v) {
+  return `<a href="${phEscapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">${v.fichier ? "Ouvrir la vidéo" : "Voir sur " + phEscapeHtml(v.nom)} <span aria-hidden="true">↗</span></a>`;
+}
+
+// Photo d'une publication ou d'un événement — ou, si un lien vidéo est renseigné, sa miniature avec le bouton
+// de lecture. Sur une fiche (« fiche » vrai), la vidéo est intégrée à la page et démarre toute seule.
+function phMediaElement(element, emoji, degrade, fiche) {
   const v = phLireVideo(element.video);
   if (!v) return phMediaHtml(element.image, emoji, degrade);
+  if (fiche && v.lecteur && !phLectureImpossibleEnLocal(v)) {
+    return `<div class="ph-video-page${v.vertical ? " ph-video-page--vertical" : ""}">
+      <div class="ph-video-page__cadre">${phLecteurVideo(v, phEscapeHtml(element.titre || "Vidéo"), !phSonAutorise())}</div>
+      <p class="ph-video-page__pied">${phLienPlateforme(v)}</p>${element.image ? `
+      <img class="ph-video-page__impression" src="${phEscapeHtml(phCheminImage(element.image))}" alt="" data-ph-zoom="non" onerror="this.remove()">` : ""}
+    </div>`;
+  }
   const photo = element.image ? phCheminImage(element.image) : "";
   let miniature = "";
   if (v.miniature) {
-    const youtube = v.nom === "YouTube";
-    const source = youtube && grand ? v.miniature.replace("hqdefault", "maxresdefault") : v.miniature;
-    const secours = [source !== v.miniature ? v.miniature : "", photo].filter(Boolean).join("|");
-    miniature = `<img src="${phEscapeHtml(source)}"${youtube && !grand ? ' class="ph-video__yt"' : ""} alt="" loading="lazy" data-ph-zoom="non" data-secours="${phEscapeHtml(secours)}" onload="if(this.naturalWidth<=120)phMiniatureSecours(this)" onerror="phMiniatureSecours(this)">`;
+    miniature = `<img src="${phEscapeHtml(v.miniature)}"${v.nom === "YouTube" ? ' class="ph-video__yt"' : ""} alt="" loading="lazy" data-ph-zoom="non" data-secours="${phEscapeHtml(photo)}" onload="if(this.naturalWidth<=120)phMiniatureSecours(this)" onerror="phMiniatureSecours(this)">`;
   } else if (photo) {
     miniature = `<img src="${phEscapeHtml(photo)}" alt="" loading="lazy" data-ph-zoom="non" onerror="this.remove()">`;
   } else if (v.fichier) {
@@ -251,7 +280,8 @@ function phMediaElement(element, emoji, degrade, grand) {
   return `<div class="ph-carte__media ph-video" style="background:${degrade};">${miniature}<button type="button" class="ph-video__jouer" ${phAttributsVideo(element)}>${PH_SVG_LECTURE}</button></div>`;
 }
 
-// Fenêtre de lecture : la vidéo démarre, avec un lien pour la voir sur sa plateforme d'origine.
+// Fenêtre de lecture : la vidéo seule sur fond noir, la croix en haut à droite de l'image,
+// et un lien discret pour la voir sur sa plateforme d'origine.
 function phOuvrirVideo(lien, titre) {
   const v = phLireVideo(lien);
   if (!v) return;
@@ -259,25 +289,20 @@ function phOuvrirVideo(lien, titre) {
   if (!boite) {
     boite = document.createElement("dialog");
     boite.id = "ph-video-boite";
-    boite.className = "ph-video-boite";
-    boite.setAttribute("aria-labelledby", "ph-video-titre");
     document.body.appendChild(boite);
-    boite.addEventListener("click", e => { if (e.target === boite || e.target.closest(".ph-video-boite__fermer")) boite.close(); });
+    boite.addEventListener("click", e => {
+      if (e.target === boite || e.target.classList.contains("ph-video-boite__pied") || e.target.closest(".ph-video-boite__fermer")) boite.close();
+    });
     // La fenêtre est vidée à la fermeture : la vidéo s'arrête.
     boite.addEventListener("close", () => { boite.innerHTML = ""; document.documentElement.classList.remove("ph-video-ouverte"); });
   }
-  const t = phEscapeHtml(titre || "Vidéo");
-  // YouTube refuse la lecture intégrée quand le site est ouvert par double-clic sur un fichier.
-  const local = location.protocol === "file:" && v.nom === "YouTube";
-  let cadre;
-  if (v.fichier) cadre = `<video src="${phEscapeHtml(v.url)}" controls autoplay playsinline></video>`;
-  else if (v.lecteur && !local) cadre = `<iframe src="${phEscapeHtml(v.lecteur)}" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
-  else cadre = `<p class="ph-video-boite__message">${local ? "La lecture sur le site fonctionne une fois le site en ligne." : "Cette vidéo se regarde sur sa plateforme d'origine."}</p>`;
-  boite.innerHTML = `<div class="ph-video-boite__corps">
-    <div class="ph-video-boite__tete"><h2 id="ph-video-titre">${t}</h2><button type="button" class="ph-video-boite__fermer" aria-label="Fermer" title="Fermer"><span aria-hidden="true">×</span></button></div>
-    <div class="ph-video-boite__cadre${v.vertical ? " ph-video-boite__cadre--vertical" : ""}">${cadre}</div>
-    <p class="ph-video-boite__pied"><a class="ph-bouton ph-bouton--secondaire ph-bouton--petit" href="${phEscapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">${v.fichier ? "Ouvrir la vidéo" : "Voir sur " + phEscapeHtml(v.nom)}</a></p>
-  </div>`;
+  boite.className = "ph-video-boite" + (v.vertical ? " ph-video-boite--vertical" : "");
+  boite.setAttribute("aria-label", titre || "Vidéo");
+  const local = phLectureImpossibleEnLocal(v);
+  const cadre = v.lecteur && !local ? phLecteurVideo(v, phEscapeHtml(titre || "Vidéo"), false)
+    : `<p class="ph-video-boite__message">${local ? "La lecture sur le site fonctionne une fois le site en ligne." : "Cette vidéo se regarde sur sa plateforme d'origine."}</p>`;
+  boite.innerHTML = `<div class="ph-video-boite__cadre"><button type="button" class="ph-video-boite__fermer" aria-label="Fermer" title="Fermer" autofocus><span aria-hidden="true">×</span></button>${cadre}</div>
+    <p class="ph-video-boite__pied">${phLienPlateforme(v)}</p>`;
   document.documentElement.classList.add("ph-video-ouverte");
   if (boite.showModal) { if (!boite.open) boite.showModal(); } else boite.setAttribute("open", "");
 }

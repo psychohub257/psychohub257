@@ -154,7 +154,7 @@
           </div>
         </aside>
       </div>
-      <p style="margin-top:var(--ph-espace-5);"><button type="button" class="ph-bouton ph-bouton--secondaire ph-bouton--icone" data-ph-share data-share-title="${phEscapeHtml(s.nom)}" aria-label="Partager cette structure" title="Partager cette structure">${phIcon("share", { taille: 17 })}</button></p>
+      <p style="margin-top:var(--ph-espace-5);"><button type="button" class="ph-bouton ph-bouton--secondaire" data-ph-share data-share-title="${phEscapeHtml(s.nom)}" aria-label="Partager cette structure" title="Partager cette structure">Partager…</button></p>
     `;
   });
   // « Retour à l'annuaire » : retrouve la province, la commune et les filtres choisis.

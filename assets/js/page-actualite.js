@@ -19,7 +19,7 @@
 
     document.getElementById("ph-titre-page").textContent = item.titre + " — PsychoHub";
     cible.innerHTML = `
-      <p><a href="actualites.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Toutes les actualités</a></p>
+      <p><a href="actualites.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Retour à toutes les actualités</a></p>
       <span class="ph-badge ph-badge--vert">${phEscapeHtml(item.categorie)}</span>
       <h1 style="margin-top:var(--ph-espace-3);">${phEscapeHtml(item.titre)}</h1>
       <p style="color:var(--ph-encre-faible); font-size:var(--ph-taille-sm);">${phFormatDateFr(item.date)}</p>
@@ -27,9 +27,9 @@
         ${phMediaElement(item, "newspaper", "linear-gradient(135deg, var(--ph-vert), var(--ph-vert-fonce))", true)}
       </div>
       <p style="font-size:var(--ph-taille-md); max-width:70ch;">${phEscapeHtml(item.contenu)}</p>
-      <p style="margin-top:var(--ph-espace-4);"><button type="button" class="ph-bouton ph-bouton--secondaire ph-bouton--icone" data-ph-share data-share-title="${phEscapeHtml(item.titre)}" aria-label="Partager cette actualité" title="Partager cette actualité">${phIcon("share", { taille: 17 })}</button></p>
-      <p style="margin-top:var(--ph-espace-6);"><a href="contact.html" class="ph-bouton ph-bouton--contour">Une question ? Contactez-nous</a></p>
+      <p style="margin-top:var(--ph-espace-4);"><button type="button" class="ph-bouton ph-bouton--secondaire" data-ph-share data-share-title="${phEscapeHtml(item.titre)}" aria-label="Partager cette actualité" title="Partager cette actualité">Partager…</button></p>
+      <p style="margin-top:var(--ph-espace-6);"><a href="actualites.html" class="ph-bouton ph-bouton--discret ph-bouton--petit">← Retour à toutes les actualités</a></p>
     `;
-    phRetourLien(cible.querySelector('a[href="actualites.html"]'), item.id, "publications");
+    cible.querySelectorAll('a[href="actualites.html"]').forEach(lien => phRetourLien(lien, item.id, "publications"));
   });
 })();
