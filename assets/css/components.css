@@ -1915,17 +1915,27 @@ p, li { text-wrap: pretty; }
 #ph-actualite-contenu .ph-carte__media.ph-video img, .ph-evt-fiche__image .ph-carte__media.ph-video img { width: 100%; height: 100%; max-height: none; object-fit: cover; }
 #ph-actualite-contenu .ph-video__rond, .ph-evt-fiche__image .ph-video__rond { width: 72px; height: 72px; }
 
-.ph-video-boite { width: min(960px, 94vw, calc((100vh - 150px) * 1.778 + 24px)); min-width: min(300px, 94vw); max-width: 94vw; max-height: 96vh; padding: 0; border: 0; border-radius: var(--ph-rayon-md); background: #fff; overflow: auto; }
-.ph-video-boite::backdrop { background: rgba(10, 20, 17, 0.88); }
-.ph-video-boite__corps { padding: 12px; }
-.ph-video-boite__tete { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
-.ph-video-boite__tete h2 { margin: 0; font-size: var(--ph-taille-base, 1rem); line-height: 1.35; }
-.ph-video-boite__fermer { flex-shrink: 0; width: 36px; height: 36px; padding: 0; border: 1px solid var(--ph-erreur); border-radius: 50%; background: var(--ph-erreur); color: #fff; font-size: 1.35rem; line-height: 1; cursor: pointer; }
-.ph-video-boite__fermer:hover, .ph-video-boite__fermer:focus-visible { background: #A5352A; border-color: #A5352A; }
-.ph-video-boite__cadre { position: relative; aspect-ratio: 16/9; margin-top: 10px; background: #000; }
+/* Fenêtre de lecture : la vidéo seule, sans cadre. */
+.ph-video-boite { width: min(1200px, 100vw, calc((100vh - 60px) * 1.7778)); width: min(1200px, 100vw, calc((100dvh - 60px) * 1.7778)); max-width: 100vw; max-height: 100vh; max-height: 100dvh; margin: auto; padding: 0; border: 0; background: transparent; color: #fff; overflow: hidden; outline: none; }
+@media (min-width: 600px) { .ph-video-boite { width: min(1200px, 90vw, calc((100vh - 90px) * 1.7778)); width: min(1200px, 90vw, calc((100dvh - 90px) * 1.7778)); } }
+.ph-video-boite.ph-video-boite--vertical { width: min(100vw, calc((100vh - 60px) * 0.5625)); width: min(100vw, calc((100dvh - 60px) * 0.5625)); }
+.ph-video-boite::backdrop { background: rgba(0, 0, 0, 0.95); }
+.ph-video-boite__cadre { position: relative; aspect-ratio: 16/9; background: #000; }
+.ph-video-boite--vertical .ph-video-boite__cadre { aspect-ratio: 9/16; }
 .ph-video-boite__cadre > iframe, .ph-video-boite__cadre > video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.ph-video-boite__cadre--vertical { aspect-ratio: 9/16; width: min(100%, calc((100vh - 170px) * 0.5625)); margin-inline: auto; }
+.ph-video-boite__fermer { position: absolute; top: 8px; right: 8px; z-index: 2; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.65); color: #fff; font-size: 1.7rem; line-height: 1; cursor: pointer; }
+.ph-video-boite__fermer:hover, .ph-video-boite__fermer:focus-visible { background: #000; outline: 2px solid #fff; }
 .ph-video-boite__message { position: absolute; inset: 0; margin: 0; padding: 16px; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; }
-.ph-video-boite__pied { margin: 12px 0 0; text-align: center; }
+.ph-video-boite__pied { margin: 0; padding: 10px; text-align: center; font-size: var(--ph-taille-sm); }
+.ph-video-boite__pied a { color: #fff; text-decoration: underline; }
+/* Vidéo intégrée à la fiche d'une publication ou d'un événement. */
+.ph-video-page__cadre { position: relative; aspect-ratio: 16/9; max-width: 860px; margin-inline: auto; background: #000; border-radius: var(--ph-rayon-md); overflow: hidden; }
+.ph-video-page__cadre > iframe, .ph-video-page__cadre > video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.ph-video-page--vertical .ph-video-page__cadre { aspect-ratio: 9/16; max-width: min(100%, calc(80vh * 0.5625)); }
+.ph-video-page__pied { margin: 8px 0 0; text-align: center; font-size: var(--ph-taille-sm); }
 html.ph-video-ouverte { overflow: hidden; }
-@media print { .ph-video-boite, .ph-video__jouer { display: none !important; } }
+.ph-video-page__impression { display: none; }
+@media print {
+  .ph-video-boite, .ph-video__jouer, .ph-video-page__cadre, .ph-video-page__pied { display: none !important; }
+  .ph-video-page__impression { display: block; max-width: 100%; max-height: 80vh; margin-inline: auto; border-radius: var(--ph-rayon-md); }
+}
